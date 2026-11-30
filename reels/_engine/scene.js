@@ -1371,6 +1371,66 @@ ART.target = (ctx, lt, d, o) => {
   if (ap >= 1) { for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, r = 60 + ((lt - 1.1) * 160) % 60; ctx.save(); ctx.globalAlpha = 0.8; sparkle(ctx, 470 + Math.cos(a) * r, 290 + Math.sin(a) * r, 12, i % 2 ? C.lime : C.cyan); ctx.restore(); }
     const lp = pop(lt, 1.2); ctx.save(); ctx.translate(720, 120); ctx.rotate(0.1); ctx.scale(lp, lp); rrs(ctx, -130, -40, 260, 80, 40, C.navy, 5); textC(ctx, o, d.label || 'JURNALIS', 0, 14, 34, C.lime, 800, 'head', 230); ctx.restore(); }
 };
+
+// 17. before vs after: same shop, quiet vs busy
+ART.beforeafter = (ctx, lt, d, o) => {
+  const t = lt; const sp = easeOut(clamp((lt - 0.2) / 0.6, 0, 1));
+  // left (before): greyed shop, cobweb, no people
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 445, 560); ctx.clip();
+  ctx.fillStyle = '#E3E8F2'; ctx.fillRect(0, 0, 445, 560);
+  ctx.save(); ctx.filter = 'grayscale(1)'; ctx.globalAlpha = 0.75; miniShop(ctx, 222, 370, 1.1, 0, d.brand || 'BRAND A', o); ctx.restore();
+  ctx.beginPath(); for (let k = 0; k < 4; k++) { ctx.moveTo(60, 120); ctx.lineTo(60 + 70 * Math.cos(k * 0.5), 120 + 70 * Math.sin(k * 0.5)); } ctx.moveTo(60, 160); ctx.quadraticCurveTo(90, 150, 110, 130); stroke(ctx, 2, '#8A94B0');
+  const tw = Math.sin(t * 1.5) * 20; ctx.save(); ctx.translate(330 + tw, 500); ctx.rotate(t); ctx.fillStyle = '#B8A88A'; ctx.beginPath(); ctx.arc(0, 0, 14, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+  rrs(ctx, 120, 40, 200, 56, 28, '#8A94B0', 0); textC(ctx, o, d.left || 'SEBELUM', 220, 78, 30, '#FFFFFF', 800);
+  ctx.restore();
+  // right (after): same shop, bright, people, news badge, stars
+  ctx.save(); ctx.beginPath(); ctx.rect(455, 0, 445, 560); ctx.clip();
+  ctx.fillStyle = '#DCEBFF'; ctx.fillRect(455, 0, 445, 560);
+  ctx.save(); ctx.translate(0, (1 - sp) * 40); ctx.globalAlpha = sp; miniShop(ctx, 677, 370, 1.1, t, d.brand || 'BRAND A', o); ctx.restore();
+  [[530, 0.55, C.cyan, null], [600, 0.5, C.mid, '#0B2A9A'], [820, 0.55, C.blue, null]].forEach(([x, s, c, hj], i) => { const p = pop(lt, 0.7 + i * 0.15); if (p > 0) figure(ctx, x, 440 + (1 - p) * 40, s, {t: t + i, shirt: c, hijab: hj, wave: i === 2, skin: i % 2 ? SK2 : SK1}); });
+  const np = pop(lt, 1.1); if (np > 0) { ctx.save(); ctx.translate(805, 150); ctx.rotate(0.12); ctx.scale(np, np); newsPage(ctx, -70, -52, 140, 104, o, d.news || 'Masuk berita!', 'BERITA'); ctx.restore(); }
+  for (let i = 0; i < 4; i++) { const f = pop(lt, 1.3 + i * 0.1); if (f > 0) star(ctx, 510 + i * 42, 150, 17 * f, C.lime, Math.sin(t * 2 + i) * 0.2); }
+  rrs(ctx, 577, 40, 200, 56, 28, C.blue, 0); textC(ctx, o, d.right || 'SESUDAH', 677, 78, 30, '#FFFFFF', 800);
+  ctx.restore();
+  ctx.fillStyle = OUT; ctx.fillRect(445, 0, 10, 560);
+  circ(ctx, 450, 300, 40, C.lime, 5); textC(ctx, o, 'VS', 450, 312, 30, C.navy, 800);
+};
+// 18. local healthy drink bottle (product hero)
+ART.drink = (ctx, lt, d, o) => {
+  const t = lt;
+  circ(ctx, 450, 290, 240 * fade(lt, 0, 0.5), '#DCEBFF', 0);
+  for (let i = 0; i < 6; i++) { const p = pop(lt, 0.3 + i * 0.08); if (p <= 0) continue; ctx.save(); ctx.translate(450 + Math.cos(i * 1.05) * 230, 290 + Math.sin(i * 1.05) * 170 + Math.sin(t * 2 + i) * 6); ctx.rotate(i + Math.sin(t + i) * 0.2); ctx.scale(p, p); ctx.beginPath(); ctx.ellipse(0, 0, 18, 40, 0, 0, Math.PI * 2); shape(ctx, i % 2 ? '#47B07A' : '#2F8F63', 4); ctx.beginPath(); ctx.moveTo(0, -36); ctx.lineTo(0, 36); stroke(ctx, 3); ctx.restore(); }
+  const bp = pop(lt, 0, 0.55); ctx.save(); ctx.translate(450, 300 + Math.sin(t * 1.6) * 6); ctx.scale(bp, bp); ctx.rotate(Math.sin(t * 1.2) * 0.03);
+  shadow(ctx, 0, 230, 110, 16);
+  rrs(ctx, -34, -230, 68, 40, 8, C.navy, 5);
+  ctx.beginPath(); ctx.moveTo(-30, -190); ctx.lineTo(30, -190); ctx.quadraticCurveTo(34, -150, 90, -110); ctx.lineTo(90, 200); ctx.quadraticCurveTo(90, 222, 68, 222); ctx.lineTo(-68, 222); ctx.quadraticCurveTo(-90, 222, -90, 200); ctx.lineTo(-90, -110); ctx.quadraticCurveTo(-34, -150, -30, -190); ctx.closePath(); shape(ctx, '#D8EAFF', 6);
+  ctx.save(); ctx.clip(); const lv = 200 - 260 * fade(lt, 0.3, 1.0); ctx.fillStyle = '#7FB8FF'; ctx.fillRect(-100, lv, 200, 300); ctx.restore();
+  rrs(ctx, -90, -40, 180, 140, 6, '#FFFFFF', 5); textC(ctx, o, d.name || 'SEGAR', 0, 18, 36, C.navy, 800, 'head', 160); textC(ctx, o, d.tagline || 'sehat & lokal', 0, 56, 20, C.blue, 700, 'body', 166);
+  ctx.fillStyle = 'rgba(255,255,255,.5)'; ctx.fillRect(-70, -100, 14, 300);
+  ctx.restore();
+  const tp = pop(lt, 0.9); if (tp > 0) { ctx.save(); ctx.translate(690, 360); ctx.rotate(0.2); ctx.scale(tp, tp); ctx.beginPath(); ctx.moveTo(-100, -40); ctx.lineTo(70, -40); ctx.lineTo(102, 0); ctx.lineTo(70, 40); ctx.lineTo(-100, 40); ctx.closePath(); shape(ctx, C.lime, 5); circ(ctx, 72, 0, 8, '#FFFFFF', 3); textC(ctx, o, d.price || 'HARGA PAS', -18, 9, 24, C.navy, 800, 'head', 150); ctx.restore(); }
+  const yp = pop(lt, 1.1); if (yp > 0) { ctx.save(); ctx.translate(220, 170); ctx.rotate(-0.12); ctx.scale(yp, yp); rrs(ctx, -80, -40, 160, 80, 40, '#FFFFFF', 5); textC(ctx, o, d.taste || 'ENAK!', 0, 12, 32, C.blue, 800); ctx.restore(); }
+};
+// 19. village farmer partnership: farmer + crate + bottle, handshake link
+ART.farmer = (ctx, lt, d, o) => {
+  const t = lt;
+  ctx.fillStyle = '#D6E8DA'; ctx.beginPath(); ctx.ellipse(450, 560, 520, 90, 0, Math.PI, 0); ctx.fill();
+  for (let i = 0; i < 7; i++) { ctx.save(); ctx.translate(80 + i * 120, 470); plant(ctx, 0, 0, 0.6, t + i); ctx.restore(); }
+  circ(ctx, 760, 110, 50 * fade(lt, 0, 0.6), '#FFE58A', 4);
+  const fp = pop(lt, 0.15); if (fp > 0) {
+    figure(ctx, 270, 290 + (1 - fp) * 50, 1.05, {t, shirt: C.blue, skin: SK3, armL: -0.7, armR: -0.7});
+    ctx.save(); ctx.translate(270, 290 + (1 - fp) * 50 + Math.sin(t * 2.2) * 3); ctx.scale(1.05, 1.05);
+    ctx.beginPath(); ctx.ellipse(0, -66, 92, 22, 0, 0, Math.PI * 2); shape(ctx, '#E7C27A', 5); ctx.beginPath(); ctx.moveTo(-44, -70); ctx.quadraticCurveTo(0, -130, 44, -70); ctx.closePath(); shape(ctx, '#E7C27A', 5);
+    rrs(ctx, -80, 90, 160, 80, 8, '#B98F64', 5); for (let k = 0; k < 4; k++) circ(ctx, -54 + k * 36, 88, 16, k % 2 ? C.lime : '#F28C8C', 3);
+    ctx.restore();
+  }
+  const bp = pop(lt, 0.4); if (bp > 0) { ctx.save(); ctx.translate(640, 330); ctx.scale(bp * 0.62, bp * 0.62); ART.drink.__bottle ? 0 : 0;
+    ctx.beginPath(); ctx.moveTo(-30, -190); ctx.lineTo(30, -190); ctx.quadraticCurveTo(34, -150, 90, -110); ctx.lineTo(90, 200); ctx.lineTo(-90, 200); ctx.lineTo(-90, -110); ctx.quadraticCurveTo(-34, -150, -30, -190); ctx.closePath(); shape(ctx, '#7FB8FF', 7);
+    rrs(ctx, -34, -230, 68, 40, 8, C.navy, 6); rrs(ctx, -90, -40, 180, 120, 6, '#FFFFFF', 6); textC(ctx, o, d.name || 'SEGAR', 0, 30, 40, C.navy, 800); ctx.restore(); }
+  const hp = fade(lt, 0.8, 0.5); ctx.setLineDash([14, 12]); ctx.lineDashOffset = -t * 40; ctx.beginPath(); ctx.moveTo(360, 250); ctx.quadraticCurveTo(460, 150, lerp(360, 580, hp), lerp(250, 240, hp)); stroke(ctx, 6, C.blue); ctx.setLineDash([]);
+  if (hp >= 1) { const p = pop(lt, 1.3); ctx.save(); ctx.translate(470, 175); ctx.scale(p, p); circ(ctx, 0, 0, 44, C.lime, 5); heart(ctx, 0, 4, 1.2, C.blue); ctx.restore(); }
+  if (d.label) { const lp = fade(lt, 1.2); ctx.save(); ctx.globalAlpha = lp; rrs(ctx, 250, 20, 400, 56, 28, C.navy, 0); textC(ctx, o, d.label, 450, 58, 28, '#FFFFFF', 800, 'head', 380); ctx.restore(); }
+};
 const ART_NAMES = Object.keys(ART);
 /** draw an art illustration inside a box (scaled from the 900x560 stage), with a cream card behind */
 function drawArt(ctx, ill, lt, box, o, card) {
@@ -1450,6 +1510,8 @@ function artCues(ill) {
   else if (A === 'rocket') c.push({t: 0.3, name: 'whoosh', vol: 0.4});
   else if (A === 'phonesearch') c.push({t: 0.6, name: 'type', vol: 0.22});
   else if (A === 'shop' || A === 'trust' || A === 'newspaper') c.push({t: 0.8, name: 'ding', vol: 0.25});
+  else if (A === 'beforeafter') { c.push({t: 0.7, name: 'pop', vol: 0.3}); c.push({t: 1.15, name: 'ding', vol: 0.32}); }
+  else if (A === 'drink' || A === 'farmer') c.push({t: 0.9, name: 'pop', vol: 0.3});
   else if (A === 'mailpile') [0.4, 0.8, 1.2].forEach((x) => c.push({t: x, name: 'pop', vol: 0.22}));
   else if (A === 'stopwatch') { c.push({t: 0.3, name: 'click', vol: 0.3}); c.push({t: 1.65, name: 'ding', vol: 0.32}); }
   else if (A === 'trashmail') { c.push({t: 0.55, name: 'whoosh', vol: 0.3}); c.push({t: 1.15, name: 'ding', vol: 0.3}); }

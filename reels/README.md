@@ -41,6 +41,9 @@ It is a drop-in replacement: the same file also works as the dashboard preview r
 | `trashmail` | weak subject line flies into the bin, strong one gets a star | `bad`, `good` |
 | `yawn` | bored journalist yawning at a long promo-heavy release | `words[]`, `label` |
 | `target` | arrow hits the bullseye (write for the right reader) | `label` |
+| `beforeafter` | split screen: same shop quiet & grey vs busy with news + stars | `left`, `right`, `brand`, `news` |
+| `drink` | local healthy-drink bottle hero with "enak" + price tag | `name`, `tagline`, `taste`, `price` |
+| `farmer` | village farmer with crate + product bottle, partnership link | `name`, `label` |
 
 Example scene: `{"vo": "...", "illus": {"type": "stat", "big": ">60%"}, "beats": [{"type": "art", "art": "quietvoice"}]}`
 

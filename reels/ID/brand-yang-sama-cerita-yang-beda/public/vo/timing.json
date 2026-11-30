@@ -1,0 +1,163 @@
+[
+  {
+    "file": "s01.mp3",
+    "duration": 4.148,
+    "text": "Brand kamu bagus, tapi kok sepi? Ini bedanya!",
+    "phrases": [
+      {
+        "text": "Brand kamu bagus, tapi kok sepi? Ini bedanya!",
+        "pitch": "+4Hz",
+        "rate": "+4%",
+        "volume": "+8%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s02.mp3",
+    "duration": 5.277,
+    "text": "Bayangkan sebuah brand minuman sehat lokal. Produknya enak, harganya pas.",
+    "phrases": [
+      {
+        "text": "Bayangkan sebuah brand minuman sehat lokal.",
+        "pitch": "+2Hz",
+        "rate": "+2%",
+        "volume": "+0%",
+        "pause": 0.24
+      },
+      {
+        "text": "Produknya enak, harganya pas.",
+        "pitch": "-2Hz",
+        "rate": "+4%",
+        "volume": "-3%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s03.mp3",
+    "duration": 3.426,
+    "text": "Tapi saat orang mencarinya di internet, hasilnya kosong.",
+    "phrases": [
+      {
+        "text": "Tapi saat orang mencarinya di internet, hasilnya kosong.",
+        "pitch": "-2Hz",
+        "rate": "+2%",
+        "volume": "-3%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s04.mp3",
+    "duration": 6.076,
+    "text": "Jadi, tim ini mulai menulis siaran pers. Isinya cerita nyata, bukan promosi.",
+    "phrases": [
+      {
+        "text": "Jadi, tim ini mulai menulis siaran pers.",
+        "pitch": "+2Hz",
+        "rate": "+2%",
+        "volume": "+0%",
+        "pause": 0.24
+      },
+      {
+        "text": "Isinya cerita nyata, bukan promosi.",
+        "pitch": "-2Hz",
+        "rate": "+4%",
+        "volume": "-3%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s05.mp3",
+    "duration": 3.549,
+    "text": "Siaran pers itu dikirim ke media, tepat pada waktunya.",
+    "phrases": [
+      {
+        "text": "Siaran pers itu dikirim ke media, tepat pada waktunya.",
+        "pitch": "-2Hz",
+        "rate": "+2%",
+        "volume": "-3%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s06.mp3",
+    "duration": 3.799,
+    "text": "Lalu, apa yang berubah? Banyak hal!",
+    "phrases": [
+      {
+        "text": "Lalu, apa yang berubah? Banyak hal!",
+        "pitch": "+3Hz",
+        "rate": "+4%",
+        "volume": "+8%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s07.mp3",
+    "duration": 3.598,
+    "text": "Kini namanya muncul di berita, dan orang lebih mudah percaya.",
+    "phrases": [
+      {
+        "text": "Kini namanya muncul di berita, dan orang lebih mudah percaya.",
+        "pitch": "-2Hz",
+        "rate": "+2%",
+        "volume": "-3%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s08.mp3",
+    "duration": 5.349,
+    "text": "Brand yang sama, produk yang sama. Bedanya cuma ceritanya sampai ke publik.",
+    "phrases": [
+      {
+        "text": "Brand yang sama, produk yang sama.",
+        "pitch": "+2Hz",
+        "rate": "+2%",
+        "volume": "+0%",
+        "pause": 0.24
+      },
+      {
+        "text": "Bedanya cuma ceritanya sampai ke publik.",
+        "pitch": "-2Hz",
+        "rate": "+4%",
+        "volume": "-3%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s09.mp3",
+    "duration": 4.772,
+    "text": "Mau ceritamu terbit juga? Coba kirim siaran persmu lewat Fritaims.",
+    "phrases": [
+      {
+        "text": "Mau ceritamu terbit juga? Coba kirim siaran persmu lewat Fritaims.",
+        "pitch": "+4Hz",
+        "rate": "+4%",
+        "volume": "+5%",
+        "pause": 0.0
+      }
+    ]
+  },
+  {
+    "file": "s10.mp3",
+    "duration": 2.275,
+    "text": "Bagikan ke temanmu yang punya bisnis ya!",
+    "phrases": [
+      {
+        "text": "Bagikan ke temanmu yang punya bisnis ya!",
+        "pitch": "+3Hz",
+        "rate": "+4%",
+        "volume": "+8%",
+        "pause": 0.0
+      }
+    ]
+  }
+]

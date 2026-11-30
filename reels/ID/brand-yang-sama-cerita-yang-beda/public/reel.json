@@ -1,0 +1,300 @@
+{
+  "by": "u_mwEUyVqfnU6TzZBkzLwkyQ",
+  "caption": "Brand kamu bagus, tapi kok sepi? 🤔\n\nIni gambaran sederhana bedanya sebelum dan sesudah PR.\nProduk sama, harga sama.\nYang beda: ceritanya sampai ke publik lewat berita.\nContoh di video adalah ilustrasi, bukan kasus brand tertentu.\n\nSiap ceritakan bisnismu? Coba kirim siaran pers lewat VRITIMES, link di bio.\n\n#VRITIMES #SiaranPers #PRIndonesia #UMKM #BrandStory",
+  "character": "male",
+  "country": "ID",
+  "countryName": "Indonesia",
+  "createdAt": "2026-11-30T06:36:39.644Z",
+  "format": "before vs after",
+  "lang": "id",
+  "length": 60,
+  "plan_id": "",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "badge": {
+        "color": "lime",
+        "text": "PENTING!",
+        "type": "pill"
+      },
+      "card": {
+        "tag": "BEFORE VS AFTER",
+        "tagColor": "blue",
+        "text": "Kenapa brand *bagus* tetap [sepi]?"
+      },
+      "gesture": "surprise",
+      "illus": {
+        "type": "art",
+        "art": "quietvoice",
+        "label": "BRAND KAMU"
+      },
+      "keywords": [
+        "sepi"
+      ],
+      "onscreen": "",
+      "vo": "Brand kamu bagus, tapi kok sepi? Ini bedanya!",
+      "beats": [
+        {
+          "type": "art",
+          "art": "beforeafter",
+          "left": "SEBELUM",
+          "right": "SESUDAH",
+          "brand": "BRAND A",
+          "news": "Masuk berita!"
+        }
+      ]
+    },
+    {
+      "gesture": "explain",
+      "illus": {
+        "items": [
+          "Produk enak",
+          "Harga bersaing",
+          "Belum ada yang tahu",
+          "Tidak pernah muncul di berita"
+        ],
+        "title": "Kondisi awal brand",
+        "type": "list"
+      },
+      "keywords": [
+        "produknya enak"
+      ],
+      "onscreen": "BRAND A (ILUSTRASI): SEBELUM PR",
+      "vo": "Bayangkan sebuah brand minuman sehat lokal. Produknya enak, harganya pas.",
+      "beats": [
+        {
+          "type": "art",
+          "art": "drink",
+          "name": "SEGAR",
+          "tagline": "sehat & lokal",
+          "taste": "ENAK!",
+          "price": "HARGA PAS"
+        }
+      ]
+    },
+    {
+      "gesture": "shrug",
+      "illus": {
+        "items": [
+          "Artikel brand lain",
+          "Forum tanya jawab",
+          "Daftar produk umum",
+          "Video ulasan acak"
+        ],
+        "pick": 2,
+        "query": "minuman sehat lokal terbaik",
+        "type": "search"
+      },
+      "keywords": [
+        "kosong"
+      ],
+      "onscreen": "",
+      "vo": "Tapi saat orang mencarinya di internet, hasilnya kosong."
+    },
+    {
+      "card": {
+        "tag": "LANGKAH PR",
+        "tagColor": "navy",
+        "text": "Tulis [cerita], bukan iklan"
+      },
+      "gesture": "point",
+      "illus": {
+        "left": {
+          "h": "Promosi biasa",
+          "items": [
+            "Kami terbaik!",
+            "Beli sekarang!"
+          ]
+        },
+        "right": {
+          "h": "Cerita berita",
+          "items": [
+            "Petani lokal bermitra",
+            "Dampak untuk warga"
+          ]
+        },
+        "type": "compare"
+      },
+      "keywords": [
+        "cerita nyata"
+      ],
+      "onscreen": "",
+      "vo": "Jadi, tim ini mulai menulis siaran pers. Isinya cerita nyata, bukan promosi.",
+      "beats": [
+        {
+          "type": "art",
+          "art": "farmer",
+          "name": "SEGAR",
+          "label": "Bermitra petani desa"
+        }
+      ]
+    },
+    {
+      "gesture": "explain",
+      "illus": {
+        "items": [
+          {
+            "t": "Minggu 1",
+            "text": "Siaran pers disiapkan"
+          },
+          {
+            "t": "Minggu 2",
+            "text": "Dikirim ke media"
+          },
+          {
+            "t": "Minggu 3",
+            "text": "Liputan terbit"
+          },
+          {
+            "t": "Minggu 4",
+            "text": "Dicari orang di internet"
+          }
+        ],
+        "type": "timeline"
+      },
+      "keywords": [
+        "tepat pada waktunya"
+      ],
+      "onscreen": "",
+      "vo": "Siaran pers itu dikirim ke media, tepat pada waktunya."
+    },
+    {
+      "gesture": "smile",
+      "illus": {
+        "type": "art",
+        "art": "growth",
+        "label": "Apa yang berubah?"
+      },
+      "keywords": [
+        "berubah"
+      ],
+      "onscreen": "",
+      "shot": "close",
+      "vo": "Lalu, apa yang berubah? Banyak hal!",
+      "beats": [
+        {
+          "type": "art",
+          "art": "phonesearch",
+          "query": "minuman sehat lokal",
+          "result": "Berita: brand minuman sehat lokal gandeng petani desa"
+        }
+      ]
+    },
+    {
+      "gesture": "explain",
+      "illus": {
+        "date": "Senin, 12 Mei",
+        "headline": "Brand Minuman Sehat Lokal Gandeng Petani Desa",
+        "name": "HARIAN BISNIS",
+        "sub": "Cerita usaha kecil yang berdampak untuk warga sekitar",
+        "type": "newspaper"
+      },
+      "keywords": [
+        "muncul di berita"
+      ],
+      "onscreen": "",
+      "vo": "Kini namanya muncul di berita, dan orang lebih mudah percaya.",
+      "beats": [
+        {
+          "type": "art",
+          "art": "trust",
+          "label": "Lebih mudah dipercaya"
+        }
+      ]
+    },
+    {
+      "card": {
+        "tag": "INTINYA",
+        "tagColor": "cyan",
+        "text": "Yang beda bukan produk, tapi [cerita]"
+      },
+      "gesture": "point",
+      "illus": {
+        "left": {
+          "h": "Sebelum",
+          "items": [
+            "Tidak terlihat",
+            "Sulit ditemukan"
+          ]
+        },
+        "right": {
+          "h": "Sesudah",
+          "items": [
+            "Muncul di berita",
+            "Lebih dipercaya"
+          ]
+        },
+        "type": "compare"
+      },
+      "keywords": [
+        "ceritanya sampai"
+      ],
+      "onscreen": "",
+      "vo": "Brand yang sama, produk yang sama. Bedanya cuma ceritanya sampai ke publik.",
+      "beats": [
+        {
+          "type": "art",
+          "art": "share",
+          "label": "Ceritanya sampai ke publik"
+        }
+      ]
+    },
+    {
+      "badge": {
+        "color": "lime",
+        "text": "COBA SEKARANG",
+        "type": "pill"
+      },
+      "gesture": "point",
+      "illus": {
+        "type": "cta",
+        "url": "vritimes.com/id"
+      },
+      "keywords": [
+        "VRITIMES"
+      ],
+      "onscreen": "",
+      "vo": "Mau ceritamu terbit juga? Coba kirim siaran persmu lewat VRITIMES.",
+      "beats": [
+        {
+          "type": "art",
+          "art": "rocket"
+        }
+      ]
+    },
+    {
+      "gesture": "smile",
+      "illus": {
+        "tag": "BANTU SEBARKAN",
+        "text": "*Repost* biar temanmu tahu",
+        "type": "repost"
+      },
+      "keywords": [
+        "Bagikan"
+      ],
+      "onscreen": "",
+      "vo": "Bagikan ke temanmu yang punya bisnis ya!",
+      "beats": [
+        {
+          "type": "art",
+          "art": "share",
+          "label": "Bagikan ke temanmu"
+        }
+      ]
+    }
+  ],
+  "set": "studio",
+  "slug": "brand-yang-sama-cerita-yang-beda",
+  "sources": [],
+  "status": "draft",
+  "style": "stage",
+  "title": "Brand yang Sama, Cerita yang Beda",
+  "topic": "kasus PR yang bikin brand itu naik",
+  "updatedAt": "2026-11-30T06:36:56.869Z",
+  "voice": "id-ID-ArdiNeural",
+  "pron": "VRITIMES = Fritaims\nvritimes.com = Fritaims dot kom\ndashboard = dasbor\nPR = pi ar\nUMKM = u em ka em\nPDF = pe de ef\n5W1H = lima W satu H\nSEO = es i o\nCEO = si i o\nKPI = ka pe i\ndll = dan lain-lain\nyg = yang\n& = dan",
+  "sfx": true,
+  "sfxVolume": 1,
+  "roleTitle": "PR Specialist",
+  "beatSec": 4
+}
