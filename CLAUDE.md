@@ -316,3 +316,11 @@ batch in `output/batch_{YYYY-MM-DD}/` if a previous batch exists.
   (catalogue: `reels/_engine/art_catalog.png`); copy `reels/_engine/scene.js` into the package's `src/`.
 - **Voice-over for ID reels: Bahasa Indonesia, suara Ardi (`id-ID-ArdiNeural`)**, never the German multilingual voice. Brand pronunciation via `pron`: `VRITIMES = Fritaims`.
 - Numbers and sources must match `research/`; QA with `templates/reel_preview.js` (sheet + video) before committing.
+
+## 14. Publishing via Repliz — standing rules
+- Tool: `automation/repliz/repliz.py` (docs: `automation/repliz/README.md`). API key = network secret for `api.repliz.com` (Basic auth).
+- Platforms: **Instagram only for ID, TH, PH, MY**; Facebook + LinkedIn for all 7 countries (`automation/repliz/accounts.json`).
+- Media host: public GitHub Pages repo `azzadina/vritimes-media` (`--media-dir /path/to/vritimes-media --media-base https://azzadina.github.io/vritimes-media`);
+  Repliz Storage has no room. Stage → push media → check every URL returns 200 → only then schedule with `--yes`.
+- Always dry-run first; never schedule past times; rewrite copy tied to dates that have passed; keep `state.json` committed (prevents duplicates).
+- Content source: this repo's batch (`output/`) plus ready items in the VRITIMES SNS Dashboard artifact (plans with status "jadi", rendered reels); hold anything with unsourced numbers.

@@ -1,0 +1,1577 @@
+{
+  "reel:ID:mitos-press-release-cuma-untuk-perusahaan-besar|instagram": {
+    "scheduleId": "6b23a1f5d05d10169e3b9840",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-22T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:mitos-press-release-cuma-untuk-perusahaan-besar|facebook": {
+    "scheduleId": "6b23a1f5d05d10169e3b9846",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-22T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:mitos-press-release-cuma-untuk-perusahaan-besar|linkedin": {
+    "scheduleId": "6b23a1f6d05d10169e3b984d",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-22T19:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:pov-kamu-jurnalis-inbox-pagi|instagram": {
+    "scheduleId": "6b23a1f6d05d10169e3b9855",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-29T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:pov-kamu-jurnalis-inbox-pagi|facebook": {
+    "scheduleId": "6b23a1f6c4a21f9c01ce9dd9",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-29T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:pov-kamu-jurnalis-inbox-pagi|linkedin": {
+    "scheduleId": "6b23a1f7c4a21f9c01ce9df4",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-29T19:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:brand-yang-sama-cerita-yang-beda|instagram": {
+    "scheduleId": "6b23a1f77651db1cef22abf8",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-05T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:brand-yang-sama-cerita-yang-beda|facebook": {
+    "scheduleId": "6b23a1f7c4a21f9c01ce9e02",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-05T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "reel:ID:brand-yang-sama-cerita-yang-beda|linkedin": {
+    "scheduleId": "6b23a1f7d05d10169e3b987e",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-05T19:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261116_edu|instagram": {
+    "scheduleId": "6b23a1f8d05d10169e3b989c",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-21T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261116_edu|facebook": {
+    "scheduleId": "6b23a1f87651db1cef22ac3b",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-21T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261116_edu|linkedin": {
+    "scheduleId": "6b23a1f8c4a21f9c01ce9e3d",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-21T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261118_fun|instagram": {
+    "scheduleId": "6b23a1f9c4a21f9c01ce9e60",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-23T19:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261118_fun|facebook": {
+    "scheduleId": "6b23a1f97651db1cef22ac57",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-23T19:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261118_fun|linkedin": {
+    "scheduleId": "6b23a1fa7651db1cef22ac69",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-23T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261120_viral|instagram": {
+    "scheduleId": "6b23a1fa7651db1cef22ac7a",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-25T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261120_viral|facebook": {
+    "scheduleId": "6b23a1fad05d10169e3b9902",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-25T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261120_viral|linkedin": {
+    "scheduleId": "6b23a1fac4a21f9c01ce9e9e",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-25T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261123_edu|instagram": {
+    "scheduleId": "6b23a1fb7651db1cef22acbd",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-28T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261123_edu|facebook": {
+    "scheduleId": "6b23a1fbc4a21f9c01ce9eda",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-28T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261123_edu|linkedin": {
+    "scheduleId": "6b23a1fb7651db1cef22acfa",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-28T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261125_fun|instagram": {
+    "scheduleId": "6b23a1fcc4a21f9c01ce9f18",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2026-12-30T19:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261125_fun|facebook": {
+    "scheduleId": "6b23a1fcc4a21f9c01ce9f37",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2026-12-30T19:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261125_fun|linkedin": {
+    "scheduleId": "6b23a1fc7651db1cef22ad5b",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2026-12-30T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261127_promo|instagram": {
+    "scheduleId": "6b23a1fd7651db1cef22ad82",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-06T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261127_promo|facebook": {
+    "scheduleId": "6b23a1fdc4a21f9c01ce9f98",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-06T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261127_promo|linkedin": {
+    "scheduleId": "6b23a1fd7651db1cef22adcc",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-06T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261130_edu|instagram": {
+    "scheduleId": "6b23a1fe7651db1cef22adfe",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-04T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261130_edu|facebook": {
+    "scheduleId": "6b23a1fe7651db1cef22ae39",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-04T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261130_edu|linkedin": {
+    "scheduleId": "6b23a1fe7651db1cef22ae56",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-04T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261202_viral|instagram": {
+    "scheduleId": "6b23a1ffd05d10169e3b99fd",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-01T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261202_viral|facebook": {
+    "scheduleId": "6b23a1ffc4a21f9c01ce9fed",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-01T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261202_viral|linkedin": {
+    "scheduleId": "6b23a1ffd05d10169e3b9a20",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-01T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261204_edu|instagram": {
+    "scheduleId": "6b23a1ff7651db1cef22ae94",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-08T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261204_edu|facebook": {
+    "scheduleId": "6b23a200d05d10169e3b9a50",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-08T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261204_edu|linkedin": {
+    "scheduleId": "6b23a201c4a21f9c01cea052",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-08T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261207_edu|instagram": {
+    "scheduleId": "6b23a2017651db1cef22aed1",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-11T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261207_edu|facebook": {
+    "scheduleId": "6b23a202c4a21f9c01cea07e",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-11T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261207_edu|linkedin": {
+    "scheduleId": "6b23a202c4a21f9c01cea0af",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-11T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261209_fun|instagram": {
+    "scheduleId": "6b23a2027651db1cef22af24",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-13T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261209_fun|facebook": {
+    "scheduleId": "6b23a203c4a21f9c01cea145",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-13T19:30:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261209_fun|linkedin": {
+    "scheduleId": "6b23a203d05d10169e3b9b46",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-13T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261211_promo|instagram": {
+    "scheduleId": "6b23a203c4a21f9c01cea190",
+    "accountId": "6b1f6dcabef4036675616520",
+    "scheduleAt": "2027-01-15T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261211_promo|facebook": {
+    "scheduleId": "6b23a204c4a21f9c01cea1a7",
+    "accountId": "6b1f6d94bef4036675616444",
+    "scheduleAt": "2027-01-15T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "id_20261211_promo|linkedin": {
+    "scheduleId": "6b23a2047651db1cef22afbe",
+    "accountId": "6b1f6952bef4036675613fbd",
+    "scheduleAt": "2027-01-15T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261116_edu|instagram": {
+    "scheduleId": "6b23a204d05d10169e3b9b8f",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2026-12-21T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261116_edu|facebook": {
+    "scheduleId": "6b23a205c4a21f9c01cea1eb",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2026-12-21T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261116_edu|linkedin": {
+    "scheduleId": "6b23a2057651db1cef22b010",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2026-12-21T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261118_fun|instagram": {
+    "scheduleId": "6b23a2057651db1cef22b027",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2026-12-23T20:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261118_fun|facebook": {
+    "scheduleId": "6b23a206c4a21f9c01cea213",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2026-12-23T20:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261118_fun|linkedin": {
+    "scheduleId": "6b23a206c4a21f9c01cea228",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2026-12-23T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261120_viral|instagram": {
+    "scheduleId": "6b23a206d05d10169e3b9bdd",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2026-12-25T20:30:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261120_viral|facebook": {
+    "scheduleId": "6b23a207c4a21f9c01cea252",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2026-12-25T20:30:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261120_viral|linkedin": {
+    "scheduleId": "6b23a207d05d10169e3b9bfb",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2026-12-25T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261123_edu|instagram": {
+    "scheduleId": "6b23a2077651db1cef22b081",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2026-12-28T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261123_edu|facebook": {
+    "scheduleId": "6b23a208c4a21f9c01cea2a7",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2026-12-28T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261123_edu|linkedin": {
+    "scheduleId": "6b23a208c4a21f9c01cea2ca",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2026-12-28T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261125_fun|instagram": {
+    "scheduleId": "6b23a208d05d10169e3b9c2f",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2026-12-30T20:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261125_fun|facebook": {
+    "scheduleId": "6b23a2097651db1cef22b0c8",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2026-12-30T20:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261125_fun|linkedin": {
+    "scheduleId": "6b23a209d05d10169e3b9c46",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2026-12-30T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261127_promo|instagram": {
+    "scheduleId": "6b23a209d05d10169e3b9c53",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-06T12:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261127_promo|facebook": {
+    "scheduleId": "6b23a2097651db1cef22b0e5",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-06T12:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261127_promo|linkedin": {
+    "scheduleId": "6b23a20ad05d10169e3b9c74",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-06T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261130_edu|instagram": {
+    "scheduleId": "6b23a20ad05d10169e3b9c8a",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-04T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261130_edu|facebook": {
+    "scheduleId": "6b23a20ad05d10169e3b9c98",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-04T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261130_edu|linkedin": {
+    "scheduleId": "6b23a20bc4a21f9c01cea310",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-04T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261202_viral|instagram": {
+    "scheduleId": "6b23a20bd05d10169e3b9ca3",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-01T20:30:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261202_viral|facebook": {
+    "scheduleId": "6b23a20bc4a21f9c01cea320",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-01T20:30:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261202_viral|linkedin": {
+    "scheduleId": "6b23a20cd05d10169e3b9cb7",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-01T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261204_edu|instagram": {
+    "scheduleId": "6b23a20cc4a21f9c01cea347",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-08T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261204_edu|facebook": {
+    "scheduleId": "6b23a20cc4a21f9c01cea362",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-08T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261204_edu|linkedin": {
+    "scheduleId": "6b23a20dd05d10169e3b9cf3",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-08T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261207_edu|instagram": {
+    "scheduleId": "6b23a20dc4a21f9c01cea387",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-11T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261207_edu|facebook": {
+    "scheduleId": "6b23a20ec4a21f9c01cea3a2",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-11T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261207_edu|linkedin": {
+    "scheduleId": "6b23a20ed05d10169e3b9d34",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-11T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261209_fun|instagram": {
+    "scheduleId": "6b23a20ec4a21f9c01cea3b9",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-13T20:30:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261209_fun|facebook": {
+    "scheduleId": "6b23a20ec4a21f9c01cea3c1",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-13T20:30:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261209_fun|linkedin": {
+    "scheduleId": "6b23a20fc4a21f9c01cea3c8",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-13T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261211_promo|instagram": {
+    "scheduleId": "6b23a20fd05d10169e3b9d73",
+    "accountId": "6b239cb2bef4036675813ee5",
+    "scheduleAt": "2027-01-15T12:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261211_promo|facebook": {
+    "scheduleId": "6b23a20fc4a21f9c01cea3df",
+    "accountId": "6b1f6d7bbef40366756163d2",
+    "scheduleAt": "2027-01-15T12:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "my_20261211_promo|linkedin": {
+    "scheduleId": "6b23a210c4a21f9c01cea3eb",
+    "accountId": "6b1f6945bef4036675613f7a",
+    "scheduleAt": "2027-01-15T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261116_edu|instagram": {
+    "scheduleId": "6b23a210c4a21f9c01cea40b",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2026-12-21T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261116_edu|facebook": {
+    "scheduleId": "6b23a210d05d10169e3b9df8",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2026-12-21T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261116_edu|linkedin": {
+    "scheduleId": "6b23a211c4a21f9c01cea427",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2026-12-21T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261118_fun|instagram": {
+    "scheduleId": "6b23a211c4a21f9c01cea432",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2026-12-23T20:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261118_fun|facebook": {
+    "scheduleId": "6b23a211d05d10169e3b9e6d",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2026-12-23T20:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261118_fun|linkedin": {
+    "scheduleId": "6b23a212d05d10169e3b9e7b",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2026-12-23T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261120_viral|instagram": {
+    "scheduleId": "6b23a212c4a21f9c01cea47c",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2026-12-25T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261120_viral|facebook": {
+    "scheduleId": "6b23a212c4a21f9c01cea48b",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2026-12-25T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261120_viral|linkedin": {
+    "scheduleId": "6b23a212c4a21f9c01cea49d",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2026-12-25T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261123_edu|instagram": {
+    "scheduleId": "6b23a213c4a21f9c01cea4ae",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2026-12-28T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261123_edu|facebook": {
+    "scheduleId": "6b23a213c4a21f9c01cea4d4",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2026-12-28T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261123_edu|linkedin": {
+    "scheduleId": "6b23a213c4a21f9c01cea4e3",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2026-12-28T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261125_fun|instagram": {
+    "scheduleId": "6b23a214c4a21f9c01cea4f2",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2026-12-30T20:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261125_fun|facebook": {
+    "scheduleId": "6b23a214c4a21f9c01cea503",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2026-12-30T20:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261125_fun|linkedin": {
+    "scheduleId": "6b23a214d05d10169e3b9f1a",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2026-12-30T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261127_promo|instagram": {
+    "scheduleId": "6b23a215d05d10169e3b9f30",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-06T12:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261127_promo|facebook": {
+    "scheduleId": "6b23a215d05d10169e3b9f40",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-06T12:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261127_promo|linkedin": {
+    "scheduleId": "6b23a215c4a21f9c01cea526",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-06T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261130_edu|instagram": {
+    "scheduleId": "6b23a216c4a21f9c01cea533",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-04T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261130_edu|facebook": {
+    "scheduleId": "6b23a216c4a21f9c01cea539",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-04T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261130_edu|linkedin": {
+    "scheduleId": "6b23a216c4a21f9c01cea54f",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-04T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261202_viral|instagram": {
+    "scheduleId": "6b23a217c4a21f9c01cea56f",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-01T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261202_viral|facebook": {
+    "scheduleId": "6b23a217c4a21f9c01cea57e",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-01T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261202_viral|linkedin": {
+    "scheduleId": "6b23a217c4a21f9c01cea59e",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-01T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261204_edu|instagram": {
+    "scheduleId": "6b23a218c4a21f9c01cea5c2",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-08T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261204_edu|facebook": {
+    "scheduleId": "6b23a218d05d10169e3b9fba",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-08T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261204_edu|linkedin": {
+    "scheduleId": "6b23a218c4a21f9c01cea605",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-08T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261207_edu|instagram": {
+    "scheduleId": "6b23a219d05d10169e3b9fd7",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-11T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261207_edu|facebook": {
+    "scheduleId": "6b23a219d05d10169e3b9fe0",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-11T12:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261207_edu|linkedin": {
+    "scheduleId": "6b23a21ac4a21f9c01cea623",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-11T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261209_fun|instagram": {
+    "scheduleId": "6b23a21ad05d10169e3ba00a",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-13T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261209_fun|facebook": {
+    "scheduleId": "6b23a21ac4a21f9c01cea639",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-13T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261209_fun|linkedin": {
+    "scheduleId": "6b23a21ac4a21f9c01cea65f",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-13T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261211_promo|instagram": {
+    "scheduleId": "6b23a21bd05d10169e3ba04c",
+    "accountId": "6b20e91ebef40366756b9d83",
+    "scheduleAt": "2027-01-15T12:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261211_promo|facebook": {
+    "scheduleId": "6b23a21bd05d10169e3ba056",
+    "accountId": "6b1f6d79bef40366756163c9",
+    "scheduleAt": "2027-01-15T12:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "ph_20261211_promo|linkedin": {
+    "scheduleId": "6b23a21bd05d10169e3ba061",
+    "accountId": "6b1f6942bef4036675613f67",
+    "scheduleAt": "2027-01-15T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261116_edu|facebook": {
+    "scheduleId": "6b23a21cc4a21f9c01cea6a6",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2026-12-21T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261116_edu|linkedin": {
+    "scheduleId": "6b23a21cd05d10169e3ba0ac",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2026-12-21T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261118_fun|facebook": {
+    "scheduleId": "6b23a21cc4a21f9c01cea6b9",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2026-12-23T20:00:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261118_fun|linkedin": {
+    "scheduleId": "6b23a21dc4a21f9c01cea6ca",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2026-12-23T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261120_viral|facebook": {
+    "scheduleId": "6b23a21dc4a21f9c01cea6f1",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2026-12-25T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261120_viral|linkedin": {
+    "scheduleId": "6b23a21dd05d10169e3ba101",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2026-12-25T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261123_edu|facebook": {
+    "scheduleId": "6b23a21ec4a21f9c01cea732",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2026-12-28T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261123_edu|linkedin": {
+    "scheduleId": "6b23a21ed05d10169e3ba14b",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2026-12-28T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261125_fun|facebook": {
+    "scheduleId": "6b23a21ec4a21f9c01cea74f",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2026-12-30T20:00:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261125_fun|linkedin": {
+    "scheduleId": "6b23a21ed05d10169e3ba165",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2026-12-30T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261127_promo|facebook": {
+    "scheduleId": "6b23a21fd05d10169e3ba16e",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-06T12:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261127_promo|linkedin": {
+    "scheduleId": "6b23a21fd05d10169e3ba183",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-06T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261130_edu|facebook": {
+    "scheduleId": "6b23a21fd05d10169e3ba19c",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-04T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261130_edu|linkedin": {
+    "scheduleId": "6b23a220d05d10169e3ba1a6",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-04T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261202_viral|facebook": {
+    "scheduleId": "6b23a220d05d10169e3ba1c2",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-01T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261202_viral|linkedin": {
+    "scheduleId": "6b23a220c4a21f9c01cea794",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-01T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261204_edu|facebook": {
+    "scheduleId": "6b23a221d05d10169e3ba1de",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-08T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261204_edu|linkedin": {
+    "scheduleId": "6b23a221d05d10169e3ba1ef",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-08T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261207_edu|facebook": {
+    "scheduleId": "6b23a221d05d10169e3ba213",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-11T12:30:00+08:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261207_edu|linkedin": {
+    "scheduleId": "6b23a222d05d10169e3ba220",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-11T08:30:00+08:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261209_fun|facebook": {
+    "scheduleId": "6b23a222d05d10169e3ba233",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-13T20:00:00+08:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261209_fun|linkedin": {
+    "scheduleId": "6b23a222d05d10169e3ba249",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-13T08:30:00+08:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261211_promo|facebook": {
+    "scheduleId": "6b23a223d05d10169e3ba261",
+    "accountId": "6b1f6d8cbef4036675616420",
+    "scheduleAt": "2027-01-15T12:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "sg_20261211_promo|linkedin": {
+    "scheduleId": "6b23a223c4a21f9c01cea824",
+    "accountId": "6b1f6946bef4036675613f85",
+    "scheduleAt": "2027-01-15T08:30:00+08:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261116_edu|facebook": {
+    "scheduleId": "6b23a223d05d10169e3ba2a2",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2026-12-21T12:00:00+11:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261116_edu|linkedin": {
+    "scheduleId": "6b23a223c4a21f9c01cea853",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2026-12-21T08:00:00+11:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261118_fun|facebook": {
+    "scheduleId": "6b23a224c4a21f9c01cea873",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2026-12-23T19:30:00+11:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261118_fun|linkedin": {
+    "scheduleId": "6b23a224c4a21f9c01cea895",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2026-12-23T08:00:00+11:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261120_viral|facebook": {
+    "scheduleId": "6b23a224c4a21f9c01cea8d5",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2026-12-25T19:30:00+11:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261120_viral|linkedin": {
+    "scheduleId": "6b23a225c4a21f9c01cea903",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2026-12-25T08:00:00+11:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261123_edu|facebook": {
+    "scheduleId": "6b23a225d05d10169e3ba37f",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2026-12-28T12:00:00+11:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261123_edu|linkedin": {
+    "scheduleId": "6b23a225c4a21f9c01cea91e",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2026-12-28T08:00:00+11:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261125_fun|facebook": {
+    "scheduleId": "6b23a226d05d10169e3ba3c8",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2026-12-30T19:30:00+11:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261125_fun|linkedin": {
+    "scheduleId": "6b23a226d05d10169e3ba3ec",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2026-12-30T08:00:00+11:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261127_promo|facebook": {
+    "scheduleId": "6b23a226c4a21f9c01cea930",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-06T12:00:00+11:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261127_promo|linkedin": {
+    "scheduleId": "6b23a227d05d10169e3ba41b",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-06T08:00:00+11:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261130_edu|facebook": {
+    "scheduleId": "6b23a227c4a21f9c01cea942",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-04T12:00:00+11:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261130_edu|linkedin": {
+    "scheduleId": "6b23a227d05d10169e3ba44e",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-04T08:00:00+11:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261202_viral|facebook": {
+    "scheduleId": "6b23a227d05d10169e3ba45b",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-01T19:30:00+11:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261202_viral|linkedin": {
+    "scheduleId": "6b23a228d05d10169e3ba472",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-01T08:00:00+11:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261204_edu|facebook": {
+    "scheduleId": "6b23a228d05d10169e3ba48b",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-08T12:00:00+11:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261204_edu|linkedin": {
+    "scheduleId": "6b23a228d05d10169e3ba497",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-08T08:00:00+11:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261207_edu|facebook": {
+    "scheduleId": "6b23a229d05d10169e3ba4b5",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-11T12:00:00+11:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261207_edu|linkedin": {
+    "scheduleId": "6b23a229d05d10169e3ba4c6",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-11T08:00:00+11:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261209_fun|facebook": {
+    "scheduleId": "6b23a229d05d10169e3ba4e6",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-13T19:30:00+11:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261209_fun|linkedin": {
+    "scheduleId": "6b23a22ad05d10169e3ba4f4",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-13T08:00:00+11:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261211_promo|facebook": {
+    "scheduleId": "6b23a22ad05d10169e3ba503",
+    "accountId": "6b1f6d74bef40366756163a9",
+    "scheduleAt": "2027-01-15T12:00:00+11:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "au_20261211_promo|linkedin": {
+    "scheduleId": "6b23a22ac4a21f9c01cea99a",
+    "accountId": "6b1f6949bef4036675613f91",
+    "scheduleAt": "2027-01-15T08:00:00+11:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261116_edu|instagram": {
+    "scheduleId": "6b23a22bc4a21f9c01cea9bf",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2026-12-21T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261116_edu|facebook": {
+    "scheduleId": "6b23a22bc4a21f9c01cea9d1",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2026-12-21T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261116_edu|linkedin": {
+    "scheduleId": "6b23a22bc4a21f9c01cea9eb",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2026-12-21T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261118_fun|instagram": {
+    "scheduleId": "6b23a22cd05d10169e3ba58e",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2026-12-23T20:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261118_fun|facebook": {
+    "scheduleId": "6b23a22cd05d10169e3ba5a2",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2026-12-23T20:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261118_fun|linkedin": {
+    "scheduleId": "6b23a22cd05d10169e3ba5bc",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2026-12-23T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261120_viral|instagram": {
+    "scheduleId": "6b23a22dd05d10169e3ba5cf",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2026-12-25T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261120_viral|facebook": {
+    "scheduleId": "6b23a22dc4a21f9c01ceaa3b",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2026-12-25T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261120_viral|linkedin": {
+    "scheduleId": "6b23a22dc4a21f9c01ceaa51",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2026-12-25T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261123_edu|instagram": {
+    "scheduleId": "6b23a22ec4a21f9c01ceaa61",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2026-12-28T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261123_edu|facebook": {
+    "scheduleId": "6b23a22e7651db1cef22b777",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2026-12-28T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261123_edu|linkedin": {
+    "scheduleId": "6b23a22e7651db1cef22b78b",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2026-12-28T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261125_fun|instagram": {
+    "scheduleId": "6b23a22fd05d10169e3ba62a",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2026-12-30T20:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261125_fun|facebook": {
+    "scheduleId": "6b23a22fc4a21f9c01ceaa84",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2026-12-30T20:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261125_fun|linkedin": {
+    "scheduleId": "6b23a22fd05d10169e3ba644",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2026-12-30T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261127_promo|instagram": {
+    "scheduleId": "6b23a230c4a21f9c01ceaaa3",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-06T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261127_promo|facebook": {
+    "scheduleId": "6b23a2307651db1cef22b7d9",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-06T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261127_promo|linkedin": {
+    "scheduleId": "6b23a230d05d10169e3ba67d",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-06T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261130_edu|instagram": {
+    "scheduleId": "6b23a231c4a21f9c01ceaad6",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-04T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261130_edu|facebook": {
+    "scheduleId": "6b23a231c4a21f9c01ceaaf4",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-04T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261130_edu|linkedin": {
+    "scheduleId": "6b23a2317651db1cef22b862",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-04T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261202_viral|instagram": {
+    "scheduleId": "6b23a2317651db1cef22b87e",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-01T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261202_viral|facebook": {
+    "scheduleId": "6b23a232d05d10169e3ba6e7",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-01T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261202_viral|linkedin": {
+    "scheduleId": "6b23a232d05d10169e3ba704",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-01T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261204_edu|instagram": {
+    "scheduleId": "6b23a232c4a21f9c01ceab3a",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-08T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261204_edu|facebook": {
+    "scheduleId": "6b23a233d05d10169e3ba73d",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-08T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261204_edu|linkedin": {
+    "scheduleId": "6b23a2337651db1cef22b91a",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-08T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261207_edu|instagram": {
+    "scheduleId": "6b23a2347651db1cef22b94b",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-11T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261207_edu|facebook": {
+    "scheduleId": "6b23a234c4a21f9c01ceaba4",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-11T12:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261207_edu|linkedin": {
+    "scheduleId": "6b23a2357651db1cef22b98d",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-11T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261209_fun|instagram": {
+    "scheduleId": "6b23a235d05d10169e3ba7ea",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-13T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261209_fun|facebook": {
+    "scheduleId": "6b23a235d05d10169e3ba80d",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-13T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261209_fun|linkedin": {
+    "scheduleId": "6b23a236d05d10169e3ba81f",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-13T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261211_promo|instagram": {
+    "scheduleId": "6b23a236d05d10169e3ba837",
+    "accountId": "6b1f6ce5bef4036675616173",
+    "scheduleAt": "2027-01-15T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261211_promo|facebook": {
+    "scheduleId": "6b23a236d05d10169e3ba848",
+    "accountId": "6b1f6d83bef40366756163f4",
+    "scheduleAt": "2027-01-15T12:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "th_20261211_promo|linkedin": {
+    "scheduleId": "6b23a237c4a21f9c01ceac54",
+    "accountId": "6b1f6951bef4036675613fb4",
+    "scheduleAt": "2027-01-15T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261116_edu|facebook": {
+    "scheduleId": "6b23a237c4a21f9c01ceac6a",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2026-12-21T11:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261116_edu|linkedin": {
+    "scheduleId": "6b23a237c4a21f9c01ceac7a",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2026-12-21T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261118_fun|facebook": {
+    "scheduleId": "6b23a2387651db1cef22ba8c",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2026-12-23T20:00:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261118_fun|linkedin": {
+    "scheduleId": "6b23a2387651db1cef22bab2",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2026-12-23T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261120_viral|facebook": {
+    "scheduleId": "6b23a2387651db1cef22bac6",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2026-12-25T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261120_viral|linkedin": {
+    "scheduleId": "6b23a2397651db1cef22bae8",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2026-12-25T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261123_edu|facebook": {
+    "scheduleId": "6b23a239c4a21f9c01cead12",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2026-12-28T11:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261123_edu|linkedin": {
+    "scheduleId": "6b23a2397651db1cef22bb30",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2026-12-28T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261125_fun|facebook": {
+    "scheduleId": "6b23a23a7651db1cef22bb55",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2026-12-30T20:00:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261125_fun|linkedin": {
+    "scheduleId": "6b23a23ad05d10169e3ba98a",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2026-12-30T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261127_promo|facebook": {
+    "scheduleId": "6b23a23ad05d10169e3ba9c6",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-06T11:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261127_promo|linkedin": {
+    "scheduleId": "6b23a23bc4a21f9c01ceaddc",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-06T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261130_edu|facebook": {
+    "scheduleId": "6b23a23bd05d10169e3baa27",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-04T11:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261130_edu|linkedin": {
+    "scheduleId": "6b23a23cd05d10169e3baa47",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-04T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261202_viral|facebook": {
+    "scheduleId": "6b23a23c7651db1cef22bc86",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-01T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261202_viral|linkedin": {
+    "scheduleId": "6b23a23cc4a21f9c01ceae6e",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-01T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261204_edu|facebook": {
+    "scheduleId": "6b23a23d7651db1cef22bd0c",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-08T11:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261204_edu|linkedin": {
+    "scheduleId": "6b23a23d7651db1cef22bd54",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-08T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261207_edu|facebook": {
+    "scheduleId": "6b23a23d7651db1cef22bdaa",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-11T11:30:00+07:00",
+    "type": "album",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261207_edu|linkedin": {
+    "scheduleId": "6b23a23ec4a21f9c01ceaee7",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-11T08:30:00+07:00",
+    "type": "document",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261209_fun|facebook": {
+    "scheduleId": "6b23a23ec4a21f9c01ceaf0a",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-13T20:00:00+07:00",
+    "type": "reel",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261209_fun|linkedin": {
+    "scheduleId": "6b23a23e7651db1cef22be29",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-13T08:30:00+07:00",
+    "type": "video",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261211_promo|facebook": {
+    "scheduleId": "6b23a23f7651db1cef22be61",
+    "accountId": "6b1f6d85bef40366756163fe",
+    "scheduleAt": "2027-01-15T11:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  },
+  "vn_20261211_promo|linkedin": {
+    "scheduleId": "6b23a23fc4a21f9c01ceafac",
+    "accountId": "6b1f694bbef4036675613f98",
+    "scheduleAt": "2027-01-15T08:30:00+07:00",
+    "type": "image",
+    "createdAt": "2026-12-17T08:48:52.915977+00:00"
+  }
+}
