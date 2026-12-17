@@ -1,0 +1,10 @@
+{
+  "_note": "Repliz account _id per country & platform (from GET /public/account, 2026-12-17). null = no account connected in Repliz.",
+  "ID": {"instagram": "6b1f6dcabef4036675616520", "facebook": "6b1f6d94bef4036675616444", "linkedin": "6b1f6952bef4036675613fbd"},
+  "MY": {"instagram": "6b239cb2bef4036675813ee5", "facebook": "6b1f6d7bbef40366756163d2", "linkedin": "6b1f6945bef4036675613f7a"},
+  "PH": {"instagram": "6b20e91ebef40366756b9d83", "facebook": "6b1f6d79bef40366756163c9", "linkedin": "6b1f6942bef4036675613f67"},
+  "SG": {"instagram": null, "facebook": "6b1f6d8cbef4036675616420", "linkedin": "6b1f6946bef4036675613f85"},
+  "AU": {"instagram": null, "facebook": "6b1f6d74bef40366756163a9", "linkedin": "6b1f6949bef4036675613f91"},
+  "TH": {"instagram": "6b1f6ce5bef4036675616173", "facebook": "6b1f6d83bef40366756163f4", "linkedin": "6b1f6951bef4036675613fb4"},
+  "VN": {"instagram": null, "facebook": "6b1f6d85bef40366756163fe", "linkedin": "6b1f694bbef4036675613f98"}
+}
