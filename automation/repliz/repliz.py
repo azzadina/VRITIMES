@@ -114,7 +114,13 @@ def local_time(pj, platform, date):
 def caption(folder, platform):
     return open(os.path.join(folder, f'caption_{platform}.txt'), encoding='utf-8').read().strip()
 
-def batch_jobs(cc, platforms, start=None, only=None):
+SLOT_DAYS = {'W1Mon': 0, 'W1Wed': 2, 'W1Fri': 4, 'W2Mon': 7, 'W2Wed': 9, 'W2Fri': 11, 'W3Mon': 14, 'W3Wed': 16, 'W3Fri': 18, 'W4Mon': 21, 'W4Wed': 23, 'W4Fri': 25}
+TIMEBOUND = re.compile(r'black friday|12\.12|harbolnas|christmas|natal|pasko|shutdown|slowdown|before december|12\.12 พรุ่งนี้|ปีใหม่|วันหยุดปลายปี|giáng sinh|cyber monday|year-end|akhir tahun|ber months|holiday', re.I)
+
+def fix_utm(text, cc, when):
+    return re.sub(r'utm_campaign=sns_' + cc.lower() + r'_\d{6}', f"utm_campaign=sns_{cc.lower()}_{when.strftime('%Y%m')}", text)
+
+def batch_jobs(cc, platforms, start=None, only=None, swaps=None):
     accts = jload(ACCOUNTS, {})[cc]
     folders = sorted(glob.glob(os.path.join(ROOT, 'output', cc, f'{cc}_*')))
     base = None; jobs = []
@@ -122,6 +128,8 @@ def batch_jobs(cc, platforms, start=None, only=None):
         pj = json.load(open(os.path.join(f, 'post.json')))
         if only and only not in (pj['post_id'], pj['slug']): continue
         d = dt.date.fromisoformat(pj['date'])
+        if start and swaps and pj['slot'] in swaps:   # move a post to another slot of the re-based month
+            d = dt.date.fromisoformat(json.load(open(os.path.join(folders[0], 'post.json')))['date']) + dt.timedelta(days=SLOT_DAYS[swaps[pj['slot']]])
         if start:
             base = base or dt.date.fromisoformat(json.load(open(os.path.join(folders[0], 'post.json')))['date'])
             d = start + (d - base)            # keep the Mon/Wed/Fri rhythm, re-based on --start
@@ -139,8 +147,11 @@ def batch_jobs(cc, platforms, start=None, only=None):
             elif fmt == 'reel':
                 m = dict(type='video' if pf == 'linkedin' else 'reel', files=[(os.path.join(f, 'reel_draft.mp4'), 'video')],
                          thumb=os.path.join(f, 'cover.png'))
-            jobs.append(dict(key=f"{pj['post_id']}|{pf}", platform=pf, accountId=accts[pf], at=local_time(pj, pf, d),
-                             description=caption(f, pf), folder=f, **m))
+            at = local_time(pj, pf, d); cap = fix_utm(caption(f, pf), cc, at)
+            slide_text = json.dumps(pj.get('slides') or [], ensure_ascii=False)
+            hits = sorted(set(x.lower() for x in TIMEBOUND.findall(cap + ' ' + slide_text)))
+            jobs.append(dict(key=f"{pj['post_id']}|{pf}", platform=pf, accountId=accts[pf], at=at, description=cap, folder=f,
+                             pillar=pj['pillar'], title_txt=pj['title'], slot=pj['slot'], timebound=hits, **m))
     return jobs
 
 def reel_jobs(rdir, platforms, at, cc):
@@ -188,6 +199,26 @@ def run(jobs, yes, allow_past, force):
     if not yes: print('\nDRY RUN — nothing uploaded or scheduled. Re-run with --yes to upload media and create these schedules.')
 
 # ---------------------------------------------------------------- commands
+def cmd_month(a):
+    """Re-base the 4-week batch of every country onto --start, write a review CSV, and dry-run (or --yes) it."""
+    start = dt.date.fromisoformat(a.start); swaps = dict(x.split(':') for x in a.swap) if a.swap else {}
+    for k, v in list(swaps.items()): swaps[v] = k                     # swaps are symmetric
+    rows = []; jobs_all = []
+    for cc in a.countries.split(','):
+        js = batch_jobs(cc, PLATFORMS, start, None, swaps); jobs_all += js
+        for j in js:
+            rows.append([cc, j['at'].strftime('%Y-%m-%d'), j['at'].strftime('%a'), j['at'].strftime('%H:%M %Z'), j['platform'], j['type'],
+                         j['pillar'], j['slot'], j['title_txt'], len(j['files']), '; '.join(j['timebound']), j['key']])
+    import csv
+    os.makedirs(os.path.dirname(a.out), exist_ok=True)
+    with open(a.out, 'w', newline='', encoding='utf-8-sig') as fh:
+        w = csv.writer(fh); w.writerow(['country', 'date', 'day', 'time_local', 'platform', 'repliz_type', 'pillar', 'orig_slot', 'title', 'media_files', 'time_bound_words (revise before posting)', 'key']); w.writerows(sorted(rows, key=lambda r: (r[1], r[0], r[4])))
+    print('plan written:', a.out, len(rows), 'schedules')
+    flagged = sorted(set((r[0], r[7], r[8]) for r in rows if r[10]))
+    print('posts with time-bound copy:', len(flagged))
+    for f in flagged: print('  ', *f)
+    if a.yes: run(jobs_all, True, False, False)
+
 def cmd_accounts(a):
     d = call('GET', '/public/account', query='page=1&limit=100')
     for x in d['docs']: print(f"{x['type']:12} {'ok ' if x.get('isConnected') else 'OFF'} {x['_id']}  {x.get('name')} @{x.get('username')}")
@@ -237,13 +268,16 @@ def main():
     r = sp.add_parser('reel'); r.add_argument('--dir', required=True); r.add_argument('--at', required=True); r.add_argument('--country')
     r.add_argument('--platforms', default=','.join(PLATFORMS)); r.add_argument('--allow-past', action='store_true'); r.add_argument('--force', action='store_true'); r.add_argument('--yes', action='store_true')
     r.add_argument('--media-dir'); r.add_argument('--media-base')
+    mo = sp.add_parser('month'); mo.add_argument('--start', required=True); mo.add_argument('--countries', default=','.join(TZ))
+    mo.add_argument('--swap', nargs='*', help='slot pairs to exchange, e.g. W2Fri:W3Wed'); mo.add_argument('--out', default=os.path.join(HERE, 'plans', 'plan.csv'))
+    mo.add_argument('--yes', action='store_true'); mo.add_argument('--media-dir'); mo.add_argument('--media-base')
     s = sp.add_parser('status'); s.add_argument('--country', choices=list(TZ)); s.add_argument('--status')
     d = sp.add_parser('delete'); d.add_argument('scheduleId'); d.add_argument('--yes', action='store_true')
     a = p.parse_args()
     if getattr(a, 'media_dir', None): MEDIA['dir'] = a.media_dir
     if getattr(a, 'media_base', None): MEDIA['base'] = a.media_base
     {'accounts': cmd_accounts, 'verify': cmd_verify, 'plan': lambda a: cmd_plan(a, False), 'push': lambda a: cmd_plan(a, a.yes),
-     'reel': cmd_reel, 'status': cmd_status, 'delete': cmd_delete}[a.cmd](a)
+     'reel': cmd_reel, 'month': cmd_month, 'status': cmd_status, 'delete': cmd_delete}[a.cmd](a)
 
 if __name__ == '__main__':
     main()
