@@ -13,4 +13,4 @@
 | 2026-12-04 | Fri | LinkedIn 08:30 SGT | IG/FB 12:30 SGT | EDU | carousel | Measuring PR: AVE is dead, here is what to report instead | `SG_2026-12-04_Fri_EDU_carousel_measuring-pr-ave-is-dead` |
 | 2026-12-07 | Mon | LinkedIn 08:30 SGT | IG/FB 12:30 SGT | EDU | carousel | PR calendar 2027 for Singapore brands | `SG_2026-12-07_Mon_EDU_carousel_pr-calendar-2027-singapore` |
 | 2026-12-09 | Wed | LinkedIn 08:30 SGT | IG/FB 20:00 SGT | FUN | reel | How much does Singapore trust the news? | `SG_2026-12-09_Wed_FUN_reels_singapore-trust-in-news` |
-| 2026-12-11 | Fri | LinkedIn 08:30 SGT | IG/FB 12:30 SGT | PROMO | single | Line up January news before the year-end slowdown | `SG_2026-12-11_Fri_PROMO_single_plan-january-news-before-slowdown` |
+| 2026-12-11 | Fri | LinkedIn 08:30 SGT | IG/FB 12:30 SGT | PROMO | single | Your first announcement of 2027? Make it in Q1 | `SG_2026-12-11_Fri_PROMO_single_first-news-of-2027-in-q1` |

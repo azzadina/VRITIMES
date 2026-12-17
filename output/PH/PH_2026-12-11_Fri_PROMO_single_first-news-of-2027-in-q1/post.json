@@ -1,0 +1,87 @@
+{
+  "post_id": "ph_20261211_promo",
+  "country": "PH",
+  "language": "en",
+  "date": "2026-12-11",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "first-news-of-2027-in-q1",
+  "title": "Your first announcement of 2027? Make it in Q1",
+  "hook": "January: newsrooms are back and looking for new stories. Is your first 2027 release ready? 🗓️",
+  "cta": "Check current pricing via the link",
+  "times": {
+    "linkedin": "08:30 PHT",
+    "instagram_facebook": "12:00 PHT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/ph?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_ph_202612&utm_content=ph_20261211_promo",
+    "facebook": "https://www.vritimes.com/ph?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_ph_202612&utm_content=ph_20261211_promo",
+    "linkedin": "https://www.vritimes.com/ph?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_ph_202612&utm_content=ph_20261211_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (PH) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/ph/service/pricing",
+      "short": "vritimes.com/ph/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Q1 2027",
+      "title": "First News of 2027? *Publish It* in Q1",
+      "items": [
+        "Published while newsrooms are hungry for new stories",
+        "Backlink to your launch or product page",
+        "Distribution report to review the campaign"
+      ],
+      "price": "Starts from — see link",
+      "src": "vritimes.com/ph/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "January: newsrooms are back and looking for new stories. Is your first 2027 release ready? 🗓️",
+    "lines": [
+      "Q1 is announcement season: new targets, launches and partnerships.",
+      "Announce early and you get more room in the media.",
+      "",
+      "With VRITIMES:",
+      "✓ Guaranteed media placement (count depends on plan)",
+      "✓ Backlink to your launch/product page",
+      "✓ Distribution report to review results",
+      "",
+      "Current plans & pricing: link in bio."
+    ],
+    "ig_cta": "Check current plans & pricing via the link in bio.",
+    "li_hook": "Q1 is the best window for business announcements.\nNewsrooms are back from the holiday break and looking for fresh stories.",
+    "li_body": [
+      "Annual targets, new products, expansion plans or partnerships signed late last year all carry the most news value early in the year, before the media calendar fills up again.",
+      "What you can do this month with VRITIMES:"
+    ],
+    "li_points": [
+      "Distribute your 2027 announcement with guaranteed media placement (count depends on plan).",
+      "Point the backlink to your launch or product page.",
+      "Use the distribution report to review Q1 and plan the next release."
+    ],
+    "li_close": "Current plans and pricing are on our official page.",
+    "fb": "Bagong taon, bagong balita! Start 2027 with an announcement. See VRITIMES plans here 👇"
+  },
+  "tags": [
+    "#MSMEPH",
+    "#PressReleasePH"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

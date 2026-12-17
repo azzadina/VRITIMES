@@ -13,4 +13,4 @@
 | 2026-12-04 | Fri | LinkedIn 08:30 น. | IG/FB 12:00 น. | EDU | carousel | เขียน boilerplate ให้นักข่าวคัดลอกไปใช้ได้ทันที | `TH_2026-12-04_Fri_EDU_carousel_khian-boilerplate` |
 | 2026-12-07 | Mon | LinkedIn 08:30 น. | IG/FB 12:00 น. | EDU | carousel | ปฏิทิน PR ปี 2570 สำหรับแบรนด์ไทย | `TH_2026-12-07_Mon_EDU_carousel_pathithin-pr-2570` |
 | 2026-12-09 | Wed | LinkedIn 08:30 น. | IG/FB 20:00 น. | FUN | reel | คนไทยรับข่าวจากไหน และเชื่อข่าวแค่ไหน | `TH_2026-12-09_Wed_FUN_reels_khon-thai-rap-khao-jak-nai` |
-| 2026-12-11 | Fri | LinkedIn 08:30 น. | IG/FB 12:00 น. | PROMO | single | ส่งข่าวก่อน 12.12 และวันหยุดปลายปี | `TH_2026-12-11_Fri_PROMO_single_song-khao-kon-wan-yut-plai-pi` |
+| 2026-12-11 | Fri | LinkedIn 08:30 น. | IG/FB 12:00 น. | PROMO | single | ข่าวแรกของปี 2570? ประกาศในไตรมาสแรก | `TH_2026-12-11_Fri_PROMO_single_khao-raek-pi-2570-nai-trai-mat-raek` |

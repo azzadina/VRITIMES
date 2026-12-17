@@ -13,4 +13,4 @@
 | 2026-12-04 | Fri | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | EDU | carousel | 5 kali kamu tidak perlu kirim rilis pers | `ID_2026-12-04_Fri_EDU_carousel_kapan-tidak-perlu-rilis-pers` |
 | 2026-12-07 | Mon | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | EDU | carousel | Kalender PR 2027: momen yang bisa disiapkan dari sekarang | `ID_2026-12-07_Mon_EDU_carousel_kalender-pr-2027` |
 | 2026-12-09 | Wed | LinkedIn 08:30 WIB | IG/FB 19:30 WIB | FUN | reel | Dari mana orang Indonesia dapat berita? | `ID_2026-12-09_Wed_FUN_reels_dari-mana-orang-indonesia-dapat-berita` |
-| 2026-12-11 | Fri | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | PROMO | single | Umumkan promo 12.12 sebelum 12.12 | `ID_2026-12-11_Fri_PROMO_single_umumkan-promo-sebelum-harbolnas` |
+| 2026-12-11 | Fri | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | PROMO | single | Rilis pertama 2027? Umumkan di kuartal pertama | `ID_2026-12-11_Fri_PROMO_single_rilis-pertama-2027-di-q1` |

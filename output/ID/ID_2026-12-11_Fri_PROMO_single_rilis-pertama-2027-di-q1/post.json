@@ -1,0 +1,87 @@
+{
+  "post_id": "id_20261211_promo",
+  "country": "ID",
+  "language": "id",
+  "date": "2026-12-11",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "rilis-pertama-2027-di-q1",
+  "title": "Rilis pertama 2027? Umumkan di kuartal pertama",
+  "hook": "Januari: redaksi kembali mencari cerita baru. Rilis pertama 2027 kamu sudah siap? 🗓️",
+  "cta": "Cek harga terbaru di link",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202612&utm_content=id_20261211_promo",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202612&utm_content=id_20261211_promo",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202612&utm_content=id_20261211_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (ID) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/id/service/pricing",
+      "short": "vritimes.com/id/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Awal 2027",
+      "title": "Rilis Pertama 2027? *Umumkan* di Q1",
+      "items": [
+        "Rilis tayang saat redaksi kembali mencari cerita baru",
+        "Backlink ke halaman produk atau toko Anda",
+        "Laporan distribusi untuk evaluasi kampanye"
+      ],
+      "price": "Harga mulai dari — cek link",
+      "src": "vritimes.com/id/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Januari: redaksi kembali mencari cerita baru. Rilis pertama 2027 kamu sudah siap? 🗓️",
+    "lines": [
+      "Awal tahun adalah momen pengumuman: target baru, produk baru, kemitraan baru.",
+      "Yang mengumumkan lebih awal punya ruang lebih besar di media.",
+      "",
+      "Dengan VRITIMES:",
+      "✓ Rilis tayang di media (penempatan sesuai paket)",
+      "✓ Backlink ke halaman produk/toko",
+      "✓ Laporan distribusi untuk evaluasi",
+      "",
+      "Harga & paket terbaru di link bio."
+    ],
+    "ig_cta": "Cek harga & paket terbaru di link bio.",
+    "li_hook": "Kuartal pertama adalah waktu terbaik untuk pengumuman bisnis.\nRedaksi kembali aktif dan mencari cerita baru setelah libur akhir tahun.",
+    "li_body": [
+      "Target tahunan, produk baru, ekspansi, atau kemitraan yang diteken di akhir tahun lalu: semuanya punya nilai berita paling tinggi di awal tahun, sebelum kalender media kembali padat.",
+      "Yang bisa Anda lakukan bulan ini lewat VRITIMES:"
+    ],
+    "li_points": [
+      "Distribusikan rilis pengumuman 2027 dengan penempatan media terjamin (jumlah sesuai paket).",
+      "Arahkan backlink ke halaman produk atau toko online Anda.",
+      "Gunakan laporan distribusi sebagai bahan evaluasi kuartal pertama."
+    ],
+    "li_close": "Detail paket dan harga terbaru ada di halaman resmi kami.",
+    "fb": "Awal tahun = waktu yang pas untuk pengumuman bisnis. Cek paket VRITIMES di sini 👇"
+  },
+  "tags": [
+    "#RilisPers",
+    "#UMKM"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

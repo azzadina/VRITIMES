@@ -204,6 +204,13 @@ def cmd_month(a):
     start = dt.date.fromisoformat(a.start); swaps = dict(x.split(':') for x in a.swap) if a.swap else {}
     for k, v in list(swaps.items()): swaps[v] = k                     # swaps are symmetric
     rows = []; jobs_all = []
+    for spec in (a.reel or []):                                     # extra reel packages: reels/ID/<slug>@2026-12-22T19:30
+        rdir, when = spec.split('@'); cc = os.path.basename(os.path.dirname(os.path.normpath(rdir)))
+        at = dt.datetime.fromisoformat(when); at = at if at.tzinfo else at.replace(tzinfo=ZoneInfo(TZ[cc]))
+        for j in reel_jobs(os.path.join(ROOT, rdir), PLATFORMS, at, cc):
+            j.update(pillar='REEL', title_txt=os.path.basename(rdir), slot='extra', timebound=[]); jobs_all.append(j)
+            rows.append([cc, j['at'].strftime('%Y-%m-%d'), j['at'].strftime('%a'), j['at'].strftime('%H:%M %Z'), j['platform'], j['type'],
+                         'REEL', 'extra (dashboard reel)', os.path.basename(rdir), 1, '', j['key']])
     for cc in a.countries.split(','):
         js = batch_jobs(cc, PLATFORMS, start, None, swaps); jobs_all += js
         for j in js:
@@ -217,6 +224,13 @@ def cmd_month(a):
     flagged = sorted(set((r[0], r[7], r[8]) for r in rows if r[10]))
     print('posts with time-bound copy:', len(flagged))
     for f in flagged: print('  ', *f)
+    if a.stage:                                                    # static-host mode: copy media only, no Repliz calls
+        if not (MEDIA['dir'] and MEDIA['base']): raise SystemExit('--stage needs --media-dir and --media-base')
+        n = 0
+        for j in jobs_all:
+            for path, kind in j['files']: upload(path, dry=False); n += 1
+            if j.get('thumb'): upload(j['thumb'], dry=False); n += 1
+        print('staged', n, 'media files into', MEDIA['dir'])
     if a.yes: run(jobs_all, True, False, False)
 
 def cmd_accounts(a):
@@ -271,6 +285,7 @@ def main():
     mo = sp.add_parser('month'); mo.add_argument('--start', required=True); mo.add_argument('--countries', default=','.join(TZ))
     mo.add_argument('--swap', nargs='*', help='slot pairs to exchange, e.g. W2Fri:W3Wed'); mo.add_argument('--out', default=os.path.join(HERE, 'plans', 'plan.csv'))
     mo.add_argument('--yes', action='store_true'); mo.add_argument('--media-dir'); mo.add_argument('--media-base')
+    mo.add_argument('--reel', nargs='*', help='extra reel packages, e.g. reels/ID/<slug>@2026-12-22T19:30'); mo.add_argument('--stage', action='store_true')
     s = sp.add_parser('status'); s.add_argument('--country', choices=list(TZ)); s.add_argument('--status')
     d = sp.add_parser('delete'); d.add_argument('scheduleId'); d.add_argument('--yes', action='store_true')
     a = p.parse_args()

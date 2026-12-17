@@ -118,7 +118,7 @@ dict(slot='W2Fri', pillar='PROMO', format='single', slug='satu-dashboard-tulis-s
    items=['Penempatan media terjamin per rilis (jumlah sesuai paket)', 'Backlink + dibagikan di kanal sosial VRITIMES', 'Laporan pasca-distribusi untuk atasan atau klien'],
    price='harga mulai dari — cek link', src=SRC_PRICE, ribbon=True)],
  cap=dict(
-  hook='Black Friday boleh diskon apa saja. Yang penting rilis kamu tetap tayang. 😉',
+  hook='Tahun baru, cara baru sebar rilis pers: cukup satu dashboard. 😉',
   lines=['VRITIMES menyatukan semuanya di satu dashboard:', '✓ Tulis & kirim rilis pers', '✓ Penempatan media terjamin per rilis (jumlah sesuai paket)', '✓ Backlink + dibagikan di kanal sosial VRITIMES', '✓ Laporan pasca-distribusi', '', 'Detail paket & harga terbaru: link di bio.'],
   ig_cta='Cek paket terbaru di link bio.',
   li_hook='Banyak tim marketing masih menyebar rilis lewat spreadsheet kontak, email satu per satu, dan tangkapan layar sebagai laporan.\nAda cara yang lebih rapi.',
@@ -246,18 +246,18 @@ dict(slot='W4Wed', pillar='FUN', format='reel', slug='dari-mana-orang-indonesia-
   fb='Fun fact: 57% orang Indonesia mendapat berita dari media sosial. Tapi tingkat kepercayaannya? Tonton sampai habis 👀')),
 
 # 12 ─────────────────────────────────────────────── W4 Fri PROMO single offer-led (local)
-dict(slot='W4Fri', pillar='PROMO', format='single', slug='umumkan-promo-sebelum-harbolnas',
- title='Umumkan promo 12.12 sebelum 12.12', cta='Cek harga terbaru di link', src=['PRICE', 'ID2'], tags=['#Harbolnas', '#UMKM'],
- slides=[dict(t='promo', tag='jelang 12.12', title='umumkan promo 12.12 *sebelum* 12.12',
-   items=['Rilis tayang di media sebelum puncak belanja', 'Backlink ke halaman promo atau toko Anda', 'Laporan distribusi untuk evaluasi kampanye'],
+dict(slot='W4Fri', pillar='PROMO', format='single', slug='rilis-pertama-2027-di-q1',
+ title='Rilis pertama 2027? Umumkan di kuartal pertama', cta='Cek harga terbaru di link', src=['PRICE'], tags=['#RilisPers', '#UMKM'],
+ slides=[dict(t='promo', tag='awal 2027', title='rilis pertama 2027? *umumkan* di Q1',
+   items=['Rilis tayang saat redaksi kembali mencari cerita baru', 'Backlink ke halaman produk atau toko Anda', 'Laporan distribusi untuk evaluasi kampanye'],
    price='harga mulai dari — cek link', src=SRC_PRICE, ribbon=True)],
  cap=dict(
-  hook='Harbolnas tinggal hitungan hari. Rilis promo kamu sudah siap? 🛒',
-  lines=['Harbolnas 2025 dilaporkan mencatat transaksi Rp36,4 triliun (ANTARA).', 'Di momen sebesar itu, yang muncul duluan di media yang dilirik.', '', 'Dengan VRITIMES:', '✓ Rilis tayang sebelum puncak belanja', '✓ Backlink ke halaman promo/toko', '✓ Laporan distribusi untuk evaluasi', '', 'Harga & paket terbaru di link bio.'],
+  hook='Januari: redaksi kembali mencari cerita baru. Rilis pertama 2027 kamu sudah siap? 🗓️',
+  lines=['Awal tahun adalah momen pengumuman: target baru, produk baru, kemitraan baru.', 'Yang mengumumkan lebih awal punya ruang lebih besar di media.', '', 'Dengan VRITIMES:', '✓ Rilis tayang di media (penempatan sesuai paket)', '✓ Backlink ke halaman produk/toko', '✓ Laporan distribusi untuk evaluasi', '', 'Harga & paket terbaru di link bio.'],
   ig_cta='Cek harga & paket terbaru di link bio.',
-  li_hook='Rilis promo akhir tahun yang terbit setelah puncak belanja hampir tidak punya nilai berita.\nWaktunya adalah sekarang.',
-  li_body=['Harbolnas 2025 dilaporkan mencatat transaksi Rp36,4 triliun (ANTARA). Persaingan perhatian di media pada pekan itu sangat ketat. Rilis yang terbit beberapa hari sebelumnya punya peluang lebih besar dikutip dan dibagikan.', 'Yang bisa Anda lakukan minggu ini lewat VRITIMES:'],
-  li_points=['Distribusikan rilis promo atau program 12.12 dengan penempatan media terjamin (jumlah sesuai paket).', 'Arahkan backlink ke halaman promo atau toko online Anda.', 'Gunakan laporan distribusi untuk evaluasi kampanye akhir tahun.'],
+  li_hook='Kuartal pertama adalah waktu terbaik untuk pengumuman bisnis.\nRedaksi kembali aktif dan mencari cerita baru setelah libur akhir tahun.',
+  li_body=['Target tahunan, produk baru, ekspansi, atau kemitraan yang diteken di akhir tahun lalu: semuanya punya nilai berita paling tinggi di awal tahun, sebelum kalender media kembali padat.', 'Yang bisa Anda lakukan bulan ini lewat VRITIMES:'],
+  li_points=['Distribusikan rilis pengumuman 2027 dengan penempatan media terjamin (jumlah sesuai paket).', 'Arahkan backlink ke halaman produk atau toko online Anda.', 'Gunakan laporan distribusi sebagai bahan evaluasi kuartal pertama.'],
   li_close='Detail paket dan harga terbaru ada di halaman resmi kami.',
-  fb='Jangan sampai rilis promo 12.12 kamu terbit setelah 12.12 😅 Cek paket VRITIMES di sini 👇')),
+  fb='Awal tahun = waktu yang pas untuk pengumuman bisnis. Cek paket VRITIMES di sini 👇')),
 ]

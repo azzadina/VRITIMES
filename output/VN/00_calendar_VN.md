@@ -13,4 +13,4 @@
 | 2026-12-04 | Fri | LinkedIn 08:30 (GMT+7) | IG/FB 11:30 (GMT+7) | EDU | carousel | 5 công thức tiêu đề thông cáo báo chí kèm ví dụ | `VN_2026-12-04_Fri_EDU_carousel_cong-thuc-tieu-de-thong-cao` |
 | 2026-12-07 | Mon | LinkedIn 08:30 (GMT+7) | IG/FB 11:30 (GMT+7) | EDU | carousel | Lịch PR 2027 cho thương hiệu Việt | `VN_2026-12-07_Mon_EDU_carousel_lich-pr-2027-viet-nam` |
 | 2026-12-09 | Wed | LinkedIn 08:30 (GMT+7) | IG/FB 20:00 (GMT+7) | FUN | reel | Ngày 21/6/1925 và tờ báo cách mạng đầu tiên | `VN_2026-12-09_Wed_FUN_reels_bao-thanh-nien-21-6-1925` |
-| 2026-12-11 | Fri | LinkedIn 08:30 (GMT+7) | IG/FB 11:30 (GMT+7) | PROMO | single | Công bố tin trước 12.12 và mùa Tết | `VN_2026-12-11_Fri_PROMO_single_cong-bo-tin-truoc-tet` |
+| 2026-12-11 | Fri | LinkedIn 08:30 (GMT+7) | IG/FB 11:30 (GMT+7) | PROMO | single | Tin đầu năm? Công bố trước Tết | `VN_2026-12-11_Fri_PROMO_single_cong-bo-tin-dau-nam-truoc-tet` |

@@ -12,7 +12,7 @@ loc = dict(cc='MY', uk=True, li_market='Malaysian',
   ex_quote='"Next-day delivery shouldn\'t be a Klang Valley privilege. The northern region is just the start."',
   subj_good=['"Data: 3 in 5 Klang Valley F&B SMEs raised prices in Q4"', '"Spokesperson: CFO on 2027 logistics costs"', '"Embargo 24/11, 9am: launch of …"'],
   anchor_bad='cheap SEO services KL', pov_sub='…along with hundreds of other emails today',
-  bf_hook='Black Friday can discount anything. Your credibility isn\'t one of them. 😉')
+  bf_hook='New year, tidier workflow: write, send and track your release in one place. 😉')
 S = shared(loc)
 SRC_PRICE = 'vritimes.com/my/service/pricing'
 
@@ -122,18 +122,18 @@ dict(slot='W4Wed', pillar='FUN', format='reel', slug='how-malaysians-get-their-n
   li_close='How does your team reuse media coverage on social today?',
   fb='Fun fact: 40% of Malaysians now get news on TikTok. But how much do they trust it? Watch to the end 👀')),
 # 12 ── W4 Fri PROMO offer-led
-dict(slot='W4Fri', pillar='PROMO', format='single', slug='announce-before-12-12-and-year-end',
- title='Get your year-end news out before 12.12', cta='Check current pricing via the link', src=['PRICE'], tags=['#12dot12', '#MalaysiaSME'],
- slides=[dict(t='promo', tag='before 12.12', title='year-end news? *publish it* before the rush',
-   items=['Published before peak shopping & holiday days', 'Backlink to your promo or product page', 'Distribution report to review the campaign'],
+dict(slot='W4Fri', pillar='PROMO', format='single', slug='first-news-of-2027-in-q1',
+ title='Your first announcement of 2027? Make it in Q1', cta='Check current pricing via the link', src=['PRICE'], tags=['#MalaysiaSME', '#PressReleaseMalaysia'],
+ slides=[dict(t='promo', tag='Q1 2027', title='first news of 2027? *publish it* in Q1',
+   items=['Published while newsrooms are hungry for new stories', 'Backlink to your launch or product page', 'Distribution report to review the campaign'],
    price='starts from — see link', src=SRC_PRICE, ribbon=True)],
  cap=dict(
-  hook='12.12 is tomorrow. Next year\'s announcements can start today. 🛒',
-  lines=['Year-end newsrooms fill up fast. Get in early:', '✓ Published before peak shopping & holiday days', '✓ Backlink to your promo/product page', '✓ Distribution report to review results', '', 'Latest plans & pricing: link in bio.'],
+  hook='January: newsrooms are back and looking for new stories. Is your first 2027 release ready? 🗓️',
+  lines=['Q1 is announcement season: new targets, launches and partnerships.', 'Announce early and you get more room in the media.', '', 'With VRITIMES:', '✓ Guaranteed media placement (count depends on plan)', '✓ Backlink to your launch/product page', '✓ Distribution report to review results', '', 'Current plans & pricing: link in bio.'],
   ig_cta='Check current plans & pricing via the link in bio.',
-  li_hook='A year-end release published after the peak has almost no news value.\nThe window is now, and it closes with the holidays.',
-  li_body=['Between 12.12, Christmas and New Year, newsrooms run lean and inboxes run full. Releases that land before the slowdown have a far better chance of being picked up and shared.', 'What you can do this week with VRITIMES:'],
-  li_points=['Distribute your year-end promo, results or January announcement with guaranteed media placement (count depends on plan).', 'Point the backlink to your promo or product page.', 'Use the distribution report to review the campaign and plan Q1.'],
+  li_hook='Q1 is the best window for business announcements.\nNewsrooms are back from the year-end break and looking for fresh stories.',
+  li_body=['Annual targets, new products, expansion plans or partnerships signed late last year all carry the most news value early in the year, before the media calendar fills up again.', 'What you can do this month with VRITIMES:'],
+  li_points=['Distribute your 2027 announcement with guaranteed media placement (count depends on plan).', 'Point the backlink to your launch or product page.', 'Use the distribution report to review Q1 and plan the next release.'],
   li_close='Current plans and pricing are on our official page.',
-  fb='Don\'t let your year-end news land after everyone\'s gone on leave 😅 See VRITIMES plans here 👇')),
+  fb='Start 2027 with news, not just resolutions. See VRITIMES plans here 👇')),
 ]

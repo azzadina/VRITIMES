@@ -13,4 +13,4 @@
 | 2026-12-04 | Fri | LinkedIn 08:30 MYT | IG/FB 12:30 MYT | EDU | carousel | Crisis communication: the first 24 hours | `MY_2026-12-04_Fri_EDU_carousel_crisis-communication-first-24-hours` |
 | 2026-12-07 | Mon | LinkedIn 08:30 MYT | IG/FB 12:30 MYT | EDU | carousel | PR calendar 2027 for Malaysian brands | `MY_2026-12-07_Mon_EDU_carousel_pr-calendar-2027-malaysia` |
 | 2026-12-09 | Wed | LinkedIn 08:30 MYT | IG/FB 20:30 MYT | FUN | reel | How Malaysians get their news | `MY_2026-12-09_Wed_FUN_reels_how-malaysians-get-their-news` |
-| 2026-12-11 | Fri | LinkedIn 08:30 MYT | IG/FB 12:30 MYT | PROMO | single | Get your year-end news out before 12.12 | `MY_2026-12-11_Fri_PROMO_single_announce-before-12-12-and-year-end` |
+| 2026-12-11 | Fri | LinkedIn 08:30 MYT | IG/FB 12:30 MYT | PROMO | single | Your first announcement of 2027? Make it in Q1 | `MY_2026-12-11_Fri_PROMO_single_first-news-of-2027-in-q1` |

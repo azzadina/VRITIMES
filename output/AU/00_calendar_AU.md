@@ -13,4 +13,4 @@
 | 2026-12-04 | Fri | LinkedIn 08:00 AEDT | IG/FB 12:00 AEDT | EDU | carousel | Press release embargoes, explained | `AU_2026-12-04_Fri_EDU_carousel_press-release-embargoes-explained` |
 | 2026-12-07 | Mon | LinkedIn 08:00 AEDT | IG/FB 12:00 AEDT | EDU | carousel | PR calendar 2027 for Australian businesses | `AU_2026-12-07_Mon_EDU_carousel_pr-calendar-2027-australia` |
 | 2026-12-09 | Wed | LinkedIn 08:00 AEDT | IG/FB 19:30 AEDT | FUN | reel | 69% of Australians avoid the news sometimes or often | `AU_2026-12-09_Wed_FUN_reels_australians-avoiding-the-news` |
-| 2026-12-11 | Fri | LinkedIn 08:00 AEDT | IG/FB 12:00 AEDT | PROMO | single | Get your news out before the Christmas shutdown | `AU_2026-12-11_Fri_PROMO_single_publish-before-christmas-shutdown` |
+| 2026-12-11 | Fri | LinkedIn 08:00 AEDT | IG/FB 12:00 AEDT | PROMO | single | Your first announcement of 2027? Make it in Q1 | `AU_2026-12-11_Fri_PROMO_single_first-news-of-2027-in-q1` |

@@ -1,0 +1,84 @@
+{
+  "post_id": "vn_20261211_promo",
+  "country": "VN",
+  "language": "vn",
+  "date": "2026-12-11",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "cong-bo-tin-dau-nam-truoc-tet",
+  "title": "Tin đầu năm? Công bố trước Tết",
+  "hook": "Tết đang đến gần, toà soạn sắp vào mùa nghỉ. Tin đầu năm của bạn đã lên báo chưa? 🧧",
+  "cta": "Xem giá mới nhất qua link",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202612&utm_content=vn_20261211_promo",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202612&utm_content=vn_20261211_promo",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202612&utm_content=vn_20261211_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (VN) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/vn/service/pricing",
+      "short": "vritimes.com/vn/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Trước Tết",
+      "title": "Tin đầu năm? *Công bố* trước Tết",
+      "items": [
+        "Đăng tải trước kỳ nghỉ Tết Nguyên Đán",
+        "Backlink tới trang sản phẩm hoặc khuyến mãi Tết",
+        "Báo cáo phân phối để đánh giá chiến dịch"
+      ],
+      "price": "Giá chỉ từ — xem link",
+      "src": "vritimes.com/vn/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Tết đang đến gần, toà soạn sắp vào mùa nghỉ. Tin đầu năm của bạn đã lên báo chưa? 🧧",
+    "lines": [
+      "Đi trước khi toà soạn bước vào kỳ nghỉ Tết:",
+      "✓ Đăng tải trước Tết",
+      "✓ Backlink tới trang sản phẩm/khuyến mãi",
+      "✓ Báo cáo phân phối để đánh giá",
+      "",
+      "Gói và giá mới nhất: link ở bio."
+    ],
+    "ig_cta": "Xem gói và giá mới nhất qua link ở bio.",
+    "li_hook": "Thông cáo đầu năm đăng sau Tết sẽ phải cạnh tranh với hàng loạt tin khai xuân.\nThời điểm phù hợp là bây giờ.",
+    "li_body": [
+      "Những tuần trước Tết Nguyên Đán, các toà soạn và đội truyền thông đều bận rộn, hộp thư luôn đầy. Thông cáo về kế hoạch 2027, sản phẩm mới hay chương trình Tết được gửi sớm có nhiều cơ hội được đăng và chia sẻ hơn.",
+      "Những gì bạn có thể làm ngay tuần này với VRITIMES:"
+    ],
+    "li_points": [
+      "Phân phối thông cáo kế hoạch 2027 hoặc chương trình Tết với cam kết đăng tải trên báo (số lượng theo gói).",
+      "Đặt backlink tới trang sản phẩm hoặc khuyến mãi.",
+      "Dùng báo cáo phân phối để đánh giá chiến dịch và lên kế hoạch quý I."
+    ],
+    "li_close": "Gói dịch vụ và giá mới nhất có trên trang chính thức của chúng tôi.",
+    "fb": "Đừng để tin đầu năm của bạn lên báo khi mọi người đã nghỉ Tết 😅 Xem các gói VRITIMES tại đây 👇"
+  },
+  "tags": [
+    "#thongcaobaochi",
+    "#doanhnghiep"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}
