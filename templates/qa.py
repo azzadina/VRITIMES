@@ -10,7 +10,7 @@ for cc in ['ID','MY','PH','SG','AU','TH','VN']:
         need += {'carousel':['linkedin_carousel.pdf','slides/01.png'],'reel':['cover.png','reel_script.md','reel_draft.mp4'],'single':['image.png']}[fmt]
         for f in need:
             if not os.path.exists(f'{d}/{f}'): issues.append((fn,'missing '+f))
-        if not re.match(rf'{cc}_\d{{4}}-\d\d-\d\d_(Mon|Tue|Wed|Thu|Fri|Sat)_(EDU|FUN|PROMO|VIRAL)_(carousel|reels|single)_[a-z0-9-]+$', fn): issues.append((fn,'bad name'))
+        if not re.match(rf'{cc}_\d{{4}}-\d\d-\d\d_(Mon|Tue|Wed|Thu|Fri|Sat|Sun)_(EDU|FUN|PROMO|VIRAL)_(carousel|reels|single)_[a-z0-9-]+$', fn): issues.append((fn,'bad name'))
         ig = open(f'{d}/caption_instagram.txt').read(); fb = open(f'{d}/caption_facebook.txt').read(); li = open(f'{d}/caption_linkedin.txt').read()
         hook = ig.split('\n')[0]
         if len(hook) > 125: issues.append((fn, f'IG hook {len(hook)} chars'))

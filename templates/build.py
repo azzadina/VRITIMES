@@ -110,7 +110,7 @@ def build(cc, only=None, render=True):
     for idx, post in enumerate(meta.POSTS):
         post = casing.apply(post, lang)
         slot = ORDER[idx]; assert post['slot'] == slot, (cc, post['slot'], slot)
-        d = START + datetime.timedelta(days=SLOTS[slot])
+        d = START + datetime.timedelta(days=post.get('day_offset', SLOTS[slot]))  # per-post override
         fn = folder_name(cc, post, d); pid = post_id(cc, post, d); pdir = os.path.join(base, fn)
         if only and only not in fn: continue
         # remove stale folders of same slot

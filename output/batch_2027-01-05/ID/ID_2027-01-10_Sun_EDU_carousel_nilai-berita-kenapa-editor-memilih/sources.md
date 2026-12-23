@@ -1,4 +1,4 @@
-# Sources — ID_2027-01-05_Tue_EDU_carousel_nilai-berita-kenapa-editor-memilih
+# Sources — ID_2027-01-10_Sun_EDU_carousel_nilai-berita-kenapa-editor-memilih
 
 Access date: 2026-11-12
 

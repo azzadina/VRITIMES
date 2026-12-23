@@ -40,3 +40,10 @@ python3 automation/repliz/repliz.py delete <scheduleId> --yes
 Safety: past times are refused (Repliz would publish them within a minute) unless `--allow-past`; every created
 schedule is recorded in `state.json`, so re-running never creates duplicates (`--force` overrides).
 **Before re-basing dates, check time-bound copy** (Black Friday, 12.12, Harbolnas, Christmas slowdown, PR calendar 2027).
+
+## Batch folders (keep post.json dates)
+```bash
+REPLIZ_OUTPUT=$PWD/output/batch_2027-01-05 python3 automation/repliz/repliz.py month --start asis \
+  --out automation/repliz/plans/2027-01-05_to_2027-01-29.csv \
+  --media-dir /path/to/vritimes-media --media-base https://azzadina.github.io/vritimes-media --stage   # then push media, check URLs, re-run with --yes
+```

@@ -122,7 +122,7 @@ def fix_utm(text, cc, when):
 
 def batch_jobs(cc, platforms, start=None, only=None, swaps=None):
     accts = jload(ACCOUNTS, {})[cc]
-    folders = sorted(glob.glob(os.path.join(ROOT, 'output', cc, f'{cc}_*')))
+    folders = sorted(glob.glob(os.path.join(os.environ.get('REPLIZ_OUTPUT') or os.path.join(ROOT, 'output'), cc, f'{cc}_*')))
     base = None; jobs = []
     for f in folders:
         pj = json.load(open(os.path.join(f, 'post.json')))
@@ -201,7 +201,7 @@ def run(jobs, yes, allow_past, force):
 # ---------------------------------------------------------------- commands
 def cmd_month(a):
     """Re-base the 4-week batch of every country onto --start, write a review CSV, and dry-run (or --yes) it."""
-    start = dt.date.fromisoformat(a.start); swaps = dict(x.split(':') for x in a.swap) if a.swap else {}
+    start = None if a.start == 'asis' else dt.date.fromisoformat(a.start); swaps = dict(x.split(':') for x in a.swap) if a.swap else {}
     for k, v in list(swaps.items()): swaps[v] = k                     # swaps are symmetric
     rows = []; jobs_all = []
     for spec in (a.reel or []):                                     # extra reel packages: reels/ID/<slug>@2026-12-22T19:30
@@ -282,7 +282,7 @@ def main():
     r = sp.add_parser('reel'); r.add_argument('--dir', required=True); r.add_argument('--at', required=True); r.add_argument('--country')
     r.add_argument('--platforms', default=','.join(PLATFORMS)); r.add_argument('--allow-past', action='store_true'); r.add_argument('--force', action='store_true'); r.add_argument('--yes', action='store_true')
     r.add_argument('--media-dir'); r.add_argument('--media-base')
-    mo = sp.add_parser('month'); mo.add_argument('--start', required=True); mo.add_argument('--countries', default=','.join(TZ))
+    mo = sp.add_parser('month'); mo.add_argument('--start', required=True, help="Monday to re-base on, or 'asis' to keep post.json dates (set REPLIZ_OUTPUT for a batch folder)"); mo.add_argument('--countries', default=','.join(TZ))
     mo.add_argument('--swap', nargs='*', help='slot pairs to exchange, e.g. W2Fri:W3Wed'); mo.add_argument('--out', default=os.path.join(HERE, 'plans', 'plan.csv'))
     mo.add_argument('--yes', action='store_true'); mo.add_argument('--media-dir'); mo.add_argument('--media-base')
     mo.add_argument('--reel', nargs='*', help='extra reel packages, e.g. reels/ID/<slug>@2026-12-22T19:30'); mo.add_argument('--stage', action='store_true')

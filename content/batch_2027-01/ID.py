@@ -10,7 +10,8 @@ CI26 = 'Cision, State of the Media 2026'
 
 POSTS = [
 # 1 ── W1Tue EDU carousel: nilai berita
-dict(slot='W1Tue', pillar='EDU', format='carousel', slug='nilai-berita-kenapa-editor-memilih',
+dict(slot='W1Tue', day_offset=6, pillar='EDU', format='carousel', slug='nilai-berita-kenapa-editor-memilih',  # moved to Sun 10 Jan (5 Jan = Isra Mikraj + existing reel)
+
  title='Kenapa editor memilih cerita tertentu: 15 nilai berita yang sudah diuji', cta='Simpan dan cek cerita berikutnya', src=['HN'], tags=['#NilaiBerita', '#TipsPR'],
  slides=[
   dict(t='cover', tag='rilis pers 101', title='kenapa editor memilih *cerita lain*, bukan cerita kamu', sub='15 nilai berita, sudah diuji'),

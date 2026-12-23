@@ -7,7 +7,7 @@ Status: **rendered, QA passed (84 posts, 0 issues; blue ≥ 90% on every image, 
    Both promos per country say "current pricing — see link" and quote no numbers. If you have a current promo, add `research/promo.md` and we update the W4Fri promos.
 2. **Double posting days, 5–16 Jan.** This batch posts Tue/Thu/Sat on top of the scheduled Mon/Wed/Fri batch, so those two weeks have ~6 posts/week per country.
    **ID only:** Tue 5 Jan already has a scheduled reel (and it is Isra Mikraj, a national holiday) — the new news-values carousel lands on the same day.
-   Options: keep, or move ID W1Tue to Sun 10 Jan. Tell us which.
+   → Decided: ID W1Tue moved to **Sun 10 Jan** (folder ID_2027-01-10_Sun_…).
 3. **Week 2 promo spacing.** No promo in 5–16 Jan in this batch (the existing batch has one on Fri 15 Jan). Promos here: Fri 22 and Fri 29 Jan.
 4. **Instagram.** Calendars mark SG / AU / VN as Facebook + LinkedIn only (no Instagram account in Repliz). IG captions are still written for those countries in case an account is added.
 5. **Secondary / search-index sources** (verified via search index of the official page, not a full read): SingStat 369.5k SMEs (SG), ASBFEO 5.36m jobs (AU, 2024 release),

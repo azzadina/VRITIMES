@@ -2,9 +2,9 @@
 
 | Date | Day | Time (local) | Pillar | Format | Title | Folder |
 |---|---|---|---|---|---|---|
-| 2027-01-05 | Tue | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | EDU | carousel | Kenapa editor memilih cerita tertentu: 15 nilai berita yang sudah diuji | `ID_2027-01-05_Tue_EDU_carousel_nilai-berita-kenapa-editor-memilih` |
 | 2027-01-07 | Thu | LinkedIn 08:30 WIB | IG/FB 19:30 WIB | FUN | single | Lebih dari 64 juta UMKM menyumbang lebih dari 60% PDB | `ID_2027-01-07_Thu_FUN_single_64-juta-umkm-60-persen-pdb` |
 | 2027-01-09 | Sat | LinkedIn 08:30 WIB | IG/FB 19:30 WIB | VIRAL | single | Unpopular opinion: blast rilis ke 500 email bukan strategi | `ID_2027-01-09_Sat_VIRAL_single_unpopular-opinion-jangan-blast-500-email` |
+| 2027-01-10 | Sun | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | EDU | carousel | Kenapa editor memilih cerita tertentu: 15 nilai berita yang sudah diuji | `ID_2027-01-10_Sun_EDU_carousel_nilai-berita-kenapa-editor-memilih` |
 | 2027-01-12 | Tue | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | EDU | carousel | Model PESO: di mana posisi rilis pers | `ID_2027-01-12_Tue_EDU_carousel_model-peso-posisi-rilis-pers` |
 | 2027-01-14 | Thu | LinkedIn 08:30 WIB | IG/FB 12:00 WIB | EDU | carousel | Tulis ulang lead dengan piramida terbalik | `ID_2027-01-14_Thu_EDU_carousel_piramida-terbalik-tulis-ulang-lead` |
 | 2027-01-16 | Sat | LinkedIn 08:30 WIB | IG/FB 19:30 WIB | FUN | carousel | Jurnalis di 2026 dalam 6 angka | `ID_2027-01-16_Sat_FUN_carousel_jurnalis-2026-dalam-6-angka` |
