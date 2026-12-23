@@ -1,0 +1,80 @@
+{
+  "post_id": "vn_20270107_fun",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-07",
+  "day": "Thu",
+  "slot": "W1Thu",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "doanh-nghiep-nho-va-vua-chiem-97-phan-tram",
+  "title": "Doanh nghiệp nhỏ và vừa chiếm khoảng 97% tổng số doanh nghiệp",
+  "hook": "Doanh nghiệp nhỏ và vừa chiếm khoảng 97% tổng số doanh nghiệp Việt Nam. Bao nhiêu trong số đó từng lên báo? 🤔",
+  "cta": "Tag một chủ doanh nghiệp có câu chuyện đáng lên báo",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "20:00 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270107_fun",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270107_fun",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270107_fun"
+  },
+  "sources": [
+    {
+      "name": "VCCI (dẫn Bộ KH&ĐT)",
+      "title": "Doanh nghiệp nhỏ và vừa cần cơ chế thực chất, cơ hội bình đẳng",
+      "year": 2024,
+      "url": "https://www.vcci.com.vn/tin-tuc/doanh-nghiep-nho-va-vua-can-co-che-thuc-chat-co-hoi-binh-dang",
+      "short": "VCCI / Bộ KH&ĐT"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun fact",
+      "pre": "Doanh nghiệp nhỏ và vừa chiếm khoảng",
+      "big": "97%",
+      "label": "tổng số *doanh nghiệp* Việt Nam",
+      "body": "Phần lớn câu chuyện kinh doanh nằm ở đây. Nhưng chỉ một phần nhỏ từng được viết thành tin mà toà soạn dùng được.",
+      "sub": "Có tin? Viết thông cáo",
+      "src": "VCCI / Bộ KH&ĐT"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Doanh nghiệp nhỏ và vừa chiếm khoảng 97% tổng số doanh nghiệp Việt Nam. Bao nhiêu trong số đó từng lên báo? 🤔",
+    "lines": [
+      "Theo Bộ KH&ĐT (VCCI dẫn lại):",
+      "• DNNVV chiếm khoảng 97% tổng số doanh nghiệp",
+      "",
+      "Mở chi nhánh, đơn hàng xuất khẩu đầu tiên, tuyển thêm 30 người ở một tỉnh: đó đều là chất liệu cho báo địa phương và báo kinh tế.",
+      "Phần lớn chưa từng được viết thành thông cáo mà toà soạn dùng ngay được."
+    ],
+    "li_hook": "Doanh nghiệp nhỏ và vừa chiếm khoảng 97% tổng số doanh nghiệp Việt Nam (Bộ KH&ĐT, qua VCCI).\nTỷ lệ của họ trên trang tin kinh tế nhỏ hơn nhiều.",
+    "li_body": [
+      "Con số này thường được đọc như một chỉ số kinh tế. Chúng tôi đọc nó như một khoảng trống truyền thông: phần lớn doanh nghiệp có câu chuyện, nhưng hiếm khi kể theo định dạng mà nhà báo dùng được.",
+      "Những câu chuyện báo địa phương và báo kinh tế thường đăng khi được chuẩn bị tốt:"
+    ],
+    "li_points": [
+      "Tuyển dụng: việc làm mới tại một địa phương, có số lượng và góc nhìn con người.",
+      "Mở rộng: chi nhánh hoặc nhà xưởng mới, kèm vốn đầu tư và công suất.",
+      "Xuất khẩu: lô hàng đầu tiên sang thị trường mới, kèm sản lượng và điểm đến.",
+      "Tác động: nông dân, nhà cung cấp hoặc cộng đồng được hưởng lợi, có số liệu."
+    ],
+    "li_close": "Nếu bạn điều hành một doanh nghiệp nhỏ và vừa, điều nào trong bốn điều trên đã xảy ra ở doanh nghiệp bạn năm qua?",
+    "fb": "Fun fact: doanh nghiệp nhỏ và vừa chiếm khoảng 97% tổng số doanh nghiệp Việt Nam. Nếu doanh nghiệp bạn là một trong số đó, câu chuyện của bạn cũng đáng được đưa tin 💙"
+  },
+  "tags": [
+    "#doanhnghiep",
+    "#FunFact"
+  ],
+  "price_status": null
+}

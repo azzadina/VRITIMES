@@ -1,0 +1,132 @@
+{
+  "post_id": "th_20270116_fun",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-16",
+  "day": "Sat",
+  "slot": "W2Sat",
+  "pillar": "FUN",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "nakkhao-pi-2026-nai-6-tua-lek",
+  "title": "นักข่าวในปี 2026 ใน 6 ตัวเลข",
+  "hook": "นักข่าวปี 2026 ใน 6 ตัวเลข ตัวเลขที่ 5 อาจเปลี่ยนวิธีที่ทีมคุณใช้ AI 🤖",
+  "cta": "แชร์ให้ทีมสื่อสาร",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "20:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270116_fun",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270116_fun",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270116_fun"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Fun Fact",
+      "title": "นักข่าวปี 2026 *ใน 6 ตัวเลข*",
+      "sub": "สำรวจนักข่าว 1,800+ คน",
+      "icons": [
+        "news",
+        "chart",
+        "mega"
+      ],
+      "art": "frames"
+    },
+    {
+      "t": "stat",
+      "big": "50%",
+      "label": "บอกว่า *ข่าวลวง* คือความท้าทายที่ใหญ่ที่สุด",
+      "body": "ทำข่าวให้ตรวจสอบง่าย: มีผู้ให้ข้อมูลระบุชื่อ ตัวเลขมีแหล่งที่มา ผู้ติดต่อที่ติดต่อได้จริง",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "49%",
+      "label": "เจอปัญหา *ทรัพยากรจำกัด*",
+      "body": "ทีมเล็กลง งานมากขึ้น ข่าวที่นำไปใช้ได้ทันทีจึงได้เปรียบ",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "62%",
+      "label": "ใช้ *LinkedIn* ทำงาน มากที่สุด",
+      "body": "เพจบริษัทและโปรไฟล์ผู้บริหารคือส่วนหนึ่งของห้องข่าวของคุณแล้ว",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "53%",
+      "label": "ไม่เห็นด้วยที่คน PR *ใช้ AI*",
+      "body": "เห็นด้วยเพียง 21% สิ่งที่กังวล: สแปม งานเขียนคุณภาพต่ำ และไม่เป็นส่วนตัว",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "84%",
+      "label": "ยินดีรับ *อีเมลแนะนำตัว*",
+      "body": "แม้ยังไม่มีเรื่องจะ pitch แนะนำตัวก่อนที่คุณจะต้องการ",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "cta",
+      "title": "สิ่งนี้หมายถึงอะไรกับ *ข่าวชิ้นถัดไป*",
+      "items": [
+        "ทุกข้อเท็จจริงต้องตรวจสอบได้",
+        "เขียนให้โต๊ะข่าวที่งานล้นมือนำไปใช้ได้ทันที",
+        "ใช้ AI ช่วยร่าง แต่ไม่ใช่กับข้อเท็จจริงหรือคำพูด"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "นักข่าวปี 2026 ใน 6 ตัวเลข ตัวเลขที่ 5 อาจเปลี่ยนวิธีที่ทีมคุณใช้ AI 🤖",
+    "lines": [
+      "จาก Cision State of the Media 2026 (นักข่าว 1,800+ คน):",
+      "",
+      "50% → ข่าวลวงคือความท้าทายใหญ่ที่สุด",
+      "49% → ทรัพยากรจำกัด",
+      "62% → LinkedIn คือแพลตฟอร์มทำงานอันดับหนึ่ง",
+      "53% → ไม่เห็นด้วยที่คน PR ใช้ AI (เห็นด้วย 21%)",
+      "84% → ยินดีรับอีเมลแนะนำตัว แม้ยังไม่มีเรื่อง",
+      "",
+      "สรุป: ข้อเท็จจริงที่ตรวจสอบได้ ข่าวที่พร้อมลง และ pitch ที่เป็นมนุษย์"
+    ],
+    "li_hook": "53% ของนักข่าวไม่เห็นด้วยที่คน PR ใช้ AI เห็นด้วยเพียง 21%\nนี่คือหนึ่งในหกตัวเลขจากรายงาน Cision 2026 ที่ควรแชร์ให้ทีม",
+    "li_body": [
+      "Cision สำรวจนักข่าวกว่า 1,800 คนสำหรับรายงาน State of the Media 2026 มีหลายข้อที่สำคัญสำหรับทุกคนที่ส่งข่าวถึงกองบรรณาธิการ:"
+    ],
+    "li_points": [
+      "50% บอกว่าข่าวลวงคือความท้าทายใหญ่ที่สุด สูงกว่าปัญหาทรัพยากรจำกัด (49%) เล็กน้อย",
+      "62% ใช้ LinkedIn ในการทำงาน มากที่สุด ตามด้วย Instagram (54%) และ Facebook (53%)",
+      "เรื่อง AI สิ่งที่นักข่าวกังวลคือสแปม งานเขียนคุณภาพต่ำ และการขาดความเป็นส่วนตัว ไม่ใช่ตัวเครื่องมือ",
+      "84% บอกว่าวิธีเริ่มความสัมพันธ์ที่ดีที่สุดคืออีเมลแนะนำตัวง่ายๆ แม้ยังไม่มีเรื่อง"
+    ],
+    "li_close": "หลักของเรา: ใช้ AI ช่วยร่าง แต่ไม่ใช้แต่งข้อเท็จจริงหรือคำพูด และทำให้ทุกตัวเลขในข่าวตรวจสอบได้ง่าย ตัวเลขไหนทำให้คุณแปลกใจที่สุด?",
+    "fb": "นักข่าวปี 2026 เจออะไรบ้าง? หกตัวเลขจากการสำรวจนักข่าว 1,800+ คน 👇"
+  },
+  "tags": [
+    "#วงการข่าว",
+    "#FunFact"
+  ],
+  "price_status": null
+}

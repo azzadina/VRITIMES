@@ -1,0 +1,92 @@
+{
+  "post_id": "id_20270122_promo",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-22",
+  "day": "Fri",
+  "slot": "W3Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "c",
+  "slug": "satu-rilis-tiga-lapis-jangkauan",
+  "title": "Satu rilis, tiga lapis jangkauan",
+  "hook": "Satu rilis pers, tiga tempat ia terus bekerja untuk bisnismu. 💙",
+  "cta": "Lihat paket lewat link",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270122_promo",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270122_promo",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270122_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Service page (ID)",
+      "year": 2026,
+      "url": "https://www.vritimes.com/id/service",
+      "short": "vritimes.com/id/service"
+    },
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (ID) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/id/service/pricing",
+      "short": "vritimes.com/id/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Cara Kerja Vritimes",
+      "title": "Satu Rilis. *Tiga* Tempat Ia Bekerja Untukmu.",
+      "tsize": 92,
+      "items": [
+        "**Jaringan media**: penempatan terjamin per rilis (jumlah sesuai paket)",
+        "**Halaman rilis** dengan backlink ke website kamu",
+        "**Kanal sosial VRITIMES** + laporan pasca-distribusi"
+      ],
+      "price": "Paket & harga terbaru — cek link",
+      "src": "vritimes.com/id/service",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Satu rilis pers, tiga tempat ia terus bekerja untuk bisnismu. 💙",
+    "lines": [
+      "Dengan VRITIMES, satu rilis tayang di:",
+      "",
+      "1️⃣ Jaringan media kami: penempatan terjamin per rilis (jumlah sesuai paket)",
+      "2️⃣ Halaman rilis kamu, dengan backlink ke website",
+      "3️⃣ Kanal sosial VRITIMES, plus laporan pasca-distribusi",
+      "",
+      "Tulis, kirim, dan pantau dari satu dashboard."
+    ],
+    "ig_cta": "Cek paket dan harga terbaru di link bio.",
+    "li_hook": "Rilis pers seharusnya tidak hilang sehari setelah terbit.\nIni tiga tempat satu rilis VRITIMES terus bekerja.",
+    "li_body": [
+      "VRITIMES adalah platform distribusi rilis pers untuk startup dan UMKM: buat, distribusikan, dan lihat laporannya dari satu dashboard. Setiap rilis bekerja di tiga lapis:"
+    ],
+    "li_points": [
+      "Earned: penempatan terjamin di jaringan media kami (jumlah sesuai paket).",
+      "Owned: halaman rilis dengan backlink ke website Anda.",
+      "Shared: rilis dibagikan di kanal sosial VRITIMES, lalu Anda menerima laporan pasca-distribusi untuk atasan atau klien."
+    ],
+    "li_close": "Detail paket dan harga terbaru ada di halaman harga. Kami tidak mencantumkan angka di post karena paket bisa berubah; link selalu menampilkan versi terbaru.",
+    "fb": "Satu rilis pers, tiga lapis jangkauan: jaringan media, halaman rilis dengan backlink, dan kanal sosial VRITIMES. Lihat cara kerjanya 👇"
+  },
+  "tags": [
+    "#RilisPers",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

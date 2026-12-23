@@ -1,0 +1,146 @@
+{
+  "post_id": "vn_20270118_edu",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-18",
+  "day": "Mon",
+  "slot": "W3Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "checklist-press-kit-bien-tap-vien-mo",
+  "title": "Checklist press kit mà biên tập viên thật sự mở",
+  "hook": "Checklist press kit mà biên tập viên thật sự mở (gợi ý: một đường link, không phải chín tệp đính kèm). 📁",
+  "cta": "Lưu lại làm checklist press kit",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270118_edu",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270118_edu",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270118_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Checklist PR",
+      "title": "Checklist press kit biên tập viên *thật sự mở*",
+      "sub": "Một đường link, không phải chín tệp đính kèm"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "muốn *dữ liệu thuyết phục* trong pitch",
+      "body": "Đưa số liệu vào fact sheet, ghi nguồn ngay cạnh từng con số.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "45%",
+      "label": "muốn *tin embargo hoặc tiếp cận sớm*",
+      "body": "Nếu câu chuyện chờ được, hãy cho nhà báo chủ chốt thời gian. Ghi rõ ngày, giờ và múi giờ embargo.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "Những thứ *bắt buộc*",
+      "items": [
+        "Thông cáo dạng văn bản (kèm link trang đăng)",
+        "3–5 ảnh độ phân giải cao có chú thích & ghi nguồn",
+        "File logo: màu + trắng, PNG/SVG",
+        "Fact sheet: số liệu, ngày tháng, nguồn",
+        "Tiểu sử + ảnh người phát ngôn",
+        "Đầu mối nghe máy được ngay hôm đó"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Làm cho *phù hợp địa phương*",
+      "body": "Ở Việt Nam, chuẩn bị fact sheet và chú thích ảnh bằng **tiếng Việt có dấu đầy đủ** (thêm tiếng Anh nếu gửi báo kinh tế tiếng Anh). Ghi giờ embargo theo **giờ Việt Nam (GMT+7)** và tránh gửi sát kỳ nghỉ Tết."
+    },
+    {
+      "t": "compare",
+      "title": "Thứ được *mở*",
+      "left": {
+        "h": "Bị bỏ qua",
+        "items": [
+          "9 tệp đính kèm, 40 MB",
+          "IMG_2031.jpg",
+          "Logo dán trong file Word"
+        ]
+      },
+      "right": {
+        "h": "Được mở",
+        "items": [
+          "Một link thư mục",
+          "ra-mat_anh1_nguon.jpg",
+          "Logo PNG + SVG"
+        ]
+      }
+    },
+    {
+      "t": "cta",
+      "title": "Làm một lần, *cập nhật mỗi lần ra mắt*",
+      "items": [
+        "Một thư mục dùng lâu dài",
+        "Thư mục con theo ngày cho mỗi thông báo",
+        "Kiểm tra mọi link trước khi gửi"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Checklist press kit mà biên tập viên thật sự mở (gợi ý: một đường link, không phải chín tệp đính kèm). 📁",
+    "lines": [
+      "Khảo sát Cision 2026 với 1.800+ nhà báo:",
+      "• 47% muốn dữ liệu thuyết phục trong pitch",
+      "• 45% muốn tin embargo hoặc tiếp cận sớm",
+      "",
+      "Press kit của bạn:",
+      "✓ Thông cáo dạng văn bản + link",
+      "✓ 3–5 ảnh độ phân giải cao có chú thích",
+      "✓ File logo (PNG + SVG)",
+      "✓ Fact sheet có nguồn",
+      "✓ Tiểu sử + ảnh người phát ngôn",
+      "✓ Đầu mối nghe máy được"
+    ],
+    "li_hook": "47% nhà báo muốn dữ liệu thuyết phục trong pitch. 45% muốn tin embargo hoặc tiếp cận sớm.\nMột press kit tốt đáp ứng cả hai trước khi ai đó phải hỏi.",
+    "li_body": [
+      "Các con số trên đến từ Cision State of the Media 2026 (1.800+ nhà báo). Thế nhưng nhiều press kit vẫn là một đống tệp đính kèm tên IMG_2031.jpg.",
+      "Cấu trúc chúng tôi đề xuất:"
+    ],
+    "li_points": [
+      "Một link thư mục thay cho tệp đính kèm, gồm phần dùng lâu dài và thư mục con theo ngày cho mỗi thông báo.",
+      "Thông cáo dạng văn bản và link tới trang đăng.",
+      "3–5 ảnh độ phân giải cao có chú thích và ghi nguồn, kèm file logo PNG và SVG.",
+      "Fact sheet có nguồn bên cạnh mỗi con số.",
+      "Tiểu sử, ảnh người phát ngôn và đầu mối liên hệ được ngay hôm đó. Nếu có embargo, ghi rõ ngày, giờ và GMT+7."
+    ],
+    "li_close": "Checklist đầy đủ nằm trong file PDF phía trên. Lưu lại cho lần ra mắt tiếp theo.",
+    "fb": "Trước lần ra mắt tiếp theo, hãy kiểm tra press kit của bạn với checklist này, được xây dựng từ điều nhà báo nói họ cần 👇"
+  },
+  "tags": [
+    "#presskit",
+    "#PRtips"
+  ],
+  "price_status": null
+}

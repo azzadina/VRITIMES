@@ -1,0 +1,139 @@
+{
+  "post_id": "vn_20270125_edu",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-25",
+  "day": "Mon",
+  "slot": "W4Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "mau-thong-cao-goi-von-hop-tac-ra-mat",
+  "title": "Gọi vốn, hợp tác, ra mắt sản phẩm: mỗi thông cáo cần có gì",
+  "hook": "Gọi vốn, hợp tác hay ra mắt sản phẩm? Mỗi loại thông cáo cần những thứ khác nhau. 3 mẫu bên trong. 📋",
+  "cta": "Lưu lại ba mẫu này",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270125_edu",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270125_edu",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270125_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    },
+    {
+      "name": "Harcup & O'Neill",
+      "title": "What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/95423/",
+      "short": "Harcup & O'Neill, Journalism Studies (2017)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Mẫu thông cáo",
+      "title": "3 thông báo, *3 mẫu*",
+      "sub": "Gọi vốn · hợp tác · ra mắt"
+    },
+    {
+      "t": "point",
+      "n": "01",
+      "title": "Gọi vốn",
+      "body": "Số tiền, vòng gọi vốn, nhà đầu tư dẫn dắt (nếu công bố), **tiền dùng vào việc gì, bằng con số**, và một trích dẫn về \"vì sao là lúc này\".",
+      "ex": "\"Startup nông nghiệp Cần Thơ gọi vốn 50 tỷ đồng, đưa kho lạnh tới 200 hợp tác xã trồng xoài\"",
+      "exlab": "tiêu đề"
+    },
+    {
+      "t": "point",
+      "n": "02",
+      "title": "Hợp tác",
+      "body": "Ai làm gì cho ai, **khách hàng được thay đổi điều gì**, ở đâu, từ khi nào. Mỗi bên một trích dẫn có nội dung, không phải hai lời cảm ơn.",
+      "ex": "\"Chuỗi nhà thuốc và ứng dụng giao hàng giao thuốc theo đơn trong 2 giờ tại 15 tỉnh từ tháng 3\"",
+      "exlab": "tiêu đề"
+    },
+    {
+      "t": "point",
+      "n": "03",
+      "title": "Ra mắt sản phẩm",
+      "body": "Vấn đề → sản phẩm → **giá & nơi bán** → bằng chứng (kết quả thử nghiệm) → hình ảnh.",
+      "ex": "\"Thương hiệu nước mắm Phú Quốc ra mắt chai 39.000 đồng tại 2.000 cửa hàng sau 3 tháng bán thử\"",
+      "exlab": "tiêu đề"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "nhà báo muốn *dữ liệu thuyết phục* trong pitch",
+      "body": "45% muốn tin embargo hoặc tiếp cận sớm. Với thông báo lớn, hãy dành embargo cho các báo chủ chốt.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "Thêm *giá trị tin tức thứ hai*",
+      "items": [
+        "**Quy mô**: bao nhiêu khách hàng, cửa hàng, việc làm",
+        "**Liên quan**: vì sao quan trọng ở đây",
+        "**Bất ngờ**: kết quả không ai ngờ",
+        "**Tiếp nối**: gắn với xu hướng đang được đưa tin"
+      ],
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "cta",
+      "title": "Cùng khung, *nội dung bắt buộc khác*",
+      "items": [
+        "Gọi vốn → dùng vốn ra sao, bằng con số",
+        "Hợp tác → khách hàng được gì",
+        "Ra mắt → giá, ngày, nơi mua"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026",
+        "Harcup & O'Neill, Journalism Studies (2017)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Gọi vốn, hợp tác hay ra mắt sản phẩm? Mỗi loại thông cáo cần những thứ khác nhau. 3 mẫu bên trong. 📋",
+    "lines": [
+      "01 Gọi vốn: số tiền, vòng, nhà đầu tư, dùng vốn ra sao bằng con số, vì sao là lúc này",
+      "02 Hợp tác: ai làm gì cho ai, khách hàng được thay đổi điều gì",
+      "03 Ra mắt: vấn đề → sản phẩm → giá & nơi bán → bằng chứng → hình ảnh",
+      "",
+      "47% nhà báo muốn dữ liệu thuyết phục trong pitch; 45% muốn tin embargo hoặc tiếp cận sớm (Cision, 2026).",
+      "",
+      "Sau đó thêm giá trị tin tức thứ hai: quy mô, liên quan, bất ngờ hoặc tiếp nối."
+    ],
+    "li_hook": "Thông cáo gọi vốn, hợp tác và ra mắt sản phẩm trông giống nhau. Biên tập viên đánh giá chúng theo những tiêu chí khác nhau.\nBa mẫu, kèm những thứ bắt buộc của từng loại.",
+    "li_body": [
+      "Cision State of the Media 2026 cho thấy 47% nhà báo muốn dữ liệu thuyết phục trong pitch và 45% muốn tin embargo hoặc tiếp cận sớm. \"Dữ liệu\" là gì thì tuỳ loại thông báo:"
+    ],
+    "li_points": [
+      "Gọi vốn: số tiền, vòng, nhà đầu tư dẫn dắt nếu công bố, và tiền sẽ làm được gì bằng con số (tuyển dụng, thị trường, công suất). \"Để tăng tốc phát triển\" không phải là kế hoạch sử dụng vốn.",
+      "Hợp tác: ai làm gì cho ai và khách hàng được thay đổi điều gì, kèm thời gian và địa bàn. Mỗi bên một trích dẫn có nội dung.",
+      "Ra mắt: vấn đề, sản phẩm, giá và nơi bán, bằng chứng ban đầu, hình ảnh.",
+      "Với cả ba, hãy thêm giá trị tin tức thứ hai (Harcup & O'Neill): quy mô, liên quan, bất ngờ hoặc tiếp nối."
+    ],
+    "li_close": "Trong ba loại này, team bạn công bố loại nào thường xuyên nhất?",
+    "fb": "Ba loại thông báo, ba mẫu khác nhau. Lưu lại trước khi viết thông cáo tiếp theo 👇"
+  },
+  "tags": [
+    "#thongcaobaochi",
+    "#startupvietnam"
+  ],
+  "price_status": null
+}

@@ -1,0 +1,139 @@
+{
+  "post_id": "id_20270125_edu",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-25",
+  "day": "Mon",
+  "slot": "W4Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "template-rilis-pendanaan-kemitraan-peluncuran",
+  "title": "Pendanaan, kemitraan, peluncuran: isi wajib tiap rilis",
+  "hook": "Pendanaan, kemitraan, atau peluncuran? Isi wajib tiap rilis berbeda. 3 template di dalam. 📋",
+  "cta": "Simpan ketiga templatenya",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270125_edu",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270125_edu",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270125_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    },
+    {
+      "name": "Harcup & O'Neill",
+      "title": "What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/95423/",
+      "short": "Harcup & O'Neill, Journalism Studies (2017)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Template",
+      "title": "3 Pengumuman, *3 Template*",
+      "sub": "Pendanaan · kemitraan · peluncuran"
+    },
+    {
+      "t": "point",
+      "n": "01",
+      "title": "Pendanaan",
+      "body": "Nilai, tahap pendanaan, investor utama (jika diungkap), **untuk apa dananya, dalam angka**, dan kutipan soal \"kenapa sekarang\".",
+      "ex": "\"Startup agritech Yogyakarta raih Rp20 miliar untuk bawa cold storage ke 200 desa penghasil cabai\"",
+      "exlab": "judul"
+    },
+    {
+      "t": "point",
+      "n": "02",
+      "title": "Kemitraan",
+      "body": "Siapa melakukan apa untuk siapa, **apa yang berubah bagi pelanggan**, di mana, mulai kapan. Satu kutipan dari tiap pihak, bukan dua ucapan terima kasih.",
+      "ex": "\"Jaringan apotek dan aplikasi logistik antar obat resep dalam 2 jam di 15 kota mulai Februari\"",
+      "exlab": "judul"
+    },
+    {
+      "t": "point",
+      "n": "03",
+      "title": "Peluncuran Produk",
+      "body": "Masalah → produk → **harga & ketersediaan** → bukti (hasil uji coba) → visual.",
+      "ex": "\"Brand sambal Medan luncurkan kemasan sachet Rp2.000 di 5.000 warung setelah uji coba 3 bulan\"",
+      "exlab": "judul"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "jurnalis ingin *data yang kuat* dalam pitch",
+      "body": "45% ingin embargo atau akses lebih awal. Untuk pengumuman besar, tawarkan embargo ke media kunci.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "Tambahkan *Nilai Berita Kedua*",
+      "items": [
+        "**Besaran**: berapa pelanggan, outlet, lapangan kerja",
+        "**Relevansi**: kenapa penting di sini",
+        "**Kejutan**: hasil yang tidak diduga",
+        "**Tindak lanjut**: kaitkan dengan tren yang sedang diberitakan"
+      ],
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "cta",
+      "title": "Kerangka Sama, *Isi Wajib Beda*",
+      "items": [
+        "Pendanaan → penggunaan dana dalam angka",
+        "Kemitraan → apa yang berubah bagi pelanggan",
+        "Peluncuran → harga, tanggal, tempat beli"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026",
+        "Harcup & O'Neill, Journalism Studies (2017)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Pendanaan, kemitraan, atau peluncuran? Isi wajib tiap rilis berbeda. 3 template di dalam. 📋",
+    "lines": [
+      "01 Pendanaan: nilai, tahap, investor, penggunaan dana dalam angka, kenapa sekarang",
+      "02 Kemitraan: siapa melakukan apa untuk siapa, apa yang berubah bagi pelanggan",
+      "03 Peluncuran: masalah → produk → harga & ketersediaan → bukti → visual",
+      "",
+      "47% jurnalis ingin data yang kuat dalam pitch; 45% ingin embargo atau akses lebih awal (Cision, 2026).",
+      "",
+      "Lalu tambahkan nilai berita kedua: besaran, relevansi, kejutan, atau tindak lanjut."
+    ],
+    "li_hook": "Rilis pendanaan, kemitraan, dan peluncuran produk terlihat mirip. Editor menilainya dari hal yang berbeda.\nTiga template, lengkap dengan isi wajibnya.",
+    "li_body": [
+      "Cision State of the Media 2026 menemukan 47% jurnalis ingin data yang kuat dalam pitch dan 45% ingin embargo atau akses lebih awal. Apa yang dihitung sebagai \"data\" bergantung pada jenis pengumumannya:"
+    ],
+    "li_points": [
+      "Pendanaan: nilai, tahap, investor utama jika diungkap, dan apa yang akan dilakukan dana itu dalam angka (rekrutmen, pasar baru, kapasitas). \"Untuk mempercepat pertumbuhan\" bukan penggunaan dana.",
+      "Kemitraan: siapa melakukan apa untuk siapa dan apa yang berubah bagi pelanggan, dengan tanggal dan wilayah. Satu kutipan bermakna dari tiap pihak.",
+      "Peluncuran: masalahnya, produknya, harga dan ketersediaan, bukti awal, dan visual.",
+      "Untuk ketiganya, tambahkan nilai berita kedua (Harcup & O'Neill): besaran, relevansi, kejutan, atau tindak lanjut."
+    ],
+    "li_close": "Dari ketiganya, mana yang paling sering diumumkan tim Anda?",
+    "fb": "Tiga jenis pengumuman, tiga template berbeda. Simpan sebelum rilis berikutnya 👇"
+  },
+  "tags": [
+    "#RilisPers",
+    "#StartupIndonesia"
+  ],
+  "price_status": null
+}

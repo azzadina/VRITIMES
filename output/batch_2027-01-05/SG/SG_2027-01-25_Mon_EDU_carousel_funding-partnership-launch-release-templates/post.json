@@ -1,0 +1,139 @@
+{
+  "post_id": "sg_20270125_edu",
+  "country": "SG",
+  "language": "en",
+  "date": "2027-01-25",
+  "day": "Mon",
+  "slot": "W4Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "funding-partnership-launch-release-templates",
+  "title": "Funding, partnership, launch: what each release must include",
+  "hook": "Funding, partnership or launch? Each release needs different must-haves. 3 templates inside. 📋",
+  "cta": "Save the three templates",
+  "times": {
+    "linkedin": "08:30 SGT",
+    "instagram_facebook": "12:30 SGT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/sg?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270125_edu",
+    "facebook": "https://www.vritimes.com/sg?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270125_edu",
+    "linkedin": "https://www.vritimes.com/sg?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270125_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    },
+    {
+      "name": "Harcup & O'Neill",
+      "title": "What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/95423/",
+      "short": "Harcup & O'Neill, Journalism Studies (2017)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Templates",
+      "title": "3 Announcements, *3 Templates*",
+      "sub": "Funding · partnership · launch"
+    },
+    {
+      "t": "point",
+      "n": "01",
+      "title": "Funding",
+      "body": "Amount, round, lead investor (if disclosed), **what the money is for, in numbers**, and a quote on why now.",
+      "ex": "\"Singapore climate-tech start-up raises S$10 million to retrofit 300 HDB rooftops with solar\"",
+      "exlab": "headline"
+    },
+    {
+      "t": "point",
+      "n": "02",
+      "title": "Partnership",
+      "body": "Who does what for whom, **what changes for customers**, where and from when. One quote from each side, not two thank-yous.",
+      "ex": "\"Logistics firm and grocery platform offer 2-hour delivery to all 28 towns from February\"",
+      "exlab": "headline"
+    },
+    {
+      "t": "point",
+      "n": "03",
+      "title": "Product Launch",
+      "body": "Problem → product → **price & availability** → proof (pilot or early results) → visuals.",
+      "ex": "\"Local F&B group launches S$4.90 lunch sets at 12 hawker stalls, with prices fixed for 2027\"",
+      "exlab": "headline"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "want *compelling data* in a pitch",
+      "body": "45% want embargoed or early access. For big announcements, offer key outlets an embargo.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "Add a *Second News Value*",
+      "items": [
+        "**Magnitude**: how many customers, outlets, jobs",
+        "**Relevance**: why it matters here",
+        "**Surprise**: the result nobody expected",
+        "**Follow-up**: link to a trend already in the news"
+      ],
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "cta",
+      "title": "Same Skeleton, *Different Must-Haves*",
+      "items": [
+        "Funding → use of funds in numbers",
+        "Partnership → what changes for customers",
+        "Launch → price, date, where to buy"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026",
+        "Harcup & O'Neill, Journalism Studies (2017)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Funding, partnership or launch? Each release needs different must-haves. 3 templates inside. 📋",
+    "lines": [
+      "01 Funding: amount, round, investor, use of funds in numbers, why now",
+      "02 Partnership: who does what for whom, what changes for customers",
+      "03 Launch: problem → product → price & availability → proof → visuals",
+      "",
+      "47% of journalists want compelling data in a pitch; 45% want embargoed or early access (Cision, 2026).",
+      "",
+      "Then add a second news value: magnitude, relevance, surprise or follow-up."
+    ],
+    "li_hook": "Funding, partnership and product launch releases look alike. Editors judge them on different things.\nThree templates, with the must-haves for each.",
+    "li_body": [
+      "Cision's 2026 State of the Media Report found 47% of reporters want compelling data in a pitch and 45% want embargoed or early access. What counts as \"data\" depends on the announcement:"
+    ],
+    "li_points": [
+      "Funding: amount, round, lead investor if disclosed, and what the money will do in numbers (hires, markets, capacity). \"To accelerate growth\" is not a use of funds.",
+      "Partnership: who does what for whom and what changes for customers, with a date and market. One substantive quote from each side.",
+      "Launch: the problem, the product, price and availability, early proof and visuals.",
+      "For all three, add a second news value (Harcup & O'Neill): magnitude, relevance, surprise or follow-up."
+    ],
+    "li_close": "Which of the three does your team announce most often?",
+    "fb": "Three common announcements, three different templates. Save these before your next release 👇"
+  },
+  "tags": [
+    "#PressRelease",
+    "#StartupPR"
+  ],
+  "price_status": null
+}

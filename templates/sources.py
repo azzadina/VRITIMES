@@ -45,6 +45,21 @@ S = {
             url='https://www.vcci.com.vn/tin-tuc/doanh-nghiep-nho-va-vua-can-co-che-thuc-chat-co-hoi-binh-dang', short='VCCI / Bộ KH&ĐT'),
  'VN3': dict(name='VOH', title='Ngày 21/6/1925: Tờ báo cách mạng đầu tiên của nước ta ra đời', year=2024,
             url='https://voh.com.vn/ngay-nay-nam-ay/ngay-21-6-1925-to-bao-cach-mang-dau-tien-cua-nuoc-ta-ra-doi-368119.html', short='VOH'),
+ # ── batch 2027-01 (access date 2026-12-23) ──
+ 'HN': dict(name='Harcup & O\'Neill', title='What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)', year=2017,
+            url='https://eprints.whiterose.ac.uk/id/eprint/95423/', short='Harcup & O\'Neill, Journalism Studies (2017)'),
+ 'NNG': dict(name='Nielsen Norman Group', title='Inverted Pyramid: Writing for Comprehension (Amy Schade, 11 Feb 2018)', year=2018,
+            url='https://www.nngroup.com/articles/inverted-pyramid/', short='Nielsen Norman Group (2018)'),
+ 'PESO': dict(name='Spin Sucks', title='What is the PESO Model? Integration of the Four Media Types', year=2020,
+            url='https://spinsucks.com/communication/what-is-the-peso-model/', short='Spin Sucks, PESO Model'),
+ 'CI26': dict(name='Cision', title='5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)', year=2026,
+            url='https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/', short='Cision, State of the Media 2026'),
+ 'MW': dict(name='Merriam-Webster', title='Boilerplate — definition & word history', year=2026,
+            url='https://www.merriam-webster.com/dictionary/boilerplate', short='Merriam-Webster, "boilerplate"'),
+ 'SG2': dict(name='SingStat', title='Enterprises and Corporate Sector — Latest Data (SMEs and non-SMEs, 2025)', year=2026,
+            url='https://www.singstat.gov.sg/find-data/explore-data-themes/industry/enterprises-and-corporate-sector/latest-news-data', short='SingStat (2026)'),
+ 'AU2': dict(name='ASBFEO', title='Celebrating World Micro, Small and Medium-sized Enterprises Day (media release, 25 Jun 2024)', year=2024,
+            url='https://asbfeo.gov.au/media-centre/media-releases/celebrating-world-micro-small-and-medium-sized-enterprises-day', short='ASBFEO (2024)'),
 }
 def pricing(cc):
     cc = cc.lower()

@@ -1,0 +1,83 @@
+{
+  "post_id": "au_20270109_viral",
+  "country": "AU",
+  "language": "en",
+  "date": "2027-01-09",
+  "day": "Sat",
+  "slot": "W1Sat",
+  "pillar": "VIRAL",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "unpopular-opinion-stop-blasting-500-inboxes",
+  "title": "Unpopular opinion: blasting 500 inboxes is not a strategy",
+  "hook": "Unpopular opinion: blasting your release to 500 inboxes isn't a strategy. 🙃",
+  "cta": "Send to the person who owns your media list",
+  "times": {
+    "linkedin": "08:00 AEDT",
+    "instagram_facebook": "19:30 AEDT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/au?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270109_viral",
+    "facebook": "https://www.vritimes.com/au?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270109_viral",
+    "linkedin": "https://www.vritimes.com/au?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270109_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Unpopular Opinion",
+      "pre": "Blasting your release to 500 inboxes isn't a strategy.",
+      "tsize": 62,
+      "big": "86%",
+      "label": "of journalists reject pitches that *aren't relevant*",
+      "body": "Send it to 20 people who cover your beat, not 500 who don't.",
+      "sub": "2027 resolution: send less, send better",
+      "src": "Cision, State of the Media 2026"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Unpopular opinion: blasting your release to 500 inboxes isn't a strategy. 🙃",
+    "lines": [
+      "86% of journalists say they'll reject a pitch that isn't relevant to their audience or beat (Cision, State of the Media 2026).",
+      "79% are more likely to engage when it is.",
+      "",
+      "A shorter list that fits beats a long list that doesn't.",
+      "",
+      "Agree or disagree? 👇"
+    ],
+    "ig_cta": "Send this to whoever owns your media list. Link in bio.",
+    "li_hook": "86% of journalists say they will reject a pitch that isn't relevant to their audience or beat.\nSo why do so many media lists keep getting longer?",
+    "li_body": [
+      "That figure comes from Cision's 2026 State of the Media Report (1,800+ reporters worldwide). The flip side: 79% say they are more likely to engage with a pitch that is relevant to them.",
+      "Long lists feel safe because they look like effort. In practice they train journalists to ignore your name. A better 2027 habit:"
+    ],
+    "li_points": [
+      "Start from the story, then find the 20 people who cover that beat.",
+      "Read their last three pieces before you write a word.",
+      "Say in the first line why it fits their readers.",
+      "Use wide distribution for reach and records, and personal pitches for the reporters who matter most."
+    ],
+    "li_close": "Where does your team stand: long list or short list?",
+    "fb": "Hot take for PR and marketing teams: a longer media list isn't a better one. 86% of journalists reject pitches that aren't relevant 👇"
+  },
+  "tags": [
+    "#PRlife",
+    "#MediaRelations"
+  ],
+  "price_status": null
+}

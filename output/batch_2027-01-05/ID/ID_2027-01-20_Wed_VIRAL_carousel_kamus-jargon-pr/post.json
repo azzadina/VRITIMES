@@ -1,0 +1,150 @@
+{
+  "post_id": "id_20270120_viral",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-20",
+  "day": "Wed",
+  "slot": "W3Wed",
+  "pillar": "VIRAL",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "kamus-jargon-pr",
+  "title": "Kamus jargon PR: yang kamu tulis vs yang editor baca",
+  "hook": "Kamus jargon PR: yang kamu tulis vs yang sebenarnya dibaca editor. 😅",
+  "cta": "Tag rekan yang masih menulis \"sinergi\"",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "19:30 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270120_viral",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270120_viral",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270120_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "2025 State of the Media Report (press release, 7 May 2025)",
+      "year": 2025,
+      "url": "https://www.cision.com/about/press-releases/2025-press-releases/cisions-2025-state-of-the-media-report-reveals-a-tipping-point-for-trust-technology-and-pr-journalist-partnerships-302448410/",
+      "short": "Cision, State of the Media 2025"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Yang editor sebenarnya baca",
+      "title": "Kamus *Jargon PR*",
+      "sub": "Jangan tersinggung. Oke, sedikit."
+    },
+    {
+      "t": "compare",
+      "title": "Kamu Tulis / *Editor Baca*",
+      "left": {
+        "h": "Kamu tulis",
+        "items": [
+          "\"terdepan di industrinya\"",
+          "\"solusi inovatif\"",
+          "\"dengan bangga mengumumkan\""
+        ]
+      },
+      "right": {
+        "h": "Editor baca",
+        "items": [
+          "\"buktinya mana?\"",
+          "\"jadi, fungsinya apa?\"",
+          "\"lompat ke paragraf dua\""
+        ]
+      }
+    },
+    {
+      "t": "compare",
+      "title": "Kamu Tulis / *Editor Baca*",
+      "left": {
+        "h": "Kamu tulis",
+        "items": [
+          "\"sinergi strategis\"",
+          "\"game-changer\"",
+          "\"berkomitmen penuh\""
+        ]
+      },
+      "right": {
+        "h": "Editor baca",
+        "items": [
+          "\"dua logo, tanpa berita\"",
+          "\"game yang mana?\"",
+          "\"komitmen yang seperti apa?\""
+        ]
+      }
+    },
+    {
+      "t": "stat",
+      "big": "72%",
+      "label": "jurnalis menyebut rilis *sumber paling berguna* dari PR",
+      "body": "Berguna artinya bisa langsung dipakai. Jargon yang pertama dihapus.",
+      "src": "Cision, State of the Media 2025"
+    },
+    {
+      "t": "list",
+      "title": "Ganti Kata Sifat dengan *Fakta*",
+      "items": [
+        "\"terdepan\" → \"dipakai 1.200 klinik\"",
+        "\"inovatif\" → fungsinya dalam satu kalimat",
+        "\"game-changer\" → sebelum vs sesudah, dalam angka",
+        "\"dengan bangga mengumumkan\" → langsung umumkan"
+      ]
+    },
+    {
+      "t": "cta",
+      "title": "Kalau Tidak Bisa *Dikutip*, Hapus",
+      "items": [
+        "Cari semua kata sifat di draf",
+        "Ganti dengan angka atau contoh",
+        "Baca lead-nya keras-keras"
+      ],
+      "sources": [
+        "Cision, State of the Media 2025"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Kamus jargon PR: yang kamu tulis vs yang sebenarnya dibaca editor. 😅",
+    "lines": [
+      "\"terdepan di industrinya\" → buktinya mana?",
+      "\"solusi inovatif\" → fungsinya apa?",
+      "\"dengan bangga mengumumkan\" → lompat ke paragraf dua",
+      "\"sinergi strategis\" → dua logo, tanpa berita",
+      "\"game-changer\" → game yang mana?",
+      "",
+      "Ganti setiap kata sifat dengan fakta.",
+      "",
+      "Yang mana pernah kamu tulis tahun ini? 👇"
+    ],
+    "ig_cta": "Tag rekan yang masih menulis \"sinergi\". Link di bio.",
+    "li_hook": "\"Terdepan\", \"inovatif\", \"game-changer\".\nSetiap kata ini membuat rilis lebih sulit dipakai jurnalis.",
+    "li_body": [
+      "72% jurnalis masih menyebut rilis pers sebagai sumber paling berguna dari tim PR (Cision, State of the Media 2025). Berguna berarti bisa dipakai: naskah yang bisa dikutip tanpa harus menebak maksudnya.",
+      "Satu kali sunting yang menghapus sebagian besar jargon:"
+    ],
+    "li_points": [
+      "Cari kata sifat dan superlatif di draf.",
+      "Ganti masing-masing dengan angka, jenis pelanggan, atau contoh konkret.",
+      "Ganti \"dengan bangga mengumumkan\" dengan pengumumannya langsung.",
+      "Baca lead keras-keras. Kalau terdengar seperti brosur, tulis ulang."
+    ],
+    "li_close": "Frasa apa yang ingin Anda larang di semua rilis 2027?",
+    "fb": "Kami menerjemahkan jargon PR ke apa yang sebenarnya dibaca editor 😅 Tim Anda paling sering pakai yang mana?"
+  },
+  "tags": [
+    "#PRlife",
+    "#Copywriting"
+  ],
+  "price_status": null
+}

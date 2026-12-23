@@ -1,0 +1,80 @@
+{
+  "post_id": "my_20270127_fun",
+  "country": "MY",
+  "language": "en",
+  "date": "2027-01-27",
+  "day": "Wed",
+  "slot": "W4Wed",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "why-its-called-boilerplate",
+  "title": "Why it's called a \"boilerplate\"",
+  "hook": "Fun fact: the \"boilerplate\" at the end of your press release is named after steam boilers. 🚂",
+  "cta": "Share with someone who writes boilerplates",
+  "times": {
+    "linkedin": "08:30 MYT",
+    "instagram_facebook": "20:30 MYT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/my?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_my_202701&utm_content=my_20270127_fun",
+    "facebook": "https://www.vritimes.com/my?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_my_202701&utm_content=my_20270127_fun",
+    "linkedin": "https://www.vritimes.com/my?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_my_202701&utm_content=my_20270127_fun"
+  },
+  "sources": [
+    {
+      "name": "Merriam-Webster",
+      "title": "Boilerplate — definition & word history",
+      "year": 2026,
+      "url": "https://www.merriam-webster.com/dictionary/boilerplate",
+      "short": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "Your \"boilerplate\" is named after *steam boilers*",
+      "tsize": 62,
+      "big": "1893",
+      "bsize": 250,
+      "label": "first known use in the *newspaper* sense",
+      "body": "Syndicates sent ready-made stories to small papers on metal plates that looked like boiler plating. Today it's the \"About us\" paragraph journalists copy as is.",
+      "src": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Fun fact: the \"boilerplate\" at the end of your press release is named after steam boilers. 🚂",
+    "lines": [
+      "Before computers, syndicates sent ready-made stories to small (often weekly) papers as metal plates.",
+      "Printers nicknamed them \"boiler plates\" because they looked like the plating used to make steam boilers.",
+      "First known use in this sense: 1893 (Merriam-Webster).",
+      "",
+      "Today: the 3-sentence \"About us\" that journalists copy word for word. Worth updating every quarter."
+    ],
+    "li_hook": "The \"boilerplate\" at the end of every press release is named after steam-boiler plating.\nA small piece of history, and a reminder to update yours.",
+    "li_body": [
+      "According to Merriam-Webster, the newspaper sense of \"boilerplate\" dates to 1893: syndicated material sent to (mostly weekly) papers in plate form. Printers apparently named the plates after the plating used to build steam boilers.",
+      "Over time the word came to mean any standard, reusable text. In a press release it is the paragraph journalists copy without editing, which is exactly why it deserves more attention than it gets:"
+    ],
+    "li_points": [
+      "Who you are and what you do, in one sentence.",
+      "Since when, where, and how big (customers, team, markets) with numbers you can stand behind.",
+      "Your official link, and nothing promotional that a journalist would have to cut."
+    ],
+    "li_close": "When did your company last update its boilerplate?",
+    "fb": "Fun fact for PR people: \"boilerplate\" comes from 19th-century printing plates that looked like steam-boiler plating 🚂"
+  },
+  "tags": [
+    "#FunFact",
+    "#PRhistory"
+  ],
+  "price_status": null
+}

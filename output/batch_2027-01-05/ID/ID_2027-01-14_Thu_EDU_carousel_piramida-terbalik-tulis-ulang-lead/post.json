@@ -1,0 +1,130 @@
+{
+  "post_id": "id_20270114_edu",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-14",
+  "day": "Thu",
+  "slot": "W2Thu",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "piramida-terbalik-tulis-ulang-lead",
+  "title": "Tulis ulang lead dengan piramida terbalik",
+  "hook": "Lead rilis pers kamu, sebelum dan sesudah piramida terbalik. Fakta sama, hasil beda. ✍️",
+  "cta": "Simpan untuk draf berikutnya",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270114_edu",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270114_edu",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270114_edu"
+  },
+  "sources": [
+    {
+      "name": "Nielsen Norman Group",
+      "title": "Inverted Pyramid: Writing for Comprehension (Amy Schade, 11 Feb 2018)",
+      "year": 2018,
+      "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+      "short": "Nielsen Norman Group (2018)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Klinik Menulis",
+      "title": "Tulis Ulang Lead dengan *Piramida Terbalik*",
+      "sub": "Ada contoh sebelum & sesudah"
+    },
+    {
+      "t": "point",
+      "title": "Yang Terpenting *di atas*",
+      "body": "Piramida terbalik menaruh fakta kunci (siapa, apa, kapan, di mana, kenapa) di awal, detail di bawah. Nielsen Norman Group menemukan gaya ini meningkatkan pemahaman dan cocok untuk pembaca yang memindai.",
+      "src": "Nielsen Norman Group (2018)"
+    },
+    {
+      "t": "point",
+      "title": "Sebelum",
+      "exlab": "sebelum",
+      "body": "Terdengar familier?",
+      "ex": "\"PT ABC, perusahaan inovatif terdepan di bidang kemasan ramah lingkungan, dengan bangga mengumumkan bahwa setelah melalui riset berbulan-bulan, perusahaan resmi memulai operasional fasilitas barunya…\""
+    },
+    {
+      "t": "point",
+      "title": "Sesudah",
+      "exlab": "sesudah",
+      "body": "Fakta sama, urutan beda. Editor bisa berhenti di kalimat pertama dan tetap dapat beritanya.",
+      "ex": "\"Produsen kemasan di Cikarang membuka pabrik senilai Rp25 miliar pada 4 Januari yang akan mengolah 3.000 ton botol minyak goreng bekas per tahun menjadi wadah makanan.\""
+    },
+    {
+      "t": "list",
+      "title": "*Urutan* yang Bekerja",
+      "items": [
+        "Lead: 5W1H dalam satu-dua kalimat",
+        "Angka yang membuktikan pentingnya",
+        "Satu kutipan yang punya sudut pandang",
+        "Latar belakang dan konteks",
+        "Boilerplate dan kontak media"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Tes *Potong dari Bawah*",
+      "body": "Hapus dua paragraf terakhir. Apakah beritanya masih ada? Kalau inti cerita ternyata tersembunyi di akhir, pindahkan ke atas."
+    },
+    {
+      "t": "cta",
+      "title": "Tiga Pertanyaan untuk *Setiap Lead*",
+      "items": [
+        "Bisakah pembaca berhenti di sini dan tahu beritanya?",
+        "Ada angka di dua kalimat pertama?",
+        "Yang bekerja nama perusahaan, atau beritanya?"
+      ],
+      "sources": [
+        "Nielsen Norman Group (2018)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Lead rilis pers kamu, sebelum dan sesudah piramida terbalik. Fakta sama, hasil beda. ✍️",
+    "lines": [
+      "Piramida terbalik = informasi terpenting di awal, detail menyusul.",
+      "Nielsen Norman Group: gaya ini meningkatkan pemahaman dan cocok untuk pembaca yang memindai.",
+      "",
+      "Urutannya:",
+      "1. Lead (5W1H)",
+      "2. Angka yang membuktikan pentingnya",
+      "3. Satu kutipan yang punya sudut pandang",
+      "4. Latar belakang",
+      "5. Boilerplate + kontak",
+      "",
+      "Coba tes potong-dari-bawah di draf berikutnya."
+    ],
+    "li_hook": "Banyak lead rilis pers dibuka dengan nama perusahaan dan ditutup dengan beritanya.\nPembaca, dan editor, membacanya dari arah sebaliknya.",
+    "li_body": [
+      "Piramida terbalik menaruh informasi terpenting di awal. Riset Nielsen Norman Group (Amy Schade, 2018) mencatat gaya ini meningkatkan pemahaman, mengurangi usaha membaca, dan sesuai dengan cara orang membaca di layar.",
+      "Tiga cek yang kami pakai untuk setiap lead:"
+    ],
+    "li_points": [
+      "Bisakah pembaca berhenti setelah kalimat pertama dan tetap tahu beritanya?",
+      "Apakah ada angka konkret di dua kalimat pertama?",
+      "Apakah kalimat dibuka dengan apa yang berubah, bukan \"PT X dengan bangga mengumumkan\"?",
+      "Tes potong dari bawah: hapus dua paragraf terakhir. Kalau beritanya hilang, berarti letaknya salah."
+    ],
+    "li_close": "Contoh sebelum/sesudah ada di PDF di atas. Versi mana yang akan dipilih editor Anda?",
+    "fb": "Revisi kecil dengan dampak besar: taruh beritanya di depan. Contoh sebelum & sesudah ada di dalam 👇"
+  },
+  "tags": [
+    "#RilisPers",
+    "#TipsMenulis"
+  ],
+  "price_status": null
+}

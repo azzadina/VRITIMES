@@ -1,0 +1,81 @@
+{
+  "post_id": "sg_20270107_fun",
+  "country": "SG",
+  "language": "en",
+  "date": "2027-01-07",
+  "day": "Thu",
+  "slot": "W1Thu",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "singapore-has-369500-smes",
+  "title": "Singapore had 369,500 SMEs in 2025",
+  "hook": "Singapore had 369,500 SMEs in 2025, 99% of all enterprises. How many announced anything? 🤔",
+  "cta": "Tag an SME founder whose story deserves coverage",
+  "times": {
+    "linkedin": "08:30 SGT",
+    "instagram_facebook": "20:00 SGT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/sg?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270107_fun",
+    "facebook": "https://www.vritimes.com/sg?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270107_fun",
+    "linkedin": "https://www.vritimes.com/sg?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270107_fun"
+  },
+  "sources": [
+    {
+      "name": "SingStat",
+      "title": "Enterprises and Corporate Sector — Latest Data (SMEs and non-SMEs, 2025)",
+      "year": 2026,
+      "url": "https://www.singstat.gov.sg/find-data/explore-data-themes/industry/enterprises-and-corporate-sector/latest-news-data",
+      "short": "SingStat (2026)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "In 2025, Singapore had",
+      "big": "369.5k",
+      "label": "*SMEs*: 99% of all enterprises",
+      "body": "Hundreds of thousands of businesses. Far fewer press releases. Your news has less competition than you think.",
+      "sub": "Got news? Write the release",
+      "src": "SingStat (2026)"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Singapore had 369,500 SMEs in 2025, 99% of all enterprises. How many announced anything? 🤔",
+    "lines": [
+      "From SingStat's latest enterprise data:",
+      "• 369.5 thousand SMEs in 2025",
+      "• Just 1.5 thousand non-SMEs",
+      "",
+      "New hires, a first overseas customer, a new product line: these are stories for business and trade desks.",
+      "Most SMEs never send a single release."
+    ],
+    "li_hook": "Singapore counted 369.5 thousand SMEs in 2025, against 1.5 thousand non-SMEs (SingStat).\nMost of the business news you read still comes from the 1%.",
+    "li_body": [
+      "That gap is less about newsworthiness and more about habit. Large companies announce by default; most SMEs only announce when something huge happens.",
+      "Stories trade and business desks run when they are packaged well:"
+    ],
+    "li_points": [
+      "A first overseas customer or market, with the deal size or volume.",
+      "A new product line with price, availability and early results.",
+      "Hiring or training milestones, with numbers.",
+      "Original data from your own customers, anonymised and clearly sourced."
+    ],
+    "li_close": "If you run an SME: what happened in your business last year that nobody outside it knows about?",
+    "fb": "Fun fact: 99% of Singapore's enterprises are SMEs, 369,500 of them in 2025. If yours is one, your story deserves coverage too 💙"
+  },
+  "tags": [
+    "#SingaporeSME",
+    "#FunFact"
+  ],
+  "price_status": null
+}

@@ -1,0 +1,142 @@
+{
+  "post_id": "vn_20270105_edu",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-05",
+  "day": "Tue",
+  "slot": "W1Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "gia-tri-tin-tuc-vi-sao-bien-tap-vien-chon",
+  "title": "Vì sao biên tập viên chọn câu chuyện này: 15 giá trị tin tức đã được kiểm chứng",
+  "hook": "Vì sao biên tập viên chọn câu chuyện khác mà không phải của bạn? Nghiên cứu đã kiểm chứng trên 711 bài báo. 📰",
+  "cta": "Lưu lại để kiểm tra câu chuyện tiếp theo",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270105_edu",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270105_edu",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270105_edu"
+  },
+  "sources": [
+    {
+      "name": "Harcup & O'Neill",
+      "title": "What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/95423/",
+      "short": "Harcup & O'Neill, Journalism Studies (2017)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Thông cáo báo chí 101",
+      "title": "Vì sao biên tập viên chọn *câu chuyện khác*, không phải của bạn",
+      "sub": "15 giá trị tin tức, đã kiểm chứng"
+    },
+    {
+      "t": "point",
+      "n": "711",
+      "title": "Bài báo, *đọc từng bài*",
+      "body": "Hai nhà nghiên cứu báo chí Tony Harcup và Deirdre O'Neill phân tích 711 bài trên các tờ báo quốc gia của Anh. Kết luận: một câu chuyện thường phải đáp ứng **ít nhất một, tốt hơn là nhiều**, trong 15 giá trị tin tức.",
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "stat",
+      "big": "#2",
+      "label": "*bất ngờ* đứng thứ hai",
+      "body": "Tin xấu đứng đầu (442 bài), bất ngờ thứ hai (345). Tin tốt, loại doanh nghiệp hay công bố nhất, chỉ đứng thứ 9 (137).",
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "list",
+      "title": "6 giá trị doanh nghiệp *dùng được ngay*",
+      "items": [
+        "**Độc quyền**: dữ liệu hoặc quyền tiếp cận người khác không có",
+        "**Bất ngờ**: sự tương phản hoặc điều khác thường",
+        "**Quy mô**: bao nhiêu người chịu tác động",
+        "**Liên quan**: vì sao độc giả này cần quan tâm",
+        "**Hình ảnh, âm thanh**: ảnh hoặc biểu đồ đáng đăng",
+        "**Tiếp nối**: gắn với vấn đề đang được đưa tin"
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Cùng tin, *cơ hội khác*",
+      "left": {
+        "h": "Một giá trị (tin tốt)",
+        "items": [
+          "\"Chuỗi cà phê Đà Nẵng khai trương chi nhánh mới\""
+        ]
+      },
+      "right": {
+        "h": "Ba giá trị",
+        "items": [
+          "\"Chi nhánh thứ 6 của chuỗi cà phê Đà Nẵng tuyển 40 thanh niên địa phương, giảm 30% rác thải thực phẩm khi chạy thử\""
+        ]
+      }
+    },
+    {
+      "t": "point",
+      "title": "Tin tốt cần *động cơ thứ hai*",
+      "body": "\"Chúng tôi ra mắt\" là tin tốt, mà tin tốt đơn thuần nằm gần cuối danh sách. Hãy ghép với một con số (quy mô), góc nhìn địa phương (liên quan) hoặc phát hiện không ai ngờ (bất ngờ)."
+    },
+    {
+      "t": "cta",
+      "title": "Trước khi gửi: câu chuyện có *2 giá trị* nào?",
+      "items": [
+        "Khoanh chúng trong bản nháp",
+        "Nếu chỉ có một, thêm dữ liệu hoặc góc địa phương",
+        "Mở bài bằng giá trị mạnh nhất"
+      ],
+      "sources": [
+        "Harcup & O'Neill, Journalism Studies (2017)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Vì sao biên tập viên chọn câu chuyện khác mà không phải của bạn? Nghiên cứu đã kiểm chứng trên 711 bài báo. 📰",
+    "lines": [
+      "Harcup & O'Neill (Journalism Studies): một câu chuyện thường cần ít nhất một, tốt hơn là nhiều, trong 15 giá trị tin tức.",
+      "",
+      "Điều bất ngờ: tin tốt chỉ đứng thứ 9. Tin xấu đứng đầu, bất ngờ thứ hai.",
+      "",
+      "6 giá trị doanh nghiệp dùng được:",
+      "• Độc quyền (dữ liệu riêng)",
+      "• Bất ngờ (tương phản, khác thường)",
+      "• Quy mô (bao nhiêu người)",
+      "• Liên quan (vì sao độc giả quan tâm)",
+      "• Hình ảnh (ảnh đáng đăng)",
+      "• Tiếp nối (gắn với vấn đề đang nóng)"
+    ],
+    "li_hook": "Phần lớn thông báo của doanh nghiệp là \"tin tốt\". Trong nghiên cứu 711 bài báo, tin tốt xếp thứ 9 trên 10.\nĐiều đó giải thích vì sao nhiều email pitch không được phản hồi.",
+    "li_body": [
+      "Tony Harcup và Deirdre O'Neill (Journalism Studies, 2017) phân tích 711 bài trên các tờ báo quốc gia của Anh và kết luận rằng một câu chuyện thường phải đáp ứng ít nhất một, tốt hơn là nhiều, trong 15 giá trị tin tức. Khi đối chiếu với danh sách cũ của họ, tin xấu xuất hiện nhiều nhất (442 bài), bất ngờ thứ hai (345), tin tốt thứ chín (137).",
+      "Với doanh nghiệp Việt, điều này không có nghĩa là tạo drama. Nó có nghĩa là cho tin tốt một \"động cơ thứ hai\":"
+    ],
+    "li_points": [
+      "Độc quyền: dữ liệu gốc hoặc dành quyền đăng trước cho một cơ quan báo chí.",
+      "Bất ngờ: sự tương phản hoặc kết quả không ai ngờ.",
+      "Quy mô: số người, cửa hàng hoặc khách hàng chịu tác động.",
+      "Liên quan: lý do rõ ràng vì sao độc giả của tờ báo đó cần quan tâm.",
+      "Hình ảnh và tiếp nối: ảnh đáng đăng, hoặc liên hệ với vấn đề đang được đưa tin."
+    ],
+    "li_close": "Hãy lấy thông báo tiếp theo của bạn và khoanh các giá trị tin tức nó đáp ứng. Nếu chỉ có một, bản nháp chưa sẵn sàng.",
+    "fb": "Vì sao biên tập viên chọn câu chuyện này mà bỏ qua câu chuyện khác? Các nhà nghiên cứu đã kiểm chứng 15 \"giá trị tin tức\" trên 711 bài báo. Đây là cách áp dụng cho thông báo tiếp theo của bạn 👇"
+  },
+  "tags": [
+    "#giatritintuc",
+    "#PRtips"
+  ],
+  "price_status": null
+}

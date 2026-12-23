@@ -1,0 +1,86 @@
+{
+  "post_id": "vn_20270129_promo",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-29",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "chuan-bi-tin-khai-xuan-truoc-ky-nghi-tet",
+  "title": "Chuẩn bị tin khai xuân trước kỳ nghỉ Tết",
+  "hook": "Mùng 1 Tết là thứ Bảy 6/2. Tin khai xuân của bạn đã sẵn sàng, hay sẽ phải soạn sau kỳ nghỉ? 🧧",
+  "cta": "Xem giá mới nhất qua link",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270129_promo",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270129_promo",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270129_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (VN) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/vn/service/pricing",
+      "short": "vritimes.com/vn/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Trước Tết đinh mùi",
+      "title": "Chuẩn bị *tin khai xuân* trước kỳ nghỉ Tết",
+      "tsize": 100,
+      "items": [
+        "**Tự làm**: lập danh sách, tìm email, viết từng pitch, nhắc lại",
+        "**VRITIMES**: viết một lần → chọn gói → đăng tải → báo cáo",
+        "Số bài đăng đảm bảo cho mỗi thông cáo (theo gói)"
+      ],
+      "price": "Giá mới nhất — xem link",
+      "src": "vritimes.com/vn/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Mùng 1 Tết là thứ Bảy 6/2. Tin khai xuân của bạn đã sẵn sàng, hay sẽ phải soạn sau kỳ nghỉ? 🧧",
+    "lines": [
+      "Khối công chức nghỉ Tết từ 4/2 đến hết 10/2/2027. Doanh nghiệp có lịch riêng, nhưng nhịp làm việc chung sẽ chậm lại.",
+      "Đội ngũ chuẩn bị xong thông cáo trước Tết có thể gửi ngay khi toà soạn trở lại.",
+      "",
+      "Tự làm: lập danh sách, tìm email, viết từng pitch, nhắc lại.",
+      "Với VRITIMES: viết một lần → chọn gói → đăng tải → báo cáo.",
+      "",
+      "Các gói & giá mới nhất: link ở bio."
+    ],
+    "ig_cta": "Xem các gói và giá mới nhất qua link ở bio.",
+    "li_hook": "Mùng 1 Tết Đinh Mùi rơi vào thứ Bảy, 6/2/2027.\nNếu bạn có tin cho đầu năm, tuần này là lúc chuẩn bị xong thông cáo.",
+    "li_body": [
+      "Khối cán bộ, công chức nghỉ Tết từ 4/2 đến hết 10/2/2027; doanh nghiệp tự chọn lịch nghỉ. Sau kỳ nghỉ, hộp thư toà soạn đầy trở lại rất nhanh. Chuẩn bị xong trước Tết giúp tin khai xuân của bạn được gửi đi sớm.",
+      "So sánh thẳng thắn hai cách làm:"
+    ],
+    "li_points": [
+      "Tự làm: xây dựng và kiểm tra danh sách báo chí, tìm đúng email, viết và điều chỉnh từng pitch, nhắc lại, rồi tự theo dõi kết quả đăng.",
+      "VRITIMES: viết thông cáo một lần, chọn gói, nhận số bài đăng đảm bảo trên mạng lưới báo chí (theo gói), trang thông cáo có backlink và báo cáo sau phân phối.",
+      "Cả hai cách đều hiệu quả nhất khi câu chuyện có giá trị tin tức. Phân phối giúp tiết kiệm thời gian, không thay thế được bản thân câu chuyện."
+    ],
+    "li_close": "Chúng tôi không ghi giá trong bài đăng vì các gói có thể thay đổi. Trang bảng giá luôn hiển thị phiên bản mới nhất.",
+    "fb": "Tết Đinh Mùi đã rất gần. Chuẩn bị sẵn tin khai xuân ngay từ bây giờ để gửi đi sớm sau kỳ nghỉ 🧧"
+  },
+  "tags": [
+    "#thongcaobaochi",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

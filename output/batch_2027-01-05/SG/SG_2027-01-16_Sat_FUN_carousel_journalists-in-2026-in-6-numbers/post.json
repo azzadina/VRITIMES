@@ -1,0 +1,132 @@
+{
+  "post_id": "sg_20270116_fun",
+  "country": "SG",
+  "language": "en",
+  "date": "2027-01-16",
+  "day": "Sat",
+  "slot": "W2Sat",
+  "pillar": "FUN",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "journalists-in-2026-in-6-numbers",
+  "title": "Journalists in 2026, in 6 numbers",
+  "hook": "Journalists in 2026, in 6 numbers. Number 5 might change how your team uses AI. 🤖",
+  "cta": "Share with your comms team",
+  "times": {
+    "linkedin": "08:30 SGT",
+    "instagram_facebook": "20:00 SGT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/sg?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270116_fun",
+    "facebook": "https://www.vritimes.com/sg?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270116_fun",
+    "linkedin": "https://www.vritimes.com/sg?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270116_fun"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Fun Fact",
+      "title": "Journalists in 2026, *in 6 Numbers*",
+      "sub": "1,800+ reporters surveyed",
+      "icons": [
+        "news",
+        "chart",
+        "mega"
+      ],
+      "art": "frames"
+    },
+    {
+      "t": "stat",
+      "big": "50%",
+      "label": "say *misinformation* is their biggest challenge",
+      "body": "Make your release easy to verify: named spokesperson, data with a source, a working contact.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "49%",
+      "label": "cite *resource constraints*",
+      "body": "Smaller teams, bigger workloads. Copy they can use as is wins.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "62%",
+      "label": "use *LinkedIn* for work, the top platform",
+      "body": "Your company page and your founder's profile are part of your press room now.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "53%",
+      "label": "oppose PR people *using AI*",
+      "body": "Only 21% are in favour. Their worries: spam, low-quality writing, no personalisation.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "84%",
+      "label": "welcome an *intro email*",
+      "body": "Even without a story to pitch. Introduce yourself before you need them.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "cta",
+      "title": "What It Means for *Your Next Release*",
+      "items": [
+        "Make every fact checkable",
+        "Write copy a busy desk can run",
+        "Use AI for drafts, never for facts or quotes"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Journalists in 2026, in 6 numbers. Number 5 might change how your team uses AI. 🤖",
+    "lines": [
+      "From Cision's 2026 State of the Media Report (1,800+ reporters):",
+      "",
+      "50% → misinformation is their biggest challenge",
+      "49% → resource constraints",
+      "62% → LinkedIn is their top platform for work",
+      "53% → oppose PR people using AI (21% in favour)",
+      "84% → welcome an intro email, even without a story",
+      "",
+      "Translation: checkable facts, ready-to-run copy, human pitches."
+    ],
+    "li_hook": "53% of journalists oppose PR professionals using AI. 21% are in favour.\nThat's one of six numbers from Cision's 2026 report worth sharing with your team.",
+    "li_body": [
+      "Cision surveyed more than 1,800 reporters for its 2026 State of the Media Report. A few findings stood out for anyone sending news to a newsroom:"
+    ],
+    "li_points": [
+      "50% say misinformation is their biggest challenge, just ahead of resource constraints (49%).",
+      "62% use LinkedIn for work, making it the top platform, ahead of Instagram (54%) and Facebook (53%).",
+      "On AI, the concerns are spam, low-quality writing and a lack of personalisation, not the tool itself.",
+      "84% say the best way to start a relationship is a simple introductory email, even without a story."
+    ],
+    "li_close": "Our read: use AI to draft, never to invent facts or quotes, and make every number in a release easy to check. Which figure surprised you?",
+    "fb": "What are journalists dealing with in 2026? Six numbers from a survey of 1,800+ reporters 👇"
+  },
+  "tags": [
+    "#Journalism",
+    "#FunFact"
+  ],
+  "price_status": null
+}

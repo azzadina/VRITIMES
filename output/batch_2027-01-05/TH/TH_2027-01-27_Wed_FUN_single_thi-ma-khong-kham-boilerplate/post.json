@@ -1,0 +1,80 @@
+{
+  "post_id": "th_20270127_fun",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-27",
+  "day": "Wed",
+  "slot": "W4Wed",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "thi-ma-khong-kham-boilerplate",
+  "title": "ที่มาของคำว่า \"boilerplate\"",
+  "hook": "Fun fact: \"boilerplate\" ท้ายข่าวประชาสัมพันธ์ ตั้งชื่อตามแผ่นเหล็กหม้อไอน้ำ 🚂",
+  "cta": "แชร์ให้คนที่เขียน boilerplate",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "20:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270127_fun",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270127_fun",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270127_fun"
+  },
+  "sources": [
+    {
+      "name": "Merriam-Webster",
+      "title": "Boilerplate — definition & word history",
+      "year": 2026,
+      "url": "https://www.merriam-webster.com/dictionary/boilerplate",
+      "short": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "\"Boilerplate\" ในข่าวของคุณ ตั้งชื่อตาม *แผ่นเหล็กหม้อไอน้ำ*",
+      "tsize": 56,
+      "big": "1893",
+      "bsize": 250,
+      "label": "ใช้ครั้งแรกใน *วงการหนังสือพิมพ์*",
+      "body": "สำนักข่าวส่งเนื้อหาสำเร็จรูปให้หนังสือพิมพ์เล็กๆ เป็นแผ่นโลหะที่ดูเหมือนแผ่นเหล็กทำหม้อไอน้ำ วันนี้คือย่อหน้า \"เกี่ยวกับเรา\" ที่นักข่าวคัดลอกไปใช้ทั้งย่อหน้า",
+      "src": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Fun fact: \"boilerplate\" ท้ายข่าวประชาสัมพันธ์ ตั้งชื่อตามแผ่นเหล็กหม้อไอน้ำ 🚂",
+    "lines": [
+      "ก่อนยุคคอมพิวเตอร์ สำนักข่าวส่งเนื้อหาสำเร็จรูปให้หนังสือพิมพ์เล็กๆ (ส่วนใหญ่รายสัปดาห์) เป็นแผ่นโลหะ",
+      "ช่างพิมพ์เรียกว่า \"boiler plates\" เพราะดูคล้ายแผ่นเหล็กที่ใช้ทำหม้อไอน้ำ",
+      "ใช้ในความหมายนี้ครั้งแรกปี 1893 (Merriam-Webster)",
+      "",
+      "วันนี้: ย่อหน้า \"เกี่ยวกับเรา\" 3 ประโยคที่นักข่าวคัดลอกคำต่อคำ ควรอัปเดตทุกไตรมาส"
+    ],
+    "li_hook": "\"Boilerplate\" ท้ายข่าวประชาสัมพันธ์ทุกชิ้นตั้งชื่อตามแผ่นเหล็กหม้อไอน้ำ\nประวัติศาสตร์เล็กๆ และเป็นเครื่องเตือนให้อัปเดตของคุณ",
+    "li_body": [
+      "ตาม Merriam-Webster ความหมายของ \"boilerplate\" ในวงการหนังสือพิมพ์ย้อนไปถึงปี 1893: เนื้อหาจากสำนักข่าวที่ส่งให้หนังสือพิมพ์ (ส่วนใหญ่รายสัปดาห์) ในรูปแผ่นพิมพ์ ช่างพิมพ์ตั้งชื่อตามแผ่นเหล็กที่ใช้ทำหม้อไอน้ำ",
+      "ต่อมาคำนี้หมายถึงข้อความมาตรฐานที่ใช้ซ้ำ ในข่าวประชาสัมพันธ์ มันคือย่อหน้าที่นักข่าวคัดลอกโดยไม่แก้ จึงควรได้รับความใส่ใจมากกว่าที่เป็น:"
+    ],
+    "li_points": [
+      "คุณคือใครและทำอะไร ในหนึ่งประโยค",
+      "ตั้งแต่เมื่อไร ที่ไหน ใหญ่แค่ไหน (ลูกค้า ทีม ตลาด) ด้วยตัวเลขที่ยืนยันได้",
+      "ลิงก์ทางการ ไม่มีถ้อยคำโฆษณาที่นักข่าวต้องตัดทิ้ง"
+    ],
+    "li_close": "บริษัทของคุณอัปเดต boilerplate ครั้งล่าสุดเมื่อไร?",
+    "fb": "Fun fact สำหรับคนทำ PR: \"boilerplate\" มาจากแผ่นพิมพ์ในศตวรรษที่ 19 ที่ดูเหมือนแผ่นเหล็กหม้อไอน้ำ 🚂"
+  },
+  "tags": [
+    "#FunFact",
+    "#ประวัติPR"
+  ],
+  "price_status": null
+}

@@ -43,3 +43,20 @@ URL: https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2025-06/Digi
 - Singapore SME share of value-added (sources conflict 42–47%).
 - Thailand MSME count & employment 2024 (OSMEP PDF connection reset).
 - Vietnam SME GDP share (sources 20–45%).
+
+## Added for batch 2027-01 (access date 2026-12-23)
+- **HN1** · Harcup & O'Neill coded **711** stories in UK national papers and proposed **15** contemporary news values: Exclusivity, Bad news, Conflict, Surprise, Audio-visuals, Shareability, Entertainment, Drama, Follow-up, The power elite, Relevance, Magnitude, Celebrity, Good news, News organisation's agenda. Stories "must generally satisfy one and preferably more" of them. · "What is News? News values revisited (again)", Journalism Studies 18(12), online 2016 / print 2017 · https://eprints.whiterose.ac.uk/id/eprint/95423/ (open-access PDF read directly ✅)
+- **HN2** · Coding the 711 stories against their 2001 list: Bad news ranked **1st (442 stories)**, Surprise **2nd (345)**, Entertainment **3rd (332)**, Follow-up 4th (221), Power elite 5th (216), Relevance 6th (209), Magnitude 7th (165), Celebrity 8th (145), Good news **9th (137)**, Newspaper agenda 10th (51) · same ✅
+- **NNG1** · Inverted pyramid = most important information first; improves comprehension, decreases interaction cost, supports skimming; "matches how web users read content" · Nielsen Norman Group, Amy Schade, 11 Feb 2018 · https://www.nngroup.com/articles/inverted-pyramid/ ✅ (read via fetch agent)
+- **PESO1** · PESO = Paid, Earned (publicity/media relations), Shared (social media), Owned (lives on your website/blog); created by Gini Dietrich, officially launched 2014 with the book *Spin Sucks* · Spin Sucks · https://spinsucks.com/communication/what-is-the-peso-model/ ✅
+- **CI26** · Cision 2026 State of the Media Report (1,800+ reporters worldwide), via Cision article "5 PR Lessons…" (13 May 2026) · https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/ ✅
+  - **86%** will reject a pitch that lacks relevance to their audience or beat; **79%** more likely to engage with a relevant pitch
+  - **47%** say their ideal pitch includes compelling data; **45%** want embargoed or early-access information
+  - **84%** say the best way to start a relationship is an introductory email, even without a story
+  - **50%** name misinformation/accuracy as their biggest challenge; **49%** resource constraints
+  - **97%** use social media for work; top platforms LinkedIn **62%**, Instagram **54%**, Facebook **53%**
+  - On PR professionals using AI: **21%** in favour, **53%** opposed; 48% of journalists used AI for brainstorming, 43% for research/fact-checking
+- **MW1** · "Boilerplate": syndicated material supplied to (weekly) newspapers in plate form; printers named the plates after steam-boiler plating; first known use of this sense **1893** · Merriam-Webster · https://www.merriam-webster.com/dictionary/boilerplate ✅ (search index of M-W entry)
+- **SG2** · **369.5 thousand** SMEs in Singapore in 2025 (non-SMEs 1.5 thousand; total ~371k, SMEs 99%) · SingStat Enterprises — latest data · https://www.singstat.gov.sg/find-data/explore-data-themes/industry/enterprises-and-corporate-sector/latest-news-data · ✅ (search index of SingStat page)
+- **AU2** · Small businesses provide jobs for **5.36 million** people, **42%** of private-sector jobs · ASBFEO media release, 25 Jun 2024 · https://asbfeo.gov.au/media-centre/media-releases/celebrating-world-micro-small-and-medium-sized-enterprises-day ✅ (search index)
+- **MY3, PH2, VN2, DNR-TH (63% of 18–34s), ID1 (>64 juta UMKM, >60% PDB)** reused from the list above for new angles.

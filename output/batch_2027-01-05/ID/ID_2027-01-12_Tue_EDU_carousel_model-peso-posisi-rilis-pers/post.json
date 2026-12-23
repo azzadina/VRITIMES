@@ -1,0 +1,148 @@
+{
+  "post_id": "id_20270112_edu",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-12",
+  "day": "Tue",
+  "slot": "W2Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "model-peso-posisi-rilis-pers",
+  "title": "Model PESO: di mana posisi rilis pers",
+  "hook": "Rilis pers ada di mana dalam model PESO? Jawabannya: di tiga dari empat. 🧩",
+  "cta": "Simpan untuk rencana kampanye berikutnya",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270112_edu",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270112_edu",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270112_edu"
+  },
+  "sources": [
+    {
+      "name": "Spin Sucks",
+      "title": "What is the PESO Model? Integration of the Four Media Types",
+      "year": 2020,
+      "url": "https://spinsucks.com/communication/what-is-the-peso-model/",
+      "short": "Spin Sucks, PESO Model"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Strategi PR",
+      "title": "Di Mana Posisi Rilis Pers dalam *Model PESO*?",
+      "sub": "Paid · earned · shared · owned"
+    },
+    {
+      "t": "list",
+      "title": "*4 Jenis* Media",
+      "intro": "Model PESO dari Gini Dietrich (diluncurkan 2014):",
+      "items": [
+        "**Paid**: iklan, konten bersponsor, email marketing",
+        "**Earned**: publisitas dan hubungan media",
+        "**Shared**: media sosial",
+        "**Owned**: yang ada di website atau blog Anda sendiri"
+      ],
+      "src": "Spin Sucks, PESO Model"
+    },
+    {
+      "t": "point",
+      "n": "3 dari 4",
+      "title": "Satu Rilis Menyentuh *Tiga* Jenis Media",
+      "body": "**Earned** saat dimuat media. **Owned** saat tayang di halaman newsroom Anda. **Shared** saat dibagikan tim dan mitra. Paid opsional: dorong yang sudah terbukti bagus."
+    },
+    {
+      "t": "compare",
+      "title": "Sekali Kirim vs *Terintegrasi*",
+      "left": {
+        "h": "Sekali kirim",
+        "items": [
+          "Rilis terkirim",
+          "Tidak ada yang membagikan",
+          "Tidak ada halaman di website",
+          "Hasil: \"dapat beberapa link\""
+        ]
+      },
+      "right": {
+        "h": "Terintegrasi",
+        "items": [
+          "Rilis + halaman newsroom",
+          "Founder posting di LinkedIn",
+          "Pitch ke 3 jurnalis yang relevan",
+          "Boost post yang performanya terbaik"
+        ]
+      }
+    },
+    {
+      "t": "list",
+      "title": "Rencana PESO *4 Minggu* untuk Satu Pengumuman",
+      "items": [
+        "Minggu 1 **owned**: halaman newsroom, FAQ, visual",
+        "Minggu 2 **earned**: rilis + pitch yang disesuaikan",
+        "Minggu 3 **shared**: liputan dibagikan tim & mitra",
+        "Minggu 4 **paid**: boost kecil untuk konten terbaik"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Contoh",
+      "body": "Brand fesyen muslim dari Bandung mengumumkan koleksi dari kain sisa produksi: **owned** halaman newsroom dengan foto proses, **earned** rilis + pitch ke desk gaya hidup & bisnis, **shared** founder dan reseller membagikan liputan, **paid** boost liputan terbaik di Instagram."
+    },
+    {
+      "t": "cta",
+      "title": "Rencanakan Rilis *Bersama* Tiga Lainnya",
+      "items": [
+        "Petakan tiap aset ke P, E, S, atau O",
+        "Beri setiap pengumuman halaman owned",
+        "Boost hanya yang sudah terbukti di earned media"
+      ],
+      "sources": [
+        "Spin Sucks, PESO Model"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Rilis pers ada di mana dalam model PESO? Jawabannya: di tiga dari empat. 🧩",
+    "lines": [
+      "PESO = Paid, Earned, Shared, Owned (Gini Dietrich, 2014).",
+      "",
+      "Satu rilis bisa jadi:",
+      "• Earned (dimuat media)",
+      "• Owned (halaman newsroom kamu)",
+      "• Shared (dibagikan tim & mitra)",
+      "",
+      "Paid belakangan: dorong yang sudah terbukti.",
+      "",
+      "Geser untuk rencana 4 minggu satu pengumuman."
+    ],
+    "li_hook": "Rilis pers bukan \"urusan PR saja\". Dalam model PESO, satu rilis menyentuh tiga dari empat jenis media.\nKebanyakan tim hanya memakai satu.",
+    "li_body": [
+      "Model PESO dari Gini Dietrich (diluncurkan 2014 lewat buku Spin Sucks) membagi komunikasi menjadi paid, earned, shared, dan owned media. Satu pengumuman bisa bekerja di hampir semuanya, asal direncanakan sejak awal.",
+      "Struktur 4 minggu yang sederhana:"
+    ],
+    "li_points": [
+      "Minggu 1, owned: halaman newsroom berisi rilis, FAQ, dan visual yang bisa diunduh.",
+      "Minggu 2, earned: distribusikan rilis dan kirim pitch yang disesuaikan ke daftar jurnalis yang relevan.",
+      "Minggu 3, shared: founder dan tim membagikan liputan, mitra ikut membagikan ulang.",
+      "Minggu 4, paid: alokasikan anggaran kecil untuk konten yang performa organiknya paling baik."
+    ],
+    "li_close": "Huruf mana yang paling sering dilewatkan tim Anda?",
+    "fb": "Paid, Earned, Shared, Owned: satu rilis pers bisa bekerja di tiga di antaranya. Ini rencana 4 minggu yang sederhana 👇"
+  },
+  "tags": [
+    "#ModelPESO",
+    "#StrategiMarketing"
+  ],
+  "price_status": null
+}

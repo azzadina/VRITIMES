@@ -1,0 +1,21 @@
+Revisi kecil dengan dampak besar: taruh beritanya di depan. Contoh sebelum & sesudah ada di dalam 👇
+
+Piramida terbalik = informasi terpenting di awal, detail menyusul.
+Nielsen Norman Group: gaya ini meningkatkan pemahaman dan cocok untuk pembaca yang memindai.
+
+Urutannya:
+1. Lead (5W1H)
+2. Angka yang membuktikan pentingnya
+3. Satu kutipan yang punya sudut pandang
+4. Latar belakang
+5. Boilerplate + kontak
+
+Coba tes potong-dari-bawah di draf berikutnya.
+
+Simpan dan bagikan ke tim Anda 👇
+Selengkapnya: https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270114_edu
+
+#VRITIMES #RilisPers #TipsMenulis
+
+Sumber:
+• Nielsen Norman Group (2018) — https://www.nngroup.com/articles/inverted-pyramid/

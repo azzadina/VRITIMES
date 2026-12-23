@@ -1,0 +1,85 @@
+{
+  "post_id": "au_20270129_promo",
+  "country": "AU",
+  "language": "en",
+  "date": "2027-01-29",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "back-from-summer-announcements",
+  "title": "Back from summer: time to announce",
+  "hook": "Summer break is over and the working year is in full swing. Is your first announcement of 2027 ready?",
+  "cta": "Check current pricing via the link",
+  "times": {
+    "linkedin": "08:00 AEDT",
+    "instagram_facebook": "12:00 AEDT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/au?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270129_promo",
+    "facebook": "https://www.vritimes.com/au?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270129_promo",
+    "linkedin": "https://www.vritimes.com/au?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270129_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (AU) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/au/service/pricing",
+      "short": "vritimes.com/au/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Back to Work",
+      "title": "Back From Summer. *Time to Announce.*",
+      "items": [
+        "**DIY**: build a list, find emails, write every pitch, chase follow-ups",
+        "**VRITIMES**: write once → choose a plan → published → report",
+        "Guaranteed placements per release (number depends on plan)"
+      ],
+      "price": "Current pricing — see link",
+      "src": "vritimes.com/au/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Summer break is over and the working year is in full swing. Is your first announcement of 2027 ready?",
+    "lines": [
+      "With Australia Day behind us, February is when plans turn into announcements.",
+      "Get yours out before every other \"new year\" story lands at once.",
+      "",
+      "DIY pitching: build a list, find emails, write every pitch, chase follow-ups.",
+      "With VRITIMES: write once → choose a plan → published → report.",
+      "",
+      "Current plans & pricing: link in bio."
+    ],
+    "ig_cta": "Check current plans and pricing via the link in bio.",
+    "li_hook": "The working year has properly started.\nIf your first announcement of 2027 is still a draft, February is a good time to change that.",
+    "li_body": [
+      "With the summer break and Australia Day behind us, many teams are turning Q1 plans into announcements. Getting yours out early avoids competing with all of them at once.",
+      "Compare the two routes honestly:"
+    ],
+    "li_points": [
+      "DIY: build and verify a media list, find the right emails, write and personalise every pitch, follow up, then track coverage yourself.",
+      "VRITIMES: write the release once, choose a plan, get guaranteed placements across our media network (number depends on plan), a release page with a backlink and a post-distribution report.",
+      "Both routes work best with a newsworthy story. Distribution saves the hours; it doesn't replace the news."
+    ],
+    "li_close": "We don't put prices in posts because plans change. The pricing page always shows the current version.",
+    "fb": "Back from the summer break? If your first announcement of 2027 is ready, here's a faster way to get it out."
+  },
+  "tags": [
+    "#PressRelease",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

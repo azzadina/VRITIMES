@@ -1,0 +1,150 @@
+{
+  "post_id": "vn_20270120_viral",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-20",
+  "day": "Wed",
+  "slot": "W3Wed",
+  "pillar": "VIRAL",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "tu-dien-thuat-ngu-pr",
+  "title": "Từ điển thuật ngữ PR: điều bạn viết vs điều biên tập viên đọc",
+  "hook": "Từ điển thuật ngữ PR: điều bạn viết vs điều biên tập viên thật sự đọc. 😅",
+  "cta": "Tag đồng nghiệp vẫn hay viết \"cộng hưởng\"",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "20:00 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270120_viral",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270120_viral",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270120_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "2025 State of the Media Report (press release, 7 May 2025)",
+      "year": 2025,
+      "url": "https://www.cision.com/about/press-releases/2025-press-releases/cisions-2025-state-of-the-media-report-reveals-a-tipping-point-for-trust-technology-and-pr-journalist-partnerships-302448410/",
+      "short": "Cision, State of the Media 2025"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Điều biên tập viên thật sự đọc",
+      "title": "Từ điển *thuật ngữ PR*",
+      "sub": "Đừng giận nhé. Chỉ một chút thôi."
+    },
+    {
+      "t": "compare",
+      "title": "Bạn viết / *họ đọc*",
+      "left": {
+        "h": "Bạn viết",
+        "items": [
+          "\"đơn vị tiên phong hàng đầu\"",
+          "\"giải pháp đột phá\"",
+          "\"trân trọng thông báo\""
+        ]
+      },
+      "right": {
+        "h": "Biên tập viên đọc",
+        "items": [
+          "\"bằng chứng đâu?\"",
+          "\"rốt cuộc nó làm gì?\"",
+          "\"bỏ qua, đọc đoạn hai\""
+        ]
+      }
+    },
+    {
+      "t": "compare",
+      "title": "Bạn viết / *họ đọc*",
+      "left": {
+        "h": "Bạn viết",
+        "items": [
+          "\"hợp tác chiến lược, cộng hưởng sức mạnh\"",
+          "\"thay đổi cuộc chơi\"",
+          "\"nâng tầm vị thế\""
+        ]
+      },
+      "right": {
+        "h": "Biên tập viên đọc",
+        "items": [
+          "\"hai logo, không có tin\"",
+          "\"cuộc chơi nào?\"",
+          "\"nâng bao nhiêu, đo thế nào?\""
+        ]
+      }
+    },
+    {
+      "t": "stat",
+      "big": "72%",
+      "label": "nhà báo coi thông cáo là *nguồn hữu ích nhất* từ PR",
+      "body": "Hữu ích nghĩa là dùng được. Thuật ngữ sáo rỗng là thứ bị xoá đầu tiên.",
+      "src": "Cision, State of the Media 2025"
+    },
+    {
+      "t": "list",
+      "title": "Thay tính từ bằng *dữ kiện*",
+      "items": [
+        "\"hàng đầu\" → \"1.200 phòng khám đang dùng\"",
+        "\"đột phá\" → nó làm gì, trong một câu",
+        "\"thay đổi cuộc chơi\" → trước và sau, bằng con số",
+        "\"trân trọng thông báo\" → thông báo luôn"
+      ]
+    },
+    {
+      "t": "cta",
+      "title": "Nhà báo không *trích được* thì cắt",
+      "items": [
+        "Tìm mọi tính từ trong bản nháp",
+        "Thay bằng con số hoặc ví dụ",
+        "Đọc to phần sapo"
+      ],
+      "sources": [
+        "Cision, State of the Media 2025"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Từ điển thuật ngữ PR: điều bạn viết vs điều biên tập viên thật sự đọc. 😅",
+    "lines": [
+      "\"đơn vị tiên phong hàng đầu\" → bằng chứng đâu?",
+      "\"giải pháp đột phá\" → rốt cuộc nó làm gì?",
+      "\"trân trọng thông báo\" → bỏ qua, đọc đoạn hai",
+      "\"cộng hưởng sức mạnh\" → hai logo, không có tin",
+      "\"thay đổi cuộc chơi\" → cuộc chơi nào?",
+      "",
+      "Thay mỗi tính từ bằng một dữ kiện.",
+      "",
+      "Năm nay bạn đã viết cụm nào rồi? 👇"
+    ],
+    "ig_cta": "Tag đồng nghiệp vẫn hay viết \"cộng hưởng\". Link ở bio.",
+    "li_hook": "\"Hàng đầu\", \"đột phá\", \"thay đổi cuộc chơi\".\nMỗi cụm từ này khiến thông cáo khó được nhà báo sử dụng hơn.",
+    "li_body": [
+      "72% nhà báo vẫn coi thông cáo báo chí là nguồn hữu ích nhất từ đội ngũ PR (Cision, State of the Media 2025). Hữu ích nghĩa là dùng được: câu chữ có thể trích dẫn mà không phải đoán ý.",
+      "Một lượt biên tập loại bỏ phần lớn thuật ngữ sáo rỗng:"
+    ],
+    "li_points": [
+      "Tìm các tính từ và từ ngữ so sánh cao nhất trong bản nháp.",
+      "Thay mỗi từ bằng một con số, loại khách hàng hoặc ví dụ cụ thể.",
+      "Thay \"trân trọng thông báo\" bằng chính nội dung thông báo.",
+      "Đọc to phần sapo. Nếu nghe như brochure, hãy viết lại."
+    ],
+    "li_close": "Cụm từ nào bạn muốn cấm trong mọi thông cáo năm 2027?",
+    "fb": "Chúng tôi \"dịch\" thuật ngữ PR quen thuộc sang điều biên tập viên thật sự đọc 😅 Team bạn hay dùng cụm nào nhất?"
+  },
+  "tags": [
+    "#PRlife",
+    "#copywriting"
+  ],
+  "price_status": null
+}

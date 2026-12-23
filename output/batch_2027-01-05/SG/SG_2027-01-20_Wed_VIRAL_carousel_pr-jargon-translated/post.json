@@ -1,0 +1,150 @@
+{
+  "post_id": "sg_20270120_viral",
+  "country": "SG",
+  "language": "en",
+  "date": "2027-01-20",
+  "day": "Wed",
+  "slot": "W3Wed",
+  "pillar": "VIRAL",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "pr-jargon-translated",
+  "title": "PR jargon, translated",
+  "hook": "PR jargon, translated into what editors actually read. 😅",
+  "cta": "Tag the colleague who writes \"synergy\"",
+  "times": {
+    "linkedin": "08:30 SGT",
+    "instagram_facebook": "20:00 SGT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/sg?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270120_viral",
+    "facebook": "https://www.vritimes.com/sg?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270120_viral",
+    "linkedin": "https://www.vritimes.com/sg?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270120_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "2025 State of the Media Report (press release, 7 May 2025)",
+      "year": 2025,
+      "url": "https://www.cision.com/about/press-releases/2025-press-releases/cisions-2025-state-of-the-media-report-reveals-a-tipping-point-for-trust-technology-and-pr-journalist-partnerships-302448410/",
+      "short": "Cision, State of the Media 2025"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "What editors actually read",
+      "title": "PR Jargon, *Translated*",
+      "sub": "No offence. Ok, a little."
+    },
+    {
+      "t": "compare",
+      "title": "You Wrote / *They Read*",
+      "left": {
+        "h": "You wrote",
+        "items": [
+          "\"industry-leading\"",
+          "\"innovative solution\"",
+          "\"we are pleased to announce\""
+        ]
+      },
+      "right": {
+        "h": "Editor reads",
+        "items": [
+          "\"no proof attached\"",
+          "\"what does it actually do?\"",
+          "\"skip to paragraph two\""
+        ]
+      }
+    },
+    {
+      "t": "compare",
+      "title": "You Wrote / *They Read*",
+      "left": {
+        "h": "You wrote",
+        "items": [
+          "\"strategic synergy\"",
+          "\"game-changer\"",
+          "\"world-class team\""
+        ]
+      },
+      "right": {
+        "h": "Editor reads",
+        "items": [
+          "\"two logos, no news\"",
+          "\"changed which game?\"",
+          "\"says who?\""
+        ]
+      }
+    },
+    {
+      "t": "stat",
+      "big": "72%",
+      "label": "of journalists call releases the *most useful* thing PR sends",
+      "body": "Useful means usable. Jargon is the first thing they delete.",
+      "src": "Cision, State of the Media 2025"
+    },
+    {
+      "t": "list",
+      "title": "Swap the Adjective for *a Fact*",
+      "items": [
+        "\"industry-leading\" → \"used by 1,200 clinics\"",
+        "\"innovative\" → what it does in one sentence",
+        "\"game-changer\" → before vs after, in numbers",
+        "\"pleased to announce\" → just announce it"
+      ]
+    },
+    {
+      "t": "cta",
+      "title": "If a Journalist Can't *Quote It*, Cut It",
+      "items": [
+        "Search your draft for adjectives",
+        "Replace each one with a number or example",
+        "Read the lead out loud"
+      ],
+      "sources": [
+        "Cision, State of the Media 2025"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "PR jargon, translated into what editors actually read. 😅",
+    "lines": [
+      "\"industry-leading\" → no proof attached",
+      "\"innovative solution\" → what does it do?",
+      "\"we are pleased to announce\" → skip to paragraph two",
+      "\"strategic synergy\" → two logos, no news",
+      "\"game-changer\" → changed which game?",
+      "",
+      "Swap every adjective for a fact.",
+      "",
+      "Which one have you written this year? 👇"
+    ],
+    "ig_cta": "Tag the colleague who writes \"synergy\". Link in bio.",
+    "li_hook": "\"Industry-leading\", \"innovative\", \"game-changer\".\nEvery one of these words makes a release harder for a journalist to use.",
+    "li_body": [
+      "72% of journalists still call press releases the most useful resource PR teams provide (Cision, State of the Media 2025). Useful means usable: copy a reporter can quote without checking what it means.",
+      "A quick edit pass that removes most jargon:"
+    ],
+    "li_points": [
+      "Search the draft for adjectives and superlatives.",
+      "Replace each with a number, a customer type or a concrete example.",
+      "Replace \"we are pleased to announce\" with the announcement itself.",
+      "Read the lead out loud. If it sounds like a brochure, rewrite it."
+    ],
+    "li_close": "What is the phrase you would ban from every release in 2027?",
+    "fb": "We translated common PR jargon into what editors actually read 😅 Which one is your team guilty of?"
+  },
+  "tags": [
+    "#PRlife",
+    "#Copywriting"
+  ],
+  "price_status": null
+}

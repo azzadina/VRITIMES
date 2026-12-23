@@ -1,8 +1,9 @@
 """Blue-family coverage & lime share per rendered image (§4.2)."""
-import glob, colorsys
+import glob, colorsys, os
+OUT = os.environ.get('VR_OUT', '/home/user/vritimes/output')
 from PIL import Image
 rows = []
-for f in sorted(glob.glob('/home/user/vritimes/output/*/*/slides/*.png') + glob.glob('/home/user/vritimes/output/*/*/image.png') + glob.glob('/home/user/vritimes/output/*/*/cover.png')):
+for f in sorted(glob.glob(OUT + '/*/*/slides/*.png') + glob.glob(OUT + '/*/*/image.png') + glob.glob(OUT + '/*/*/cover.png')):
     im = Image.open(f).convert('RGB').resize((108, 135 if 'cover' not in f else 192))
     px = list(im.getdata()); blue = lime = 0
     for r, g, b in px:

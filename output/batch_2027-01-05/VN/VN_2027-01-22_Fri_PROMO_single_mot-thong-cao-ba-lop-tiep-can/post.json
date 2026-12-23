@@ -1,0 +1,91 @@
+{
+  "post_id": "vn_20270122_promo",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-22",
+  "day": "Fri",
+  "slot": "W3Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "c",
+  "slug": "mot-thong-cao-ba-lop-tiep-can",
+  "title": "Một thông cáo, ba lớp tiếp cận",
+  "hook": "Một thông cáo báo chí, ba nơi tiếp tục làm việc cho doanh nghiệp của bạn. 💙",
+  "cta": "Xem các gói qua link",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270122_promo",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270122_promo",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270122_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Service page (VN)",
+      "year": 2026,
+      "url": "https://www.vritimes.com/vn/service",
+      "short": "vritimes.com/vn/service"
+    },
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (VN) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/vn/service/pricing",
+      "short": "vritimes.com/vn/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Vritimes hoạt động thế nào",
+      "title": "Một thông cáo. *Ba* nơi làm việc cho bạn.",
+      "items": [
+        "**Mạng lưới báo chí**: số bài đăng đảm bảo cho mỗi thông cáo (theo gói)",
+        "**Trang thông cáo** có backlink về website của bạn",
+        "**Kênh mạng xã hội VRITIMES** + báo cáo sau phân phối"
+      ],
+      "price": "Các gói & giá mới nhất — xem link",
+      "src": "vritimes.com/vn/service",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Một thông cáo báo chí, ba nơi tiếp tục làm việc cho doanh nghiệp của bạn. 💙",
+    "lines": [
+      "Với VRITIMES, một thông cáo được đưa tới:",
+      "",
+      "1️⃣ Mạng lưới báo chí của chúng tôi: số bài đăng đảm bảo cho mỗi thông cáo (theo gói)",
+      "2️⃣ Trang thông cáo của bạn, có backlink về website",
+      "3️⃣ Kênh mạng xã hội VRITIMES, kèm báo cáo sau phân phối",
+      "",
+      "Viết, gửi và theo dõi trong một dashboard."
+    ],
+    "ig_cta": "Xem các gói và giá mới nhất qua link ở bio.",
+    "li_hook": "Một thông cáo báo chí không nên biến mất sau ngày phát hành.\nĐây là ba nơi một thông cáo trên VRITIMES tiếp tục phát huy.",
+    "li_body": [
+      "VRITIMES là nền tảng phân phối thông cáo báo chí dành cho startup và doanh nghiệp nhỏ và vừa: tạo, phân phối và xem báo cáo trong một dashboard. Mỗi thông cáo hoạt động trên ba lớp:"
+    ],
+    "li_points": [
+      "Earned: số bài đăng đảm bảo trên mạng lưới báo chí của chúng tôi (theo gói).",
+      "Owned: trang thông cáo có backlink về website của bạn.",
+      "Shared: thông cáo được chia sẻ trên các kênh mạng xã hội của VRITIMES, sau đó bạn nhận báo cáo sau phân phối để trình bày với sếp hoặc khách hàng."
+    ],
+    "li_close": "Chi tiết các gói và giá mới nhất có trên trang bảng giá. Chúng tôi không ghi con số trong bài đăng vì gói có thể thay đổi; link luôn hiển thị phiên bản mới nhất.",
+    "fb": "Một thông cáo báo chí, ba lớp tiếp cận: mạng lưới báo chí, trang thông cáo có backlink và kênh mạng xã hội VRITIMES. Xem cách hoạt động 👇"
+  },
+  "tags": [
+    "#thongcaobaochi",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

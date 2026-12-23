@@ -1,0 +1,80 @@
+{
+  "post_id": "vn_20270127_fun",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-27",
+  "day": "Wed",
+  "slot": "W4Wed",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "nguon-goc-tu-boilerplate",
+  "title": "Nguồn gốc của từ \"boilerplate\"",
+  "hook": "Fun fact: \"boilerplate\" ở cuối thông cáo báo chí được đặt tên theo tấm thép làm nồi hơi. 🚂",
+  "cta": "Chia sẻ cho người viết phần giới thiệu doanh nghiệp",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "20:00 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270127_fun",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270127_fun",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270127_fun"
+  },
+  "sources": [
+    {
+      "name": "Merriam-Webster",
+      "title": "Boilerplate — definition & word history",
+      "year": 2026,
+      "url": "https://www.merriam-webster.com/dictionary/boilerplate",
+      "short": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun fact",
+      "pre": "\"Boilerplate\" trong thông cáo được đặt theo *tấm thép nồi hơi*",
+      "tsize": 56,
+      "big": "1893",
+      "bsize": 250,
+      "label": "lần đầu dùng theo nghĩa *báo chí*",
+      "body": "Các hãng cung cấp tin gửi bài in sẵn tới báo nhỏ bằng tấm kim loại trông như thép làm nồi hơi. Ngày nay: đoạn \"Về chúng tôi\" mà nhà báo sao chép nguyên văn.",
+      "src": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Fun fact: \"boilerplate\" ở cuối thông cáo báo chí được đặt tên theo tấm thép làm nồi hơi. 🚂",
+    "lines": [
+      "Trước thời máy tính, các hãng cung cấp tin gửi bài in sẵn tới những tờ báo nhỏ (thường là báo tuần) dưới dạng tấm kim loại.",
+      "Thợ in gọi chúng là \"boiler plates\" vì trông giống tấm thép dùng để làm nồi hơi.",
+      "Lần đầu dùng theo nghĩa này: năm 1893 (Merriam-Webster).",
+      "",
+      "Ngày nay: 3 câu \"Về chúng tôi\" mà nhà báo chép nguyên văn. Nên cập nhật mỗi quý."
+    ],
+    "li_hook": "Phần \"boilerplate\" cuối mỗi thông cáo báo chí được đặt tên theo tấm thép làm nồi hơi.\nMột mẩu lịch sử nhỏ, và lời nhắc cập nhật phần của bạn.",
+    "li_body": [
+      "Theo Merriam-Webster, nghĩa báo chí của \"boilerplate\" có từ năm 1893: nội dung do hãng tin cung cấp, gửi tới các tờ báo (phần lớn là báo tuần) dưới dạng bản in kim loại. Thợ in đặt tên theo tấm thép dùng để chế tạo nồi hơi.",
+      "Dần dần từ này chỉ mọi đoạn văn bản chuẩn được dùng lặp lại. Trong thông cáo báo chí, đó là đoạn nhà báo sao chép mà không sửa, nên càng đáng được chăm chút:"
+    ],
+    "li_points": [
+      "Bạn là ai và làm gì, trong một câu.",
+      "Từ khi nào, ở đâu, quy mô ra sao (khách hàng, đội ngũ, thị trường) bằng con số có thể kiểm chứng.",
+      "Đường link chính thức, không có câu quảng cáo mà nhà báo phải cắt bỏ."
+    ],
+    "li_close": "Lần gần nhất doanh nghiệp bạn cập nhật phần giới thiệu là khi nào?",
+    "fb": "Fun fact cho người làm PR: \"boilerplate\" bắt nguồn từ bản in thế kỷ 19 trông giống tấm thép làm nồi hơi 🚂"
+  },
+  "tags": [
+    "#FunFact",
+    "#lichsuPR"
+  ],
+  "price_status": null
+}

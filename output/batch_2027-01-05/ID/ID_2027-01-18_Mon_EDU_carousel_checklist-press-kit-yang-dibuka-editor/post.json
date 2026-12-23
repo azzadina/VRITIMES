@@ -1,0 +1,146 @@
+{
+  "post_id": "id_20270118_edu",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-18",
+  "day": "Mon",
+  "slot": "W3Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "checklist-press-kit-yang-dibuka-editor",
+  "title": "Checklist press kit yang benar-benar dibuka editor",
+  "hook": "Checklist press kit yang benar-benar dibuka editor (petunjuk: satu link, bukan sembilan lampiran). 📁",
+  "cta": "Simpan sebagai checklist press kit",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270118_edu",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270118_edu",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270118_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Checklist PR",
+      "title": "Checklist Press Kit yang *Benar-benar Dibuka* Editor",
+      "sub": "Satu link, bukan sembilan lampiran"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "ingin *data yang kuat* dalam pitch ideal",
+      "body": "Taruh angka Anda di fact sheet, lengkap dengan sumber di sebelah setiap angka.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "45%",
+      "label": "ingin *embargo atau akses lebih awal*",
+      "body": "Kalau ceritanya bisa menunggu, beri waktu ke jurnalis kunci. Tulis tanggal, jam, dan zona waktu embargo.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "Yang *Wajib* Ada",
+      "items": [
+        "Rilis dalam bentuk teks (plus link halaman live)",
+        "3–5 foto resolusi tinggi dengan caption & kredit",
+        "File logo: warna + putih, PNG/SVG",
+        "Fact sheet: angka, tanggal, sumber",
+        "Bio + foto juru bicara",
+        "Kontak yang hari itu bisa ditelepon"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Buat *Lokal*",
+      "body": "Di Indonesia, siapkan fact sheet dan caption foto dalam **Bahasa Indonesia** (tambahkan versi Inggris bila menyasar media bisnis berbahasa Inggris). Cantumkan zona waktu embargo: **WIB**."
+    },
+    {
+      "t": "compare",
+      "title": "Yang *Dibuka*",
+      "left": {
+        "h": "Diabaikan",
+        "items": [
+          "9 lampiran, 40 MB",
+          "IMG_2031.jpg",
+          "Logo ditempel di file Word"
+        ]
+      },
+      "right": {
+        "h": "Dibuka",
+        "items": [
+          "Satu link folder",
+          "peluncuran_foto1_kredit.jpg",
+          "Logo PNG + SVG"
+        ]
+      }
+    },
+    {
+      "t": "cta",
+      "title": "Buat Sekali, *Perbarui Tiap Peluncuran*",
+      "items": [
+        "Satu folder evergreen",
+        "Subfolder bertanggal per pengumuman",
+        "Cek semua link sebelum kirim"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Checklist press kit yang benar-benar dibuka editor (petunjuk: satu link, bukan sembilan lampiran). 📁",
+    "lines": [
+      "Survei Cision 2026 terhadap 1.800+ jurnalis:",
+      "• 47% ingin data yang kuat dalam pitch ideal",
+      "• 45% ingin embargo atau akses lebih awal",
+      "",
+      "Isi press kit kamu:",
+      "✓ Rilis dalam teks + link halaman live",
+      "✓ 3–5 foto beresolusi tinggi dengan caption",
+      "✓ File logo (PNG + SVG)",
+      "✓ Fact sheet lengkap dengan sumber",
+      "✓ Bio + foto juru bicara",
+      "✓ Kontak yang bisa dihubungi"
+    ],
+    "li_hook": "47% jurnalis ingin data yang kuat dalam pitch. 45% ingin embargo atau akses lebih awal.\nPress kit yang baik memberikan keduanya sebelum diminta.",
+    "li_body": [
+      "Angka tersebut berasal dari Cision State of the Media 2026 (1.800+ jurnalis). Namun banyak press kit masih berupa tumpukan lampiran dengan nama file seperti IMG_2031.jpg.",
+      "Struktur yang kami sarankan:"
+    ],
+    "li_points": [
+      "Satu link folder, bukan lampiran: bagian evergreen plus subfolder bertanggal untuk tiap pengumuman.",
+      "Rilis dalam teks biasa dan link ke halaman live-nya.",
+      "3–5 foto beresolusi tinggi dengan caption dan kredit, serta file logo PNG dan SVG.",
+      "Fact sheet yang setiap angkanya disertai sumber.",
+      "Bio dan foto juru bicara, serta kontak yang bisa dihubungi hari itu. Bila ada embargo, tulis tanggal, jam, dan WIB."
+    ],
+    "li_close": "Checklist lengkap ada di PDF di atas. Simpan untuk peluncuran berikutnya.",
+    "fb": "Sebelum peluncuran berikutnya, cek press kit Anda dengan checklist ini. Disusun dari apa yang jurnalis bilang mereka butuhkan 👇"
+  },
+  "tags": [
+    "#PressKit",
+    "#TipsPR"
+  ],
+  "price_status": null
+}

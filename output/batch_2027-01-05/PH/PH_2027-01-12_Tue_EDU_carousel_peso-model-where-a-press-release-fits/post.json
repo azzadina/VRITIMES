@@ -1,0 +1,148 @@
+{
+  "post_id": "ph_20270112_edu",
+  "country": "PH",
+  "language": "en",
+  "date": "2027-01-12",
+  "day": "Tue",
+  "slot": "W2Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "peso-model-where-a-press-release-fits",
+  "title": "The PESO model: where a press release fits",
+  "hook": "Where does a press release fit in the PESO model? It covers three of the four. 🧩",
+  "cta": "Save it for your next campaign plan",
+  "times": {
+    "linkedin": "08:30 PHT",
+    "instagram_facebook": "12:00 PHT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/ph?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270112_edu",
+    "facebook": "https://www.vritimes.com/ph?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270112_edu",
+    "linkedin": "https://www.vritimes.com/ph?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270112_edu"
+  },
+  "sources": [
+    {
+      "name": "Spin Sucks",
+      "title": "What is the PESO Model? Integration of the Four Media Types",
+      "year": 2020,
+      "url": "https://spinsucks.com/communication/what-is-the-peso-model/",
+      "short": "Spin Sucks, PESO Model"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "PR Strategy",
+      "title": "Where Does a Press Release *Fit* in PESO?",
+      "sub": "Paid · earned · shared · owned"
+    },
+    {
+      "t": "list",
+      "title": "The *4 Media Types*",
+      "intro": "Gini Dietrich's PESO model (launched 2014):",
+      "items": [
+        "**Paid**: ads, sponsored content, email marketing",
+        "**Earned**: publicity and media relations",
+        "**Shared**: social media",
+        "**Owned**: what lives on your website or blog"
+      ],
+      "src": "Spin Sucks, PESO Model"
+    },
+    {
+      "t": "point",
+      "n": "3 of 4",
+      "title": "One Release Touches *Three* Media Types",
+      "body": "**Earned** when a newsroom runs it. **Owned** when it lives on your newsroom page. **Shared** when your team and partners post it. Paid is optional: boost what already works."
+    },
+    {
+      "t": "compare",
+      "title": "One-Off vs *Integrated*",
+      "left": {
+        "h": "One-off",
+        "items": [
+          "Release goes out",
+          "Nobody posts it",
+          "No page on your site",
+          "Results: \"we got some links\""
+        ]
+      },
+      "right": {
+        "h": "Integrated",
+        "items": [
+          "Release + newsroom page",
+          "Founder post on LinkedIn",
+          "Pitch to 3 relevant reporters",
+          "Boost the best-performing post"
+        ]
+      }
+    },
+    {
+      "t": "list",
+      "title": "A *4-Week* PESO Plan for One Announcement",
+      "items": [
+        "Week 1 **owned**: newsroom page, FAQ, visuals",
+        "Week 2 **earned**: release + tailored pitches",
+        "Week 3 **shared**: coverage reposted by team & partners",
+        "Week 4 **paid**: small boost on the best piece"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Example",
+      "body": "A Cebu furniture exporter announces a new US buyer: **owned** newsroom page with photos of the workshop, **earned** release + pitches to business and Visayas desks, **shared** posts by the founder and the city's business groups, **paid** boost of the best piece on Facebook."
+    },
+    {
+      "t": "cta",
+      "title": "Plan the Release *With* the Other Three",
+      "items": [
+        "Map each asset to P, E, S or O",
+        "Give every announcement an owned page",
+        "Boost only what earned media already proved"
+      ],
+      "sources": [
+        "Spin Sucks, PESO Model"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Where does a press release fit in the PESO model? It covers three of the four. 🧩",
+    "lines": [
+      "PESO = Paid, Earned, Shared, Owned (Gini Dietrich, 2014).",
+      "",
+      "One release can be:",
+      "• Earned (a newsroom runs it)",
+      "• Owned (your newsroom page)",
+      "• Shared (team & partners post it)",
+      "",
+      "Paid comes last: boost what already works.",
+      "",
+      "Swipe for a 4-week plan for one announcement."
+    ],
+    "li_hook": "A press release isn't \"just PR\". In the PESO model it touches three of the four media types.\nMost teams only use one of them.",
+    "li_body": [
+      "Gini Dietrich's PESO model (launched in 2014 with the book Spin Sucks) splits communications into paid, earned, shared and owned media. A single announcement can work across most of it, if it is planned that way from the start.",
+      "A simple 4-week structure we see work:"
+    ],
+    "li_points": [
+      "Week 1, owned: a newsroom page with the release, FAQ and downloadable visuals.",
+      "Week 2, earned: distribute the release and send tailored pitches to a short list of relevant reporters.",
+      "Week 3, shared: the founder and team post the coverage; partners reshare.",
+      "Week 4, paid: put a small budget behind whichever piece performed best organically."
+    ],
+    "li_close": "Which letter does your team skip most often?",
+    "fb": "Paid, Earned, Shared, Owned: one press release can work across three of them. Here's a simple 4-week plan 👇"
+  },
+  "tags": [
+    "#PESOmodel",
+    "#MarketingStrategy"
+  ],
+  "price_status": null
+}

@@ -1,0 +1,142 @@
+{
+  "post_id": "id_20270105_edu",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-05",
+  "day": "Tue",
+  "slot": "W1Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "nilai-berita-kenapa-editor-memilih",
+  "title": "Kenapa editor memilih cerita tertentu: 15 nilai berita yang sudah diuji",
+  "hook": "Kenapa editor memilih cerita lain, bukan cerita kamu? Peneliti mengujinya pada 711 berita. 📰",
+  "cta": "Simpan dan cek cerita berikutnya",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270105_edu",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270105_edu",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270105_edu"
+  },
+  "sources": [
+    {
+      "name": "Harcup & O'Neill",
+      "title": "What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/95423/",
+      "short": "Harcup & O'Neill, Journalism Studies (2017)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Rilis Pers 101",
+      "title": "Kenapa Editor Memilih *Cerita Lain*, Bukan Cerita Kamu",
+      "sub": "15 nilai berita, sudah diuji"
+    },
+    {
+      "t": "point",
+      "n": "711",
+      "title": "Berita, *Dibaca Satu per Satu*",
+      "body": "Peneliti jurnalisme Tony Harcup dan Deirdre O'Neill menganalisis 711 berita di surat kabar nasional Inggris. Kesimpulannya: sebuah cerita umumnya harus memenuhi **satu, lebih baik lagi beberapa**, dari 15 nilai berita.",
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "stat",
+      "big": "#2",
+      "label": "*kejutan* ada di urutan kedua",
+      "body": "Kabar buruk di urutan pertama (442 berita), kejutan kedua (345). Kabar baik, jenis yang paling sering diumumkan perusahaan, hanya di urutan ke-9 (137).",
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "list",
+      "title": "6 Nilai Berita yang *Bisa Dipakai* Bisnis",
+      "items": [
+        "**Eksklusivitas**: data atau akses yang tidak dimiliki pihak lain",
+        "**Kejutan**: kontras atau hal yang tidak biasa",
+        "**Besaran**: berapa banyak orang yang terdampak",
+        "**Relevansi**: kenapa pembaca ini perlu peduli",
+        "**Audio-visual**: foto atau grafik yang layak dimuat",
+        "**Tindak lanjut**: kaitan dengan isu yang sedang diberitakan"
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Berita Sama, *Peluang Beda*",
+      "left": {
+        "h": "Satu nilai (kabar baik)",
+        "items": [
+          "\"Kedai kopi lokal buka cabang baru di Bandung\""
+        ]
+      },
+      "right": {
+        "h": "Tiga nilai",
+        "items": [
+          "\"Cabang ke-6 kedai kopi Bandung rekrut 40 lulusan SMK, sisa makanan turun 30% dalam uji coba\""
+        ]
+      }
+    },
+    {
+      "t": "point",
+      "title": "Kabar Baik Butuh *Mesin Kedua*",
+      "body": "\"Kami meluncurkan\" adalah kabar baik, dan kabar baik saja ada di dekat dasar daftar. Pasangkan dengan angka (besaran), sudut lokal (relevansi), atau temuan yang tidak terduga (kejutan)."
+    },
+    {
+      "t": "cta",
+      "title": "Sebelum Kirim: Cerita Kamu Kena *2 Nilai* Apa?",
+      "items": [
+        "Lingkari di draf rilis",
+        "Kalau cuma satu, tambahkan data atau sudut lokal",
+        "Buka rilis dengan nilai yang paling kuat"
+      ],
+      "sources": [
+        "Harcup & O'Neill, Journalism Studies (2017)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Kenapa editor memilih cerita lain, bukan cerita kamu? Peneliti mengujinya pada 711 berita. 📰",
+    "lines": [
+      "Harcup & O'Neill (Journalism Studies) menemukan: cerita umumnya perlu memenuhi satu, lebih baik beberapa, dari 15 nilai berita.",
+      "",
+      "Yang mengejutkan: kabar baik hanya di urutan ke-9. Kabar buruk pertama, kejutan kedua.",
+      "",
+      "6 nilai yang bisa dipakai bisnis:",
+      "• Eksklusivitas (data milik sendiri)",
+      "• Kejutan (kontras, tidak biasa)",
+      "• Besaran (berapa banyak orang)",
+      "• Relevansi (kenapa pembaca peduli)",
+      "• Audio-visual (foto yang layak muat)",
+      "• Tindak lanjut (kaitkan dengan isu yang sedang ramai)"
+    ],
+    "li_hook": "Sebagian besar pengumuman perusahaan adalah \"kabar baik\". Dalam studi 711 berita, kabar baik ada di urutan ke-9 dari 10.\nItu menjelaskan banyak pitch yang tidak dibalas.",
+    "li_body": [
+      "Tony Harcup dan Deirdre O'Neill (Journalism Studies, 2017) menganalisis 711 berita di surat kabar nasional Inggris. Kesimpulannya, sebuah cerita umumnya harus memenuhi satu, lebih baik beberapa, dari 15 nilai berita. Saat dicocokkan dengan daftar mereka sebelumnya, kabar buruk muncul paling sering (442 berita), kejutan kedua (345), kabar baik kesembilan (137).",
+      "Bagi bisnis di Indonesia, artinya bukan membuat drama. Artinya memberi kabar baik sebuah \"mesin kedua\":"
+    ],
+    "li_points": [
+      "Eksklusivitas: data orisinal atau akses pertama untuk satu media.",
+      "Kejutan: kontras atau hasil yang tidak diduga.",
+      "Besaran: jumlah orang, toko, atau pelanggan yang terdampak.",
+      "Relevansi: alasan jelas kenapa pembaca media itu perlu peduli.",
+      "Audio-visual dan tindak lanjut: foto yang layak dimuat, atau kaitan dengan isu yang sedang diberitakan."
+    ],
+    "li_close": "Ambil pengumuman Anda berikutnya dan lingkari nilai berita yang dipenuhi. Kalau hanya satu, drafnya belum siap.",
+    "fb": "Kenapa editor memilih cerita tertentu dan melewatkan yang lain? Peneliti menguji 15 \"nilai berita\" pada 711 berita. Begini cara memakainya untuk pengumuman Anda berikutnya 👇"
+  },
+  "tags": [
+    "#NilaiBerita",
+    "#TipsPR"
+  ],
+  "price_status": null
+}

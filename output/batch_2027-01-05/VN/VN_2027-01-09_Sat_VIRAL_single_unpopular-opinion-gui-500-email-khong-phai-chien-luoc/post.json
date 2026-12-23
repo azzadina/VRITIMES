@@ -1,0 +1,83 @@
+{
+  "post_id": "vn_20270109_viral",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-09",
+  "day": "Sat",
+  "slot": "W1Sat",
+  "pillar": "VIRAL",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "unpopular-opinion-gui-500-email-khong-phai-chien-luoc",
+  "title": "Unpopular opinion: gửi thông cáo tràn lan tới 500 email không phải là chiến lược",
+  "hook": "Unpopular opinion: gửi thông cáo báo chí tràn lan tới 500 email không phải là chiến lược. 🙃",
+  "cta": "Gửi cho người quản lý danh sách báo chí",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "20:00 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270109_viral",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270109_viral",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270109_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Unpopular opinion",
+      "pre": "Gửi thông cáo tới 500 email *không phải chiến lược*.",
+      "tsize": 60,
+      "big": "86%",
+      "label": "nhà báo từ chối pitch *không liên quan*",
+      "body": "Gửi cho 20 người viết đúng mảng của bạn, không phải 500 người không viết.",
+      "sub": "Mục tiêu 2027: gửi ít hơn, trúng hơn",
+      "src": "Cision, State of the Media 2026"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Unpopular opinion: gửi thông cáo báo chí tràn lan tới 500 email không phải là chiến lược. 🙃",
+    "lines": [
+      "86% nhà báo cho biết họ sẽ từ chối pitch không liên quan tới độc giả hoặc mảng họ phụ trách (Cision, State of the Media 2026).",
+      "79% dễ phản hồi hơn nếu pitch liên quan tới họ.",
+      "",
+      "Danh sách ngắn mà đúng tốt hơn danh sách dài mà trượt.",
+      "",
+      "Đồng ý hay không? 👇"
+    ],
+    "ig_cta": "Gửi cho người quản lý danh sách báo chí của team. Link ở bio.",
+    "li_hook": "86% nhà báo nói sẽ từ chối pitch không liên quan tới độc giả hoặc mảng họ phụ trách.\nVậy vì sao danh sách báo chí của nhiều team vẫn ngày càng dài?",
+    "li_body": [
+      "Con số này đến từ Cision State of the Media 2026 (hơn 1.800 nhà báo trên toàn cầu). Mặt tích cực: 79% dễ tương tác hơn với pitch liên quan tới họ.",
+      "Danh sách dài trông như làm việc chăm chỉ. Thực tế, nó khiến nhà báo quen bỏ qua tên bạn. Một thói quen tốt hơn cho 2027:"
+    ],
+    "li_points": [
+      "Bắt đầu từ câu chuyện, rồi tìm 20 nhà báo viết đúng mảng đó.",
+      "Đọc ba bài gần nhất của họ trước khi viết pitch.",
+      "Nói ngay câu đầu vì sao câu chuyện phù hợp với độc giả của họ.",
+      "Dùng phân phối rộng cho độ phủ và lưu trữ, và pitch cá nhân cho những nhà báo quan trọng nhất."
+    ],
+    "li_close": "Team bạn đang ở phía nào: danh sách dài hay danh sách ngắn?",
+    "fb": "Hot take cho team PR và marketing: danh sách báo chí dài hơn không có nghĩa là tốt hơn. 86% nhà báo từ chối pitch không liên quan 👇"
+  },
+  "tags": [
+    "#PRlife",
+    "#quanhebaochi"
+  ],
+  "price_status": null
+}

@@ -1,0 +1,148 @@
+{
+  "post_id": "vn_20270112_edu",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-12",
+  "day": "Tue",
+  "slot": "W2Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "mo-hinh-peso-thong-cao-bao-chi-nam-o-dau",
+  "title": "Mô hình PESO: thông cáo báo chí nằm ở đâu",
+  "hook": "Thông cáo báo chí nằm ở đâu trong mô hình PESO? Câu trả lời: ở ba trong bốn. 🧩",
+  "cta": "Lưu lại cho kế hoạch chiến dịch tiếp theo",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270112_edu",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270112_edu",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270112_edu"
+  },
+  "sources": [
+    {
+      "name": "Spin Sucks",
+      "title": "What is the PESO Model? Integration of the Four Media Types",
+      "year": 2020,
+      "url": "https://spinsucks.com/communication/what-is-the-peso-model/",
+      "short": "Spin Sucks, PESO Model"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Chiến lược PR",
+      "title": "Thông cáo báo chí nằm ở đâu trong *mô hình PESO*?",
+      "sub": "Paid · earned · shared · owned"
+    },
+    {
+      "t": "list",
+      "title": "*4 loại* truyền thông",
+      "intro": "Mô hình PESO của Gini Dietrich (ra mắt năm 2014):",
+      "items": [
+        "**Paid**: quảng cáo, nội dung tài trợ, email marketing",
+        "**Earned**: quan hệ báo chí, truyền thông được đưa tin",
+        "**Shared**: mạng xã hội",
+        "**Owned**: những gì nằm trên website hoặc blog của bạn"
+      ],
+      "src": "Spin Sucks, PESO Model"
+    },
+    {
+      "t": "point",
+      "n": "3/4",
+      "title": "Một thông cáo chạm tới *ba* loại truyền thông",
+      "body": "**Earned** khi được báo đăng. **Owned** khi nằm trên trang newsroom của bạn. **Shared** khi đội ngũ và đối tác chia sẻ. Paid là tuỳ chọn: chỉ đẩy những gì đã hiệu quả."
+    },
+    {
+      "t": "compare",
+      "title": "Gửi một lần vs *tích hợp*",
+      "left": {
+        "h": "Gửi một lần",
+        "items": [
+          "Thông cáo được gửi đi",
+          "Không ai chia sẻ",
+          "Không có trang trên website",
+          "Kết quả: \"có vài đường link\""
+        ]
+      },
+      "right": {
+        "h": "Tích hợp",
+        "items": [
+          "Thông cáo + trang newsroom",
+          "Founder đăng trên LinkedIn",
+          "Pitch tới 3 nhà báo phù hợp",
+          "Chạy quảng cáo bài hiệu quả nhất"
+        ]
+      }
+    },
+    {
+      "t": "list",
+      "title": "Kế hoạch PESO *4 tuần* cho một thông báo",
+      "items": [
+        "Tuần 1 **owned**: trang newsroom, FAQ, hình ảnh",
+        "Tuần 2 **earned**: thông cáo + pitch riêng",
+        "Tuần 3 **shared**: đội ngũ & đối tác chia sẻ bài báo",
+        "Tuần 4 **paid**: ngân sách nhỏ cho bài tốt nhất"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Ví dụ",
+      "body": "Một thương hiệu gốm Bát Tràng công bố đơn hàng xuất khẩu sang Nhật: **owned** trang newsroom với ảnh quy trình, **earned** thông cáo + pitch tới mảng kinh tế và đời sống, **shared** chủ xưởng và nghệ nhân chia sẻ bài báo, **paid** đẩy bài hiệu quả nhất trên Facebook."
+    },
+    {
+      "t": "cta",
+      "title": "Lên kế hoạch thông cáo *cùng* ba loại còn lại",
+      "items": [
+        "Gắn mỗi tài sản với P, E, S hoặc O",
+        "Mỗi thông báo cần một trang owned",
+        "Chỉ đẩy những gì earned media đã chứng minh"
+      ],
+      "sources": [
+        "Spin Sucks, PESO Model"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Thông cáo báo chí nằm ở đâu trong mô hình PESO? Câu trả lời: ở ba trong bốn. 🧩",
+    "lines": [
+      "PESO = Paid, Earned, Shared, Owned (Gini Dietrich, 2014).",
+      "",
+      "Một thông cáo có thể là:",
+      "• Earned (được báo đăng)",
+      "• Owned (trang newsroom của bạn)",
+      "• Shared (đội ngũ & đối tác chia sẻ)",
+      "",
+      "Paid đi sau cùng: đẩy những gì đã hiệu quả.",
+      "",
+      "Lướt để xem kế hoạch 4 tuần cho một thông báo."
+    ],
+    "li_hook": "Thông cáo báo chí không chỉ là \"việc của PR\". Trong mô hình PESO, một thông cáo chạm tới ba trong bốn loại truyền thông.\nPhần lớn team chỉ dùng một.",
+    "li_body": [
+      "Mô hình PESO của Gini Dietrich (ra mắt năm 2014 cùng cuốn sách Spin Sucks) chia truyền thông thành paid, earned, shared và owned. Một thông báo có thể phát huy ở gần như tất cả, nếu được lên kế hoạch từ đầu.",
+      "Cấu trúc 4 tuần đơn giản:"
+    ],
+    "li_points": [
+      "Tuần 1, owned: trang newsroom có thông cáo, FAQ và hình ảnh tải về được.",
+      "Tuần 2, earned: phân phối thông cáo và gửi pitch riêng tới danh sách nhà báo phù hợp.",
+      "Tuần 3, shared: founder và đội ngũ chia sẻ bài báo; đối tác chia sẻ lại.",
+      "Tuần 4, paid: dành ngân sách nhỏ cho nội dung có hiệu quả tự nhiên tốt nhất."
+    ],
+    "li_close": "Team bạn hay bỏ qua chữ cái nào nhất?",
+    "fb": "Paid, Earned, Shared, Owned: một thông cáo báo chí có thể phát huy ở ba trong số đó. Đây là kế hoạch 4 tuần đơn giản 👇"
+  },
+  "tags": [
+    "#PESO",
+    "#chienluocmarketing"
+  ],
+  "price_status": null
+}

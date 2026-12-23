@@ -2,7 +2,7 @@
 import sys, os, glob
 from PIL import Image, ImageDraw
 cc, out = sys.argv[1], sys.argv[2]; flt = sys.argv[3] if len(sys.argv) > 3 else ''
-base = f'/home/user/vritimes/output/{cc}'
+base = os.path.join(os.environ.get('VR_OUT', '/home/user/vritimes/output'), cc)
 files = []
 for d in sorted(os.listdir(base)):
     p = os.path.join(base, d)

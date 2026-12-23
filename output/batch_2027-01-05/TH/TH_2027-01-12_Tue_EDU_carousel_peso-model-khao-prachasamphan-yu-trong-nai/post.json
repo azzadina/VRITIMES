@@ -1,0 +1,148 @@
+{
+  "post_id": "th_20270112_edu",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-12",
+  "day": "Tue",
+  "slot": "W2Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "a",
+  "slug": "peso-model-khao-prachasamphan-yu-trong-nai",
+  "title": "PESO Model: ข่าวประชาสัมพันธ์อยู่ตรงไหน",
+  "hook": "ข่าวประชาสัมพันธ์อยู่ตรงไหนใน PESO Model? คำตอบคือ สามในสี่ 🧩",
+  "cta": "บันทึกไว้สำหรับแผนแคมเปญครั้งหน้า",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "12:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270112_edu",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270112_edu",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270112_edu"
+  },
+  "sources": [
+    {
+      "name": "Spin Sucks",
+      "title": "What is the PESO Model? Integration of the Four Media Types",
+      "year": 2020,
+      "url": "https://spinsucks.com/communication/what-is-the-peso-model/",
+      "short": "Spin Sucks, PESO Model"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "กลยุทธ์ PR",
+      "title": "ข่าวประชาสัมพันธ์อยู่ตรงไหนใน *PESO Model*?",
+      "sub": "Paid · earned · shared · owned"
+    },
+    {
+      "t": "list",
+      "title": "สื่อ *4 ประเภท*",
+      "intro": "PESO Model ของ Gini Dietrich (เปิดตัวปี 2014):",
+      "items": [
+        "**Paid**: โฆษณา คอนเทนต์สปอนเซอร์ อีเมลมาร์เก็ตติ้ง",
+        "**Earned**: การประชาสัมพันธ์และสื่อสัมพันธ์",
+        "**Shared**: โซเชียลมีเดีย",
+        "**Owned**: สิ่งที่อยู่บนเว็บไซต์หรือบล็อกของคุณเอง"
+      ],
+      "src": "Spin Sucks, PESO Model"
+    },
+    {
+      "t": "point",
+      "n": "3 จาก 4",
+      "title": "ข่าวหนึ่งชิ้นแตะสื่อ *สามประเภท*",
+      "body": "**Earned** เมื่อสื่อนำไปลง **Owned** เมื่ออยู่บนหน้า newsroom ของคุณ **Shared** เมื่อทีมและพาร์ตเนอร์แชร์ต่อ ส่วน Paid เป็นทางเลือก: ใช้ดันสิ่งที่ได้ผลอยู่แล้ว"
+    },
+    {
+      "t": "compare",
+      "title": "ส่งครั้งเดียว vs *บูรณาการ*",
+      "left": {
+        "h": "ส่งครั้งเดียว",
+        "items": [
+          "ส่งข่าวออกไป",
+          "ไม่มีใครแชร์",
+          "ไม่มีหน้าบนเว็บไซต์",
+          "ผลลัพธ์: \"ได้ลิงก์มานิดหน่อย\""
+        ]
+      },
+      "right": {
+        "h": "บูรณาการ",
+        "items": [
+          "ข่าว + หน้า newsroom",
+          "ผู้ก่อตั้งโพสต์บน LinkedIn",
+          "pitch นักข่าวที่เกี่ยวข้อง 3 คน",
+          "บูสต์โพสต์ที่ผลดีที่สุด"
+        ]
+      }
+    },
+    {
+      "t": "list",
+      "title": "แผน PESO *4 สัปดาห์* สำหรับหนึ่งประกาศ",
+      "items": [
+        "สัปดาห์ 1 **owned**: หน้า newsroom, FAQ, ภาพ",
+        "สัปดาห์ 2 **earned**: ส่งข่าว + pitch เฉพาะราย",
+        "สัปดาห์ 3 **shared**: ทีมและพาร์ตเนอร์แชร์ข่าวที่ได้ลง",
+        "สัปดาห์ 4 **paid**: บูสต์เล็กน้อยกับชิ้นที่ดีที่สุด"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "ตัวอย่าง",
+      "body": "แบรนด์ผ้าทอจากขอนแก่นประกาศคอลเลกชันส่งออกญี่ปุ่น: **owned** หน้า newsroom พร้อมภาพกระบวนการ **earned** ส่งข่าว + pitch สายไลฟ์สไตล์และธุรกิจ **shared** ผู้ก่อตั้งและช่างทอแชร์ข่าว **paid** บูสต์ชิ้นที่ดีที่สุดบน Facebook"
+    },
+    {
+      "t": "cta",
+      "title": "วางแผนข่าว *ไปพร้อมกับ* อีกสามประเภท",
+      "items": [
+        "จับคู่ทุกชิ้นงานกับ P, E, S หรือ O",
+        "ทุกประกาศควรมีหน้า owned",
+        "บูสต์เฉพาะสิ่งที่ earned media พิสูจน์แล้ว"
+      ],
+      "sources": [
+        "Spin Sucks, PESO Model"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "ข่าวประชาสัมพันธ์อยู่ตรงไหนใน PESO Model? คำตอบคือ สามในสี่ 🧩",
+    "lines": [
+      "PESO = Paid, Earned, Shared, Owned (Gini Dietrich, 2014)",
+      "",
+      "ข่าวหนึ่งชิ้นเป็นได้ทั้ง:",
+      "• Earned (สื่อนำไปลง)",
+      "• Owned (หน้า newsroom ของคุณ)",
+      "• Shared (ทีมและพาร์ตเนอร์แชร์)",
+      "",
+      "Paid มาทีหลัง: ดันสิ่งที่ได้ผลอยู่แล้ว",
+      "",
+      "ปัดดูแผน 4 สัปดาห์สำหรับหนึ่งประกาศ"
+    ],
+    "li_hook": "ข่าวประชาสัมพันธ์ไม่ใช่ \"งาน PR อย่างเดียว\" ใน PESO Model ข่าวหนึ่งชิ้นแตะสื่อสามในสี่ประเภท\nแต่หลายทีมใช้แค่ประเภทเดียว",
+    "li_body": [
+      "PESO Model ของ Gini Dietrich (เปิดตัวปี 2014 พร้อมหนังสือ Spin Sucks) แบ่งการสื่อสารเป็น paid, earned, shared และ owned media ประกาศหนึ่งครั้งทำงานได้เกือบทุกช่องทาง หากวางแผนตั้งแต่ต้น",
+      "โครงสร้าง 4 สัปดาห์แบบง่าย:"
+    ],
+    "li_points": [
+      "สัปดาห์ 1 owned: หน้า newsroom ที่มีข่าว FAQ และภาพให้ดาวน์โหลด",
+      "สัปดาห์ 2 earned: กระจายข่าวและส่ง pitch เฉพาะรายถึงนักข่าวที่เกี่ยวข้อง",
+      "สัปดาห์ 3 shared: ผู้ก่อตั้งและทีมแชร์ข่าวที่ได้ลง พาร์ตเนอร์แชร์ต่อ",
+      "สัปดาห์ 4 paid: ใช้งบเล็กน้อยกับชิ้นที่ผลลัพธ์ออร์แกนิกดีที่สุด"
+    ],
+    "li_close": "ตัวอักษรไหนที่ทีมของคุณมักข้ามไป?",
+    "fb": "Paid, Earned, Shared, Owned: ข่าวประชาสัมพันธ์หนึ่งชิ้นทำงานได้ถึงสามแบบ นี่คือแผน 4 สัปดาห์แบบง่าย 👇"
+  },
+  "tags": [
+    "#PESOModel",
+    "#กลยุทธ์การตลาด"
+  ],
+  "price_status": null
+}

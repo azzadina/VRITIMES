@@ -1,0 +1,92 @@
+{
+  "post_id": "th_20270122_promo",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-22",
+  "day": "Fri",
+  "slot": "W3Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "c",
+  "slug": "khao-diaw-sam-chan-kan-khao-thueng",
+  "title": "ข่าวเดียว สามชั้นการเข้าถึง",
+  "hook": "ข่าวประชาสัมพันธ์หนึ่งชิ้น สามที่ที่ยังทำงานให้ธุรกิจของคุณต่อไป 💙",
+  "cta": "ดูแพ็กเกจผ่านลิงก์",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "12:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270122_promo",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270122_promo",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270122_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Service page (TH)",
+      "year": 2026,
+      "url": "https://www.vritimes.com/th/service",
+      "short": "vritimes.com/th/service"
+    },
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (TH) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/th/service/pricing",
+      "short": "vritimes.com/th/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Vritimes ทำงานอย่างไร",
+      "title": "ข่าวเดียว *สามที่* ที่ทำงานให้คุณ",
+      "tsize": 92,
+      "items": [
+        "**เครือข่ายสื่อ**: การันตีการเผยแพร่ต่อข่าว (จำนวนตามแพ็กเกจ)",
+        "**หน้าข่าวของคุณ** พร้อม backlink ไปยังเว็บไซต์",
+        "**ช่องทางโซเชียลของ VRITIMES** + รายงานหลังการกระจายข่าว"
+      ],
+      "price": "แพ็กเกจและราคาล่าสุด — ดูที่ลิงก์",
+      "src": "vritimes.com/th/service",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "ข่าวประชาสัมพันธ์หนึ่งชิ้น สามที่ที่ยังทำงานให้ธุรกิจของคุณต่อไป 💙",
+    "lines": [
+      "กับ VRITIMES ข่าวหนึ่งชิ้นไปถึง:",
+      "",
+      "1️⃣ เครือข่ายสื่อของเรา: การันตีการเผยแพร่ต่อข่าว (จำนวนตามแพ็กเกจ)",
+      "2️⃣ หน้าข่าวของคุณ พร้อม backlink ไปยังเว็บไซต์",
+      "3️⃣ ช่องทางโซเชียลของ VRITIMES พร้อมรายงานหลังการกระจายข่าว",
+      "",
+      "เขียน ส่ง และติดตามผลในแดชบอร์ดเดียว"
+    ],
+    "ig_cta": "ดูแพ็กเกจและราคาล่าสุดที่ลิงก์ในไบโอ",
+    "li_hook": "ข่าวประชาสัมพันธ์ไม่ควรหายไปหลังวันที่เผยแพร่\nนี่คือสามที่ที่ข่าวหนึ่งชิ้นบน VRITIMES ยังทำงานต่อ",
+    "li_body": [
+      "VRITIMES คือแพลตฟอร์มกระจายข่าวประชาสัมพันธ์สำหรับสตาร์ทอัปและ SME สร้าง กระจาย และดูรายงานได้ในแดชบอร์ดเดียว ข่าวแต่ละชิ้นทำงานสามชั้น:"
+    ],
+    "li_points": [
+      "Earned: การันตีการเผยแพร่ในเครือข่ายสื่อของเรา (จำนวนตามแพ็กเกจ)",
+      "Owned: หน้าข่าวพร้อม backlink ไปยังเว็บไซต์ของคุณ",
+      "Shared: ข่าวถูกแชร์บนช่องทางโซเชียลของ VRITIMES และคุณได้รับรายงานหลังการกระจายข่าวไว้นำเสนอหัวหน้าหรือลูกค้า"
+    ],
+    "li_close": "รายละเอียดแพ็กเกจและราคาล่าสุดอยู่ที่หน้าราคา เราไม่ระบุตัวเลขในโพสต์เพราะแพ็กเกจอาจเปลี่ยน ลิงก์จะแสดงข้อมูลล่าสุดเสมอ",
+    "fb": "ข่าวประชาสัมพันธ์หนึ่งชิ้น สามชั้นการเข้าถึง: เครือข่ายสื่อ หน้าข่าวพร้อม backlink และโซเชียลของ VRITIMES ดูวิธีทำงาน 👇"
+  },
+  "tags": [
+    "#ข่าวประชาสัมพันธ์",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

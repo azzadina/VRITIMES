@@ -1,0 +1,85 @@
+{
+  "post_id": "ph_20270129_promo",
+  "country": "PH",
+  "language": "en",
+  "date": "2027-01-29",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "q1-news-before-february",
+  "title": "Your Q1 news shouldn't wait for March",
+  "hook": "January is almost done. Is your first big announcement of 2027 out yet, or still in a draft? 📣",
+  "cta": "Check current pricing via the link",
+  "times": {
+    "linkedin": "08:30 PHT",
+    "instagram_facebook": "12:00 PHT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/ph?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270129_promo",
+    "facebook": "https://www.vritimes.com/ph?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270129_promo",
+    "linkedin": "https://www.vritimes.com/ph?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270129_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (PH) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/ph/service/pricing",
+      "short": "vritimes.com/ph/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "End of January",
+      "title": "Your Q1 News *Shouldn't Wait* for March",
+      "items": [
+        "**DIY**: build a list, find emails, write every pitch, chase follow-ups",
+        "**VRITIMES**: write once → choose a plan → published → report",
+        "Guaranteed placements per release (number depends on plan)"
+      ],
+      "price": "Current pricing — see link",
+      "src": "vritimes.com/ph/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "January is almost done. Is your first big announcement of 2027 out yet, or still in a draft? 📣",
+    "lines": [
+      "Plans approved in January tend to become announcements in February… or March… or never.",
+      "With Chinese New Year on Sat 6 Feb and Valentine's campaigns right after, the calendar fills fast.",
+      "",
+      "DIY pitching: build a list, find emails, write every pitch, chase follow-ups.",
+      "With VRITIMES: write once → choose a plan → published → report.",
+      "",
+      "Current plans & pricing: link in bio."
+    ],
+    "ig_cta": "Check current plans and pricing via the link in bio.",
+    "li_hook": "Most Q1 announcements are ready in January and published in March.\nThe delay is rarely the story. It is usually the process.",
+    "li_body": [
+      "Between Chinese New Year on 6 February and the Valentine's rush, February calendars fill quickly. The teams that publish in late January get the quieter window.",
+      "Compare the two routes honestly:"
+    ],
+    "li_points": [
+      "DIY: build and verify a media list, find the right emails, write and personalize every pitch, follow up, then track coverage yourself.",
+      "VRITIMES: write the release once, choose a plan, get guaranteed placements across our media network (number depends on plan), a release page with a backlink and a post-distribution report.",
+      "Both routes work best with a newsworthy story. Distribution saves the hours; it doesn't replace the news."
+    ],
+    "li_close": "We don't put prices in posts because plans change. The pricing page always shows the current version.",
+    "fb": "Your Q1 announcement is ready. Why wait until March? Here's how to get it out before February gets busy 📣"
+  },
+  "tags": [
+    "#PressRelease",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

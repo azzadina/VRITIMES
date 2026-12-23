@@ -1,0 +1,146 @@
+{
+  "post_id": "sg_20270118_edu",
+  "country": "SG",
+  "language": "en",
+  "date": "2027-01-18",
+  "day": "Mon",
+  "slot": "W3Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "press-kit-checklist-editors-open",
+  "title": "The press kit checklist editors actually open",
+  "hook": "The press kit checklist editors actually open (hint: one link, not nine attachments). 📁",
+  "cta": "Save it as your press kit checklist",
+  "times": {
+    "linkedin": "08:30 SGT",
+    "instagram_facebook": "12:30 SGT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/sg?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270118_edu",
+    "facebook": "https://www.vritimes.com/sg?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270118_edu",
+    "linkedin": "https://www.vritimes.com/sg?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270118_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "PR Checklist",
+      "title": "The Press Kit Checklist Editors *Actually Open*",
+      "sub": "One link, not nine attachments"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "want *compelling data* in the ideal pitch",
+      "body": "Put your numbers in a fact sheet, with the source next to each one.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "45%",
+      "label": "want *embargoed or early access*",
+      "body": "If the story can wait, give key reporters time. State the embargo date, time and time zone.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "The *Essentials*",
+      "items": [
+        "The release as text (and a link to the live page)",
+        "3–5 high-res photos with captions & credits",
+        "Logo files: colour + white, PNG/SVG",
+        "Fact sheet: numbers, dates, sources",
+        "Spokesperson bio + headshot",
+        "Contact who answers the phone today"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Make It *Local*",
+      "body": "In Singapore, desks expect speed and precision. Put the **embargo time in SGT**, add a 3-line English summary at the top of the fact sheet, and include Chinese, Malay or Tamil quotes only if you pitch those desks."
+    },
+    {
+      "t": "compare",
+      "title": "What Gets *Opened*",
+      "left": {
+        "h": "Ignored",
+        "items": [
+          "9 attachments, 40 MB",
+          "IMG_2031.jpg",
+          "Logo pasted in a Word file"
+        ]
+      },
+      "right": {
+        "h": "Opened",
+        "items": [
+          "One folder link",
+          "brand_launch_photo1_credit.jpg",
+          "Logo as PNG + SVG"
+        ]
+      }
+    },
+    {
+      "t": "cta",
+      "title": "Build It Once, *Update It Every Launch*",
+      "items": [
+        "Keep one evergreen folder",
+        "Add a dated subfolder per announcement",
+        "Check every link works before sending"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "The press kit checklist editors actually open (hint: one link, not nine attachments). 📁",
+    "lines": [
+      "Cision's 2026 survey of 1,800+ reporters:",
+      "• 47% want compelling data in the ideal pitch",
+      "• 45% want embargoed or early access",
+      "",
+      "Your kit:",
+      "✓ Release as text + live link",
+      "✓ 3–5 captioned high-res photos",
+      "✓ Logo files (PNG + SVG)",
+      "✓ Fact sheet with sources",
+      "✓ Spokesperson bio + headshot",
+      "✓ A contact who picks up"
+    ],
+    "li_hook": "47% of journalists want compelling data in a pitch. 45% want embargoed or early access.\nA good press kit delivers both before anyone has to ask.",
+    "li_body": [
+      "Those figures come from Cision's 2026 State of the Media Report (1,800+ reporters). Yet many press kits are still a pile of attachments with file names like IMG_2031.jpg.",
+      "The structure we recommend:"
+    ],
+    "li_points": [
+      "One folder link instead of attachments, with an evergreen section and a dated subfolder per announcement.",
+      "The release as plain text plus a link to its live page.",
+      "3–5 high-resolution photos with captions and credits, and logo files in PNG and SVG.",
+      "A fact sheet where every number sits next to its source.",
+      "Spokesperson bio, headshot and a contact who answers that day. If there is an embargo, state date, time and time zone."
+    ],
+    "li_close": "One Singapore addition: put the embargo time in SGT and a three-line summary at the top of the fact sheet. Save the checklist in the PDF above.",
+    "fb": "Before your next launch, run through this press kit checklist. It is built around what journalists say they want 👇"
+  },
+  "tags": [
+    "#PressKit",
+    "#PRtips"
+  ],
+  "price_status": null
+}

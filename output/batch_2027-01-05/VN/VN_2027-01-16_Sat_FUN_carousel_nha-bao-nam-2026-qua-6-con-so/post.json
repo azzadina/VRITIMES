@@ -1,0 +1,132 @@
+{
+  "post_id": "vn_20270116_fun",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-16",
+  "day": "Sat",
+  "slot": "W2Sat",
+  "pillar": "FUN",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "nha-bao-nam-2026-qua-6-con-so",
+  "title": "Nhà báo năm 2026 qua 6 con số",
+  "hook": "Nhà báo năm 2026 qua 6 con số. Con số thứ 5 có thể thay đổi cách team bạn dùng AI. 🤖",
+  "cta": "Chia sẻ cho team truyền thông",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "20:00 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270116_fun",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270116_fun",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270116_fun"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Fun fact",
+      "title": "Nhà báo năm 2026, *qua 6 con số*",
+      "sub": "Khảo sát 1.800+ nhà báo",
+      "icons": [
+        "news",
+        "chart",
+        "mega"
+      ],
+      "art": "frames"
+    },
+    {
+      "t": "stat",
+      "big": "50%",
+      "label": "cho rằng *tin giả* là thách thức lớn nhất",
+      "body": "Hãy làm thông cáo dễ kiểm chứng: người phát ngôn có tên, số liệu có nguồn, đầu mối liên hệ hoạt động.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "49%",
+      "label": "gặp khó vì *thiếu nguồn lực*",
+      "body": "Toà soạn ít người hơn, việc nhiều hơn. Nội dung dùng được ngay sẽ thắng.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "62%",
+      "label": "dùng *LinkedIn* cho công việc, nhiều nhất",
+      "body": "Trang công ty và hồ sơ của lãnh đạo giờ là một phần phòng báo chí của bạn.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "53%",
+      "label": "phản đối người làm PR *dùng AI*",
+      "body": "Chỉ 21% ủng hộ. Họ lo ngại: spam, bài viết kém chất lượng, thiếu cá nhân hoá.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "84%",
+      "label": "sẵn lòng nhận *email giới thiệu*",
+      "body": "Kể cả khi chưa có câu chuyện để pitch. Hãy làm quen trước khi bạn cần.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "cta",
+      "title": "Ý nghĩa với *thông cáo tiếp theo*",
+      "items": [
+        "Mọi dữ kiện đều kiểm chứng được",
+        "Viết để toà soạn bận rộn dùng được ngay",
+        "Dùng AI để nháp, không dùng cho dữ kiện hay trích dẫn"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Nhà báo năm 2026 qua 6 con số. Con số thứ 5 có thể thay đổi cách team bạn dùng AI. 🤖",
+    "lines": [
+      "Từ Cision State of the Media 2026 (1.800+ nhà báo):",
+      "",
+      "50% → tin giả là thách thức lớn nhất",
+      "49% → thiếu nguồn lực",
+      "62% → LinkedIn là nền tảng làm việc số 1",
+      "53% → phản đối người làm PR dùng AI (21% ủng hộ)",
+      "84% → sẵn lòng nhận email giới thiệu, kể cả khi chưa có tin",
+      "",
+      "Tóm lại: dữ kiện kiểm chứng được, nội dung dùng ngay được, pitch có tính người."
+    ],
+    "li_hook": "53% nhà báo phản đối người làm PR sử dụng AI. Chỉ 21% ủng hộ.\nĐó là một trong sáu con số từ báo cáo Cision 2026 đáng chia sẻ với team của bạn.",
+    "li_body": [
+      "Cision khảo sát hơn 1.800 nhà báo cho báo cáo State of the Media 2026. Vài phát hiện quan trọng với bất kỳ ai gửi tin tới toà soạn:"
+    ],
+    "li_points": [
+      "50% cho rằng tin giả là thách thức lớn nhất, nhỉnh hơn tình trạng thiếu nguồn lực (49%).",
+      "62% dùng LinkedIn cho công việc, nhiều nhất, trước Instagram (54%) và Facebook (53%).",
+      "Về AI, điều họ lo ngại là spam, bài viết kém chất lượng và thiếu cá nhân hoá, không phải bản thân công cụ.",
+      "84% cho rằng cách tốt nhất để bắt đầu mối quan hệ là một email giới thiệu đơn giản, kể cả khi chưa có câu chuyện."
+    ],
+    "li_close": "Nguyên tắc của chúng tôi: dùng AI để nháp, không dùng để bịa dữ kiện hay trích dẫn, và làm cho mọi con số trong thông cáo dễ kiểm chứng. Con số nào khiến bạn bất ngờ nhất?",
+    "fb": "Nhà báo năm 2026 đang đối mặt với điều gì? Sáu con số từ khảo sát hơn 1.800 nhà báo 👇"
+  },
+  "tags": [
+    "#baochi",
+    "#FunFact"
+  ],
+  "price_status": null
+}

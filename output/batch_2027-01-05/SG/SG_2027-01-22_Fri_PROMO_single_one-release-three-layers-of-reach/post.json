@@ -1,0 +1,91 @@
+{
+  "post_id": "sg_20270122_promo",
+  "country": "SG",
+  "language": "en",
+  "date": "2027-01-22",
+  "day": "Fri",
+  "slot": "W3Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "c",
+  "slug": "one-release-three-layers-of-reach",
+  "title": "One release, three layers of reach",
+  "hook": "One press release, three places it keeps working for you. 💙",
+  "cta": "See plans via the link",
+  "times": {
+    "linkedin": "08:30 SGT",
+    "instagram_facebook": "12:30 SGT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/sg?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270122_promo",
+    "facebook": "https://www.vritimes.com/sg?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270122_promo",
+    "linkedin": "https://www.vritimes.com/sg?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_sg_202701&utm_content=sg_20270122_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Service page (SG)",
+      "year": 2026,
+      "url": "https://www.vritimes.com/sg/service",
+      "short": "vritimes.com/sg/service"
+    },
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (SG) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/sg/service/pricing",
+      "short": "vritimes.com/sg/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "How Vritimes Works",
+      "title": "One Release. *Three* Places It Works for You.",
+      "items": [
+        "**Media network**: guaranteed placements per release (number depends on plan)",
+        "**Your release page** with a backlink to your site",
+        "**VRITIMES social channels** + a post-distribution report"
+      ],
+      "price": "Plans & current pricing — see link",
+      "src": "vritimes.com/sg/service",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "One press release, three places it keeps working for you. 💙",
+    "lines": [
+      "With VRITIMES, one release goes to:",
+      "",
+      "1️⃣ Our media network: guaranteed placements per release (number depends on plan)",
+      "2️⃣ Your release page, with a backlink to your site",
+      "3️⃣ VRITIMES social channels, plus a post-distribution report",
+      "",
+      "Write it, send it and track it from one dashboard."
+    ],
+    "ig_cta": "See plans and current pricing via the link in bio.",
+    "li_hook": "A press release shouldn't disappear after the day it goes out.\nHere is where one VRITIMES release keeps working.",
+    "li_body": [
+      "VRITIMES is a press release distribution platform built for startups and SMEs: create, distribute and report from one dashboard. Each release works on three layers:"
+    ],
+    "li_points": [
+      "Earned reach: guaranteed placements across our media network (the number depends on your plan).",
+      "Owned reach: a release page with a backlink to your website.",
+      "Shared reach: the release is shared on VRITIMES social channels, followed by a post-distribution report you can show your team or client."
+    ],
+    "li_close": "Plan details and current pricing are on the pricing page. We don't quote numbers in posts because plans change; the link always shows the live version.",
+    "fb": "One press release, three layers of reach: media network, your own release page with a backlink, and VRITIMES social channels. See how it works 👇"
+  },
+  "tags": [
+    "#PressRelease",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

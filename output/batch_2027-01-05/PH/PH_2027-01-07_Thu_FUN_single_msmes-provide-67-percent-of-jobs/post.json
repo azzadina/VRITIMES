@@ -1,0 +1,82 @@
+{
+  "post_id": "ph_20270107_fun",
+  "country": "PH",
+  "language": "en",
+  "date": "2027-01-07",
+  "day": "Thu",
+  "slot": "W1Thu",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "msmes-provide-67-percent-of-jobs",
+  "title": "MSMEs provide 66.97% of Philippine jobs",
+  "hook": "Two in three Philippine jobs come from MSMEs: 66.97% of employment in 2023. 🤔",
+  "cta": "Tag a negosyante whose story deserves coverage",
+  "times": {
+    "linkedin": "08:30 PHT",
+    "instagram_facebook": "20:00 PHT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/ph?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270107_fun",
+    "facebook": "https://www.vritimes.com/ph?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270107_fun",
+    "linkedin": "https://www.vritimes.com/ph?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270107_fun"
+  },
+  "sources": [
+    {
+      "name": "DTI",
+      "title": "2023 Philippine MSME Statistics",
+      "year": 2024,
+      "url": "https://dti.gov.ph/businesses/msmes/msmeresources/msme-statistics",
+      "short": "DTI, 2023 MSME Statistics"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "Philippine MSMEs generated",
+      "big": "66.97%",
+      "bsize": 230,
+      "label": "of total *employment*",
+      "body": "That's **6,351,466** jobs in 2023. Two out of three workers. So many stories still untold.",
+      "sub": "Got news? Write the release",
+      "src": "DTI, 2023 MSME Statistics"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Two in three Philippine jobs come from MSMEs: 66.97% of employment in 2023. 🤔",
+    "lines": [
+      "From DTI's 2023 MSME Statistics:",
+      "• MSMEs generated 6,351,466 jobs",
+      "• That's 66.97% of total employment",
+      "",
+      "New branches, first exports, 30 new hires in a province: these are stories for local and business desks.",
+      "Most are never written up in a format newsrooms can use."
+    ],
+    "li_hook": "MSMEs generated 6,351,466 jobs in the Philippines in 2023, 66.97% of total employment (DTI).\nThe stories behind those jobs rarely reach a newsroom.",
+    "li_body": [
+      "DTI's MSME statistics are usually read as an economic indicator. We read them as a communications gap: two of every three jobs sit in businesses that seldom tell their story in a format journalists can use.",
+      "Stories regional and business desks do run when they are packaged well:"
+    ],
+    "li_points": [
+      "Hiring: new jobs in a province, with numbers and a human angle.",
+      "Expansion: a new branch or facility, with investment and capacity figures.",
+      "Exports: a first shipment to a new market, with volume and destination.",
+      "Community impact: suppliers, farmers or barangays involved, with figures."
+    ],
+    "li_close": "If you run an MSME, which of these happened in your business last year?",
+    "fb": "Fun fact: MSMEs provide 66.97% of jobs in the Philippines. If you're one of those employers, your story deserves coverage too 💙"
+  },
+  "tags": [
+    "#MSMEPH",
+    "#FunFact"
+  ],
+  "price_status": null
+}

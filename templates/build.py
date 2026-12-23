@@ -11,16 +11,26 @@ from PIL import Image
 
 ROOT = E.ROOT
 OUT = os.path.join(ROOT, 'output')
-TMP = os.environ.get('VR_TMP', '/tmp/vr_build')
-START = datetime.date(2026, 11, 16)
-SLOTS = {  # slot -> day offset from START
- 'W1Mon': 0, 'W1Wed': 2, 'W1Fri': 4, 'W2Mon': 7, 'W2Wed': 9, 'W2Fri': 11,
- 'W3Mon': 14, 'W3Wed': 16, 'W3Fri': 18, 'W4Mon': 21, 'W4Wed': 23, 'W4Fri': 25}
+BATCH = os.environ.get('VR_BATCH')  # e.g. '2027-01' -> content/batch_2027-01, output/batch_2027-01-05
+if BATCH == '2027-01':
+    START = datetime.date(2027, 1, 4)
+    SLOTS = {  # Tue/Thu/Sat in weeks 1-2 (Mon/Wed/Fri already scheduled from the previous batch), Mon/Wed/Fri after
+     'W1Tue': 1, 'W1Thu': 3, 'W1Sat': 5, 'W2Tue': 8, 'W2Thu': 10, 'W2Sat': 12,
+     'W3Mon': 14, 'W3Wed': 16, 'W3Fri': 18, 'W4Mon': 21, 'W4Wed': 23, 'W4Fri': 25}
+    CONTENT = os.path.join(ROOT, 'content', 'batch_2027-01')
+    OUT = os.path.join(ROOT, 'output', 'batch_2027-01-05')
+else:
+    START = datetime.date(2026, 11, 16)
+    SLOTS = {  # slot -> day offset from START
+     'W1Mon': 0, 'W1Wed': 2, 'W1Fri': 4, 'W2Mon': 7, 'W2Wed': 9, 'W2Fri': 11,
+     'W3Mon': 14, 'W3Wed': 16, 'W3Fri': 18, 'W4Mon': 21, 'W4Wed': 23, 'W4Fri': 25}
+    CONTENT = os.path.join(ROOT, 'content')
 ORDER = list(SLOTS)
+TMP = os.environ.get('VR_TMP', '/tmp/vr_build' + ('_' + BATCH if BATCH else ''))
 FMT = {'carousel': 'carousel', 'reel': 'reels', 'single': 'single'}
 
 def load(cc):
-    p = os.path.join(ROOT, 'content', f'{cc}.py')
+    p = os.path.join(CONTENT, f'{cc}.py')
     spec = importlib.util.spec_from_file_location(cc, p); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     return m
 

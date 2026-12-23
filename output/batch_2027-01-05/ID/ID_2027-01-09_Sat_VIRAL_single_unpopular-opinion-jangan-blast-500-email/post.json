@@ -1,0 +1,83 @@
+{
+  "post_id": "id_20270109_viral",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-09",
+  "day": "Sat",
+  "slot": "W1Sat",
+  "pillar": "VIRAL",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "unpopular-opinion-jangan-blast-500-email",
+  "title": "Unpopular opinion: blast rilis ke 500 email bukan strategi",
+  "hook": "Unpopular opinion: blast rilis pers ke 500 email itu bukan strategi. 🙃",
+  "cta": "Kirim ke orang yang pegang daftar media",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "19:30 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270109_viral",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270109_viral",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270109_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Unpopular Opinion",
+      "pre": "Blast rilis ke 500 email itu *bukan strategi*.",
+      "tsize": 62,
+      "big": "86%",
+      "label": "jurnalis menolak pitch yang *tidak relevan*",
+      "body": "Kirim ke 20 jurnalis yang meliput topikmu, bukan 500 yang tidak.",
+      "sub": "Resolusi 2027: kirim lebih sedikit, lebih tepat",
+      "src": "Cision, State of the Media 2026"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Unpopular opinion: blast rilis pers ke 500 email itu bukan strategi. 🙃",
+    "lines": [
+      "86% jurnalis bilang akan menolak pitch yang tidak relevan dengan pembaca atau desk mereka (Cision, State of the Media 2026).",
+      "79% lebih mungkin merespons kalau pitch-nya relevan.",
+      "",
+      "Daftar pendek yang pas lebih baik daripada daftar panjang yang meleset.",
+      "",
+      "Setuju atau tidak? 👇"
+    ],
+    "ig_cta": "Kirim ke orang yang pegang daftar media di tim kamu. Link di bio.",
+    "li_hook": "86% jurnalis mengatakan akan menolak pitch yang tidak relevan dengan pembaca atau desk mereka.\nLalu kenapa daftar media banyak tim terus bertambah panjang?",
+    "li_body": [
+      "Angka ini berasal dari Cision State of the Media 2026 (lebih dari 1.800 jurnalis di seluruh dunia). Sisi baiknya: 79% lebih mungkin merespons pitch yang relevan dengan mereka.",
+      "Daftar panjang terasa aman karena terlihat seperti kerja keras. Kenyataannya, itu melatih jurnalis untuk mengabaikan nama Anda. Kebiasaan yang lebih baik untuk 2027:"
+    ],
+    "li_points": [
+      "Mulai dari ceritanya, lalu cari 20 jurnalis yang meliput topik itu.",
+      "Baca tiga tulisan terakhir mereka sebelum menulis pitch.",
+      "Jelaskan di kalimat pertama kenapa cerita ini cocok untuk pembacanya.",
+      "Gunakan distribusi luas untuk jangkauan dan arsip, dan pitch personal untuk jurnalis yang paling penting."
+    ],
+    "li_close": "Tim Anda di posisi mana: daftar panjang atau daftar pendek?",
+    "fb": "Hot take untuk tim PR & marketing: daftar media yang lebih panjang bukan berarti lebih baik. 86% jurnalis menolak pitch yang tidak relevan 👇"
+  },
+  "tags": [
+    "#PRlife",
+    "#MediaRelations"
+  ],
+  "price_status": null
+}

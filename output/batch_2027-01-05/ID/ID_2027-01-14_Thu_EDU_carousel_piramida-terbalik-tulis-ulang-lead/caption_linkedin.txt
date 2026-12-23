@@ -1,0 +1,19 @@
+Banyak lead rilis pers dibuka dengan nama perusahaan dan ditutup dengan beritanya.
+Pembaca, dan editor, membacanya dari arah sebaliknya.
+
+Piramida terbalik menaruh informasi terpenting di awal. Riset Nielsen Norman Group (Amy Schade, 2018) mencatat gaya ini meningkatkan pemahaman, mengurangi usaha membaca, dan sesuai dengan cara orang membaca di layar.
+Tiga cek yang kami pakai untuk setiap lead:
+
+1. Bisakah pembaca berhenti setelah kalimat pertama dan tetap tahu beritanya?
+2. Apakah ada angka konkret di dua kalimat pertama?
+3. Apakah kalimat dibuka dengan apa yang berubah, bukan "PT X dengan bangga mengumumkan"?
+4. Tes potong dari bawah: hapus dua paragraf terakhir. Kalau beritanya hilang, berarti letaknya salah.
+
+Contoh sebelum/sesudah ada di PDF di atas. Versi mana yang akan dipilih editor Anda?
+
+Pelajari VRITIMES: https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270114_edu
+
+#VRITIMES #RilisPers #TipsMenulis #RilisPers #UMKM
+
+Sumber:
+• Nielsen Norman Group (2018) — https://www.nngroup.com/articles/inverted-pyramid/

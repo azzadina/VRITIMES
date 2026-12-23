@@ -1,0 +1,146 @@
+{
+  "post_id": "th_20270118_edu",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-18",
+  "day": "Mon",
+  "slot": "W3Mon",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "checklist-press-kit-thi-bannathikan-poet",
+  "title": "เช็กลิสต์ press kit ที่บรรณาธิการเปิดจริง",
+  "hook": "เช็กลิสต์ press kit ที่บรรณาธิการเปิดจริง (คำใบ้: ลิงก์เดียว ไม่ใช่ไฟล์แนบเก้าไฟล์) 📁",
+  "cta": "บันทึกไว้เป็นเช็กลิสต์ press kit",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "12:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270118_edu",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270118_edu",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270118_edu"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "เช็กลิสต์ PR",
+      "title": "เช็กลิสต์ press kit ที่บรรณาธิการ *เปิดจริง*",
+      "sub": "ลิงก์เดียว ไม่ใช่ไฟล์แนบเก้าไฟล์"
+    },
+    {
+      "t": "stat",
+      "big": "47%",
+      "label": "อยากได้ *ข้อมูลที่น่าสนใจ* ใน pitch",
+      "body": "ใส่ตัวเลขไว้ใน fact sheet พร้อมแหล่งที่มากำกับทุกตัว",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "45%",
+      "label": "อยากได้ *ข่าว embargo หรือได้ก่อน*",
+      "body": "ถ้าเรื่องรอได้ ให้เวลานักข่าวคนสำคัญ ระบุวัน เวลา และเขตเวลาของ embargo",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "list",
+      "title": "สิ่งที่ *ต้องมี*",
+      "items": [
+        "ตัวข่าวแบบข้อความ (พร้อมลิงก์หน้าเผยแพร่)",
+        "ภาพความละเอียดสูง 3–5 ภาพ พร้อมคำบรรยายและเครดิต",
+        "ไฟล์โลโก้: สี + ขาว, PNG/SVG",
+        "Fact sheet: ตัวเลข วันที่ แหล่งที่มา",
+        "ประวัติ + ภาพผู้ให้สัมภาษณ์",
+        "ผู้ติดต่อที่รับสายได้ในวันนั้น"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "ทำให้ *เป็นท้องถิ่น*",
+      "body": "ในไทย เตรียม fact sheet และคำบรรยายภาพเป็น **ภาษาไทย** (เพิ่มภาษาอังกฤษถ้าส่งถึงสื่อธุรกิจภาษาอังกฤษ) ใช้ปี พ.ศ. หรือ ค.ศ. ให้ตรงกันทั้งชุด และระบุเวลาเป็น **เวลาประเทศไทย**"
+    },
+    {
+      "t": "compare",
+      "title": "อะไรที่ *ถูกเปิด*",
+      "left": {
+        "h": "ถูกมองข้าม",
+        "items": [
+          "แนบ 9 ไฟล์ 40 MB",
+          "IMG_2031.jpg",
+          "โลโก้แปะในไฟล์ Word"
+        ]
+      },
+      "right": {
+        "h": "ถูกเปิด",
+        "items": [
+          "ลิงก์โฟลเดอร์เดียว",
+          "launch_photo1_credit.jpg",
+          "โลโก้ PNG + SVG"
+        ]
+      }
+    },
+    {
+      "t": "cta",
+      "title": "ทำครั้งเดียว *อัปเดตทุกการเปิดตัว*",
+      "items": [
+        "มีโฟลเดอร์หลักหนึ่งโฟลเดอร์",
+        "เพิ่มโฟลเดอร์ย่อยตามวันที่ของแต่ละประกาศ",
+        "เช็กทุกลิงก์ก่อนส่ง"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "เช็กลิสต์ press kit ที่บรรณาธิการเปิดจริง (คำใบ้: ลิงก์เดียว ไม่ใช่ไฟล์แนบเก้าไฟล์) 📁",
+    "lines": [
+      "ผลสำรวจ Cision 2026 จากนักข่าว 1,800+ คน:",
+      "• 47% อยากได้ข้อมูลที่น่าสนใจใน pitch",
+      "• 45% อยากได้ข่าว embargo หรือได้ก่อน",
+      "",
+      "press kit ของคุณควรมี:",
+      "✓ ตัวข่าวแบบข้อความ + ลิงก์",
+      "✓ ภาพความละเอียดสูง 3–5 ภาพพร้อมคำบรรยาย",
+      "✓ ไฟล์โลโก้ (PNG + SVG)",
+      "✓ Fact sheet พร้อมแหล่งที่มา",
+      "✓ ประวัติ + ภาพผู้ให้สัมภาษณ์",
+      "✓ ผู้ติดต่อที่รับสายได้"
+    ],
+    "li_hook": "47% ของนักข่าวอยากได้ข้อมูลที่น่าสนใจใน pitch และ 45% อยากได้ข่าว embargo หรือได้ก่อน\npress kit ที่ดีให้ทั้งสองอย่างก่อนที่ใครจะต้องขอ",
+    "li_body": [
+      "ตัวเลขนี้มาจาก Cision State of the Media 2026 (นักข่าว 1,800+ คน) แต่ press kit จำนวนมากยังเป็นกองไฟล์แนบชื่อ IMG_2031.jpg",
+      "โครงสร้างที่เราแนะนำ:"
+    ],
+    "li_points": [
+      "ลิงก์โฟลเดอร์เดียวแทนไฟล์แนบ มีส่วนหลักที่ใช้ได้ตลอด และโฟลเดอร์ย่อยตามวันที่ของแต่ละประกาศ",
+      "ตัวข่าวแบบข้อความ พร้อมลิงก์ไปยังหน้าเผยแพร่",
+      "ภาพความละเอียดสูง 3–5 ภาพพร้อมคำบรรยายและเครดิต และไฟล์โลโก้ PNG กับ SVG",
+      "Fact sheet ที่ทุกตัวเลขมีแหล่งที่มากำกับ",
+      "ประวัติและภาพผู้ให้สัมภาษณ์ และผู้ติดต่อที่ติดต่อได้ในวันนั้น ถ้ามี embargo ให้ระบุวัน เวลา และเวลาประเทศไทย"
+    ],
+    "li_close": "เช็กลิสต์ฉบับเต็มอยู่ใน PDF ด้านบน บันทึกไว้ใช้กับการเปิดตัวครั้งถัดไปได้เลยครับ/ค่ะ",
+    "fb": "ก่อนเปิดตัวครั้งถัดไป ลองเช็ก press kit ของคุณกับเช็กลิสต์นี้ สร้างจากสิ่งที่นักข่าวบอกว่าต้องการ 👇"
+  },
+  "tags": [
+    "#PressKit",
+    "#PRtips"
+  ],
+  "price_status": null
+}

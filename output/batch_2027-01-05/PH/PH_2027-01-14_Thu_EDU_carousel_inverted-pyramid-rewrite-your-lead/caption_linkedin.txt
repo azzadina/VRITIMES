@@ -1,0 +1,19 @@
+Most press release leads open with the company and close with the news.
+Readers, and editors, read it the other way round.
+
+The inverted pyramid puts the most important information first. Nielsen Norman Group's research (Amy Schade, 2018) notes it improves comprehension, lowers the effort of reading and matches how people read on screens.
+Three checks we use on every lead:
+
+1. Could a reader stop after the first sentence and still know the news?
+2. Is there a concrete number in the first two sentences?
+3. Does the sentence start with what changed, rather than with "Company X is pleased to"?
+4. The cut-from-the-bottom test: delete the last two paragraphs. If the news disappears, it was in the wrong place.
+
+The before/after example is in the PDF above. Which version would your editor pick?
+
+More on VRITIMES: https://www.vritimes.com/ph?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_ph_202701&utm_content=ph_20270114_edu
+
+#VRITIMES #PressRelease #WritingTips #PressReleasePH #MSMEPH
+
+Sources:
+• Nielsen Norman Group (2018) — https://www.nngroup.com/articles/inverted-pyramid/

@@ -1,0 +1,19 @@
+Nhiều sapo thông cáo báo chí mở đầu bằng tên công ty và kết thúc bằng tin.
+Người đọc, và biên tập viên, đọc theo chiều ngược lại.
+
+Kim tự tháp ngược đặt thông tin quan trọng nhất lên đầu. Nghiên cứu của Nielsen Norman Group (Amy Schade, 2018) cho thấy cách viết này giúp hiểu tốt hơn, giảm công sức đọc và khớp với cách mọi người đọc trên màn hình.
+Ba điểm chúng tôi kiểm tra ở mọi sapo:
+
+1. Người đọc dừng sau câu đầu tiên có còn nắm được tin không?
+2. Có con số cụ thể trong hai câu đầu không?
+3. Câu mở đầu nói điều gì đã thay đổi, thay vì "Công ty X trân trọng thông báo"?
+4. Phép thử cắt từ dưới lên: xoá hai đoạn cuối. Nếu tin biến mất, nghĩa là nó đặt sai chỗ.
+
+Ví dụ trước/sau nằm trong file PDF phía trên. Biên tập viên của bạn sẽ chọn bản nào?
+
+Tìm hiểu VRITIMES: https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270114_edu
+
+#VRITIMES #thongcaobaochi #kynangviet #thongcaobaochi #PR
+
+Nguồn:
+• Nielsen Norman Group (2018) — https://www.nngroup.com/articles/inverted-pyramid/

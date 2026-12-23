@@ -1,0 +1,82 @@
+{
+  "post_id": "id_20270107_fun",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-07",
+  "day": "Thu",
+  "slot": "W1Thu",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "64-juta-umkm-60-persen-pdb",
+  "title": "Lebih dari 64 juta UMKM menyumbang lebih dari 60% PDB",
+  "hook": "Indonesia punya lebih dari 64 juta UMKM yang menyumbang lebih dari 60% PDB. Berapa yang pernah masuk berita? 🤔",
+  "cta": "Tag pemilik UMKM yang ceritanya layak diliput",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "19:30 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270107_fun",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270107_fun",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270107_fun"
+  },
+  "sources": [
+    {
+      "name": "Kemenko Perekonomian RI",
+      "title": "Pemerintah Dorong UMKM Naik Kelas, Tingkatkan Kontribusi terhadap Ekspor Indonesia",
+      "year": 2025,
+      "url": "https://ekon.go.id/publikasi/detail/6152/pemerintah-dorong-umkm-naik-kelas-tingkatkan-kontribusi-terhadap-ekspor-indonesia",
+      "short": "Kemenko Perekonomian (2025)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact UMKM",
+      "pre": "Indonesia punya lebih dari",
+      "big": "64 juta",
+      "bsize": 210,
+      "label": "UMKM, penyumbang *>60% PDB*",
+      "body": "Puluhan juta cerita usaha. Hanya sedikit yang pernah ditulis dalam format yang bisa dipakai redaksi.",
+      "sub": "Punya kabar? Tulis rilisnya",
+      "src": "Kemenko Perekonomian (2025)"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Indonesia punya lebih dari 64 juta UMKM yang menyumbang lebih dari 60% PDB. Berapa yang pernah masuk berita? 🤔",
+    "lines": [
+      "Data Kemenko Perekonomian (2025):",
+      "• Lebih dari 64 juta unit UMKM",
+      "• Kontribusi lebih dari 60% PDB",
+      "",
+      "Cabang baru, ekspor pertama, 30 karyawan baru di kota kecil: itu semua bahan berita untuk media lokal dan bisnis.",
+      "Sayangnya, kebanyakan tidak pernah ditulis dalam format yang bisa langsung dipakai redaksi."
+    ],
+    "li_hook": "Lebih dari 64 juta UMKM menyumbang lebih dari 60% PDB Indonesia (Kemenko Perekonomian, 2025).\nPorsi mereka di halaman berita bisnis jauh lebih kecil.",
+    "li_body": [
+      "Angka ini biasanya dibaca sebagai indikator ekonomi. Kami membacanya sebagai celah komunikasi: puluhan juta usaha punya cerita, tapi jarang dikemas dalam format yang bisa dipakai jurnalis.",
+      "Cerita yang biasanya dimuat media lokal dan bisnis bila dikemas dengan baik:"
+    ],
+    "li_points": [
+      "Rekrutmen: lowongan baru di sebuah kota, lengkap dengan jumlah dan sudut manusianya.",
+      "Ekspansi: cabang atau pabrik baru, dengan nilai investasi dan kapasitas.",
+      "Ekspor: pengiriman pertama ke pasar baru, dengan volume dan tujuan.",
+      "Dampak: petani, pemasok, atau warga sekitar yang terlibat, dengan angka."
+    ],
+    "li_close": "Kalau Anda pemilik UMKM, mana dari empat ini yang terjadi di usaha Anda tahun lalu?",
+    "fb": "Fun fact: lebih dari 64 juta UMKM menyumbang lebih dari 60% PDB Indonesia. Kalau usaha Anda salah satunya, cerita Anda juga layak diliput 💙"
+  },
+  "tags": [
+    "#UMKM",
+    "#FunFact"
+  ],
+  "price_status": null
+}

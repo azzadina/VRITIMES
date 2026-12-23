@@ -1,0 +1,80 @@
+{
+  "post_id": "id_20270127_fun",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-27",
+  "day": "Wed",
+  "slot": "W4Wed",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "asal-usul-kata-boilerplate",
+  "title": "Asal-usul kata \"boilerplate\"",
+  "hook": "Fun fact: \"boilerplate\" di akhir rilis pers ternyata dinamai dari pelat ketel uap. 🚂",
+  "cta": "Bagikan ke yang menulis boilerplate di kantor",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "19:30 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270127_fun",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270127_fun",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270127_fun"
+  },
+  "sources": [
+    {
+      "name": "Merriam-Webster",
+      "title": "Boilerplate — definition & word history",
+      "year": 2026,
+      "url": "https://www.merriam-webster.com/dictionary/boilerplate",
+      "short": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "\"Boilerplate\" di rilismu berasal dari *pelat ketel uap*",
+      "tsize": 60,
+      "big": "1893",
+      "bsize": 250,
+      "label": "pemakaian pertama di *dunia surat kabar*",
+      "body": "Sindikat mengirim berita siap cetak ke koran kecil dalam bentuk pelat logam yang mirip pelat ketel uap. Kini: paragraf \"Tentang Kami\" yang disalin jurnalis apa adanya.",
+      "src": "Merriam-Webster, \"boilerplate\""
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Fun fact: \"boilerplate\" di akhir rilis pers ternyata dinamai dari pelat ketel uap. 🚂",
+    "lines": [
+      "Sebelum era komputer, sindikat berita mengirim artikel siap cetak ke koran-koran kecil (sering mingguan) dalam bentuk pelat logam.",
+      "Para pencetak menjulukinya \"boiler plates\" karena mirip pelat yang dipakai untuk membuat ketel uap.",
+      "Pemakaian pertama dalam arti ini: 1893 (Merriam-Webster).",
+      "",
+      "Sekarang: 3 kalimat \"Tentang Kami\" yang disalin jurnalis kata per kata. Layak diperbarui tiap kuartal."
+    ],
+    "li_hook": "\"Boilerplate\" di akhir setiap rilis pers dinamai dari pelat ketel uap.\nSepotong sejarah kecil, sekaligus pengingat untuk memperbarui milik Anda.",
+    "li_body": [
+      "Menurut Merriam-Webster, arti \"boilerplate\" di dunia surat kabar tercatat sejak 1893: materi sindikasi yang dikirim ke koran (kebanyakan mingguan) dalam bentuk pelat. Para pencetak menamainya dari pelat yang dipakai untuk membuat ketel uap.",
+      "Lama-lama kata ini berarti teks standar yang dipakai berulang. Dalam rilis pers, inilah paragraf yang disalin jurnalis tanpa diedit, jadi justru layak mendapat perhatian lebih:"
+    ],
+    "li_points": [
+      "Siapa Anda dan apa yang Anda kerjakan, dalam satu kalimat.",
+      "Sejak kapan, di mana, dan seberapa besar (pelanggan, tim, wilayah) dengan angka yang bisa dipertanggungjawabkan.",
+      "Link resmi, tanpa kalimat promosi yang harus dipotong jurnalis."
+    ],
+    "li_close": "Kapan terakhir kali perusahaan Anda memperbarui boilerplate-nya?",
+    "fb": "Fun fact untuk orang PR: \"boilerplate\" berasal dari pelat cetak abad ke-19 yang mirip pelat ketel uap 🚂"
+  },
+  "tags": [
+    "#FunFact",
+    "#SejarahPR"
+  ],
+  "price_status": null
+}

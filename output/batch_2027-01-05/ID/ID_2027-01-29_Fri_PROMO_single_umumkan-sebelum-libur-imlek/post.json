@@ -1,0 +1,85 @@
+{
+  "post_id": "id_20270129_promo",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-29",
+  "day": "Fri",
+  "slot": "W4Fri",
+  "pillar": "PROMO",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "umumkan-sebelum-libur-imlek",
+  "title": "Umumkan sebelum libur Imlek",
+  "hook": "Imlek jatuh pada 6 Februari. Pengumuman Q1 kamu sudah tayang sebelum libur? 🧧",
+  "cta": "Cek harga terbaru di link",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "12:00 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270129_promo",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270129_promo",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270129_promo"
+  },
+  "sources": [
+    {
+      "name": "VRITIMES",
+      "title": "Pricing page (ID) — PRICE_UNVERIFIED in this run",
+      "year": 2026,
+      "url": "https://www.vritimes.com/id/service/pricing",
+      "short": "vritimes.com/id/service/pricing"
+    }
+  ],
+  "slides": [
+    {
+      "t": "promo",
+      "tag": "Jelang Imlek",
+      "title": "Umumkan *sebelum* Libur Imlek",
+      "items": [
+        "**Cara manual**: susun daftar, cari email, tulis tiap pitch, kejar follow-up",
+        "**VRITIMES**: tulis sekali → pilih paket → tayang → laporan",
+        "Penempatan media terjamin per rilis (jumlah sesuai paket)"
+      ],
+      "price": "Harga terbaru — cek link",
+      "src": "vritimes.com/id/service/pricing",
+      "ribbon": true
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Imlek jatuh pada 6 Februari. Pengumuman Q1 kamu sudah tayang sebelum libur? 🧧",
+    "lines": [
+      "Akhir Januari adalah rentang kerja penuh terakhir sebelum libur Imlek (Sabtu, 6 Februari).",
+      "Banyak tim, juga redaksi, bekerja lebih ringan saat libur. Kabar yang dikirim sekarang punya ruang untuk dimuat.",
+      "",
+      "Cara manual: susun daftar, cari email, tulis tiap pitch, kejar follow-up.",
+      "Dengan VRITIMES: tulis sekali → pilih paket → tayang → laporan.",
+      "",
+      "Paket & harga terbaru: link di bio."
+    ],
+    "ig_cta": "Cek paket dan harga terbaru di link bio.",
+    "li_hook": "Tahun Baru Imlek jatuh pada Sabtu, 6 Februari.\nKalau Anda punya kabar untuk Q1, rentang kerja penuh terakhir sebelum libur adalah sekarang.",
+    "li_body": [
+      "Banyak tim dan redaksi bekerja lebih ringan saat libur, dan kotak masuk kembali penuh begitu semua kembali. Mengirim sebelum libur memberi cerita Anda ruang untuk dimuat.",
+      "Bandingkan dua jalurnya secara jujur:"
+    ],
+    "li_points": [
+      "Manual: menyusun dan memverifikasi daftar media, mencari email yang tepat, menulis dan menyesuaikan tiap pitch, follow-up, lalu memantau liputan sendiri.",
+      "VRITIMES: tulis rilis sekali, pilih paket, dapatkan penempatan terjamin di jaringan media kami (jumlah sesuai paket), halaman rilis dengan backlink, dan laporan pasca-distribusi.",
+      "Keduanya bekerja paling baik dengan cerita yang layak berita. Distribusi menghemat waktu, tidak menggantikan beritanya."
+    ],
+    "li_close": "Kami tidak mencantumkan harga di post karena paket bisa berubah. Halaman harga selalu menampilkan versi terbaru.",
+    "fb": "Punya kabar untuk Q1? Imlek jatuh pada 6 Februari. Ini cara lebih cepat agar rilis Anda tayang sebelum libur 🧧"
+  },
+  "tags": [
+    "#RilisPers",
+    "#VRITIMES"
+  ],
+  "price_status": "PRICE_UNVERIFIED"
+}

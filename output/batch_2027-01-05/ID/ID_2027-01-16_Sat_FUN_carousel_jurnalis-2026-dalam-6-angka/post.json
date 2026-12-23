@@ -1,0 +1,132 @@
+{
+  "post_id": "id_20270116_fun",
+  "country": "ID",
+  "language": "id",
+  "date": "2027-01-16",
+  "day": "Sat",
+  "slot": "W2Sat",
+  "pillar": "FUN",
+  "format": "carousel",
+  "grid_tile": "b",
+  "slug": "jurnalis-2026-dalam-6-angka",
+  "title": "Jurnalis di 2026 dalam 6 angka",
+  "hook": "Jurnalis di 2026 dalam 6 angka. Angka ke-5 bisa mengubah cara tim kamu pakai AI. 🤖",
+  "cta": "Bagikan ke tim komunikasi",
+  "times": {
+    "linkedin": "08:30 WIB",
+    "instagram_facebook": "19:30 WIB"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/id?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270116_fun",
+    "facebook": "https://www.vritimes.com/id?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270116_fun",
+    "linkedin": "https://www.vritimes.com/id?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_id_202701&utm_content=id_20270116_fun"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Fun Fact",
+      "title": "Jurnalis di 2026, *dalam 6 Angka*",
+      "sub": "Survei 1.800+ jurnalis",
+      "icons": [
+        "news",
+        "chart",
+        "mega"
+      ],
+      "art": "frames"
+    },
+    {
+      "t": "stat",
+      "big": "50%",
+      "label": "menyebut *misinformasi* tantangan terbesar",
+      "body": "Buat rilis yang mudah diverifikasi: juru bicara bernama, data bersumber, kontak yang aktif.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "49%",
+      "label": "terkendala *sumber daya*",
+      "body": "Tim makin kecil, beban makin besar. Naskah yang siap pakai yang menang.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "62%",
+      "label": "pakai *LinkedIn* untuk kerja, platform teratas",
+      "body": "Halaman perusahaan dan profil founder Anda kini bagian dari ruang pers.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "53%",
+      "label": "menolak praktisi PR *memakai AI*",
+      "body": "Hanya 21% yang setuju. Kekhawatiran mereka: spam, tulisan berkualitas rendah, tidak personal.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "stat",
+      "big": "84%",
+      "label": "terbuka untuk *email perkenalan*",
+      "body": "Bahkan tanpa cerita untuk di-pitch. Kenalkan diri sebelum Anda butuh.",
+      "src": "Cision, State of the Media 2026"
+    },
+    {
+      "t": "cta",
+      "title": "Artinya untuk *Rilis Kamu Berikutnya*",
+      "items": [
+        "Pastikan setiap fakta bisa dicek",
+        "Tulis naskah yang bisa langsung dimuat",
+        "Pakai AI untuk draf, bukan untuk fakta atau kutipan"
+      ],
+      "sources": [
+        "Cision, State of the Media 2026"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Jurnalis di 2026 dalam 6 angka. Angka ke-5 bisa mengubah cara tim kamu pakai AI. 🤖",
+    "lines": [
+      "Dari Cision State of the Media 2026 (1.800+ jurnalis):",
+      "",
+      "50% → misinformasi tantangan terbesar",
+      "49% → terkendala sumber daya",
+      "62% → LinkedIn platform kerja teratas",
+      "53% → menolak praktisi PR pakai AI (21% setuju)",
+      "84% → terbuka untuk email perkenalan, bahkan tanpa cerita",
+      "",
+      "Artinya: fakta yang bisa dicek, naskah siap muat, pitch yang manusiawi."
+    ],
+    "li_hook": "53% jurnalis menolak praktisi PR memakai AI. Hanya 21% yang setuju.\nItu salah satu dari enam angka laporan Cision 2026 yang layak dibagikan ke tim Anda.",
+    "li_body": [
+      "Cision menyurvei lebih dari 1.800 jurnalis untuk State of the Media 2026. Beberapa temuan penting bagi siapa pun yang mengirim berita ke redaksi:"
+    ],
+    "li_points": [
+      "50% menyebut misinformasi sebagai tantangan terbesar, sedikit di atas keterbatasan sumber daya (49%).",
+      "62% memakai LinkedIn untuk pekerjaan, platform teratas, di atas Instagram (54%) dan Facebook (53%).",
+      "Soal AI, yang dikhawatirkan adalah spam, tulisan berkualitas rendah, dan kurangnya personalisasi, bukan alatnya.",
+      "84% mengatakan cara terbaik memulai hubungan adalah email perkenalan sederhana, bahkan tanpa cerita."
+    ],
+    "li_close": "Pegangan kami: pakai AI untuk draf, jangan untuk mengarang fakta atau kutipan, dan pastikan setiap angka di rilis mudah dicek. Angka mana yang paling mengejutkan Anda?",
+    "fb": "Apa yang dihadapi jurnalis di 2026? Enam angka dari survei terhadap 1.800+ jurnalis 👇"
+  },
+  "tags": [
+    "#Jurnalisme",
+    "#FunFact"
+  ],
+  "price_status": null
+}

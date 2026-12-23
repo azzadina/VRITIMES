@@ -1,0 +1,81 @@
+{
+  "post_id": "au_20270107_fun",
+  "country": "AU",
+  "language": "en",
+  "date": "2027-01-07",
+  "day": "Thu",
+  "slot": "W1Thu",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "small-business-employs-5-36-million",
+  "title": "Small businesses employ 5.36 million Australians",
+  "hook": "Australian small businesses employ 5.36 million people: 42% of private-sector jobs.",
+  "cta": "Tag a small business owner whose story deserves coverage",
+  "times": {
+    "linkedin": "08:00 AEDT",
+    "instagram_facebook": "19:30 AEDT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/au?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270107_fun",
+    "facebook": "https://www.vritimes.com/au?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270107_fun",
+    "linkedin": "https://www.vritimes.com/au?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270107_fun"
+  },
+  "sources": [
+    {
+      "name": "ASBFEO",
+      "title": "Celebrating World Micro, Small and Medium-sized Enterprises Day (media release, 25 Jun 2024)",
+      "year": 2024,
+      "url": "https://asbfeo.gov.au/media-centre/media-releases/celebrating-world-micro-small-and-medium-sized-enterprises-day",
+      "short": "ASBFEO (2024)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "Australian small businesses employ",
+      "big": "5.36m",
+      "label": "people: *42%* of private-sector jobs",
+      "body": "A lot of local stories. Far fewer of them make the news.",
+      "sub": "Got news? Write the release",
+      "src": "ASBFEO (2024)"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Australian small businesses employ 5.36 million people: 42% of private-sector jobs.",
+    "lines": [
+      "From the Australian Small Business and Family Enterprise Ombudsman (2024):",
+      "• 5.36 million jobs in small business",
+      "• 42% of private-sector jobs",
+      "",
+      "New hires in a regional town, a first export, a local first: these are stories for regional and trade desks.",
+      "Most never get written up."
+    ],
+    "li_hook": "Small businesses provide jobs for 5.36 million Australians, 42% of private-sector jobs (ASBFEO).\nTheir share of business coverage is much smaller.",
+    "li_body": [
+      "The ASBFEO figure is usually quoted in policy debates. We read it as a communications gap: a big part of the workforce sits in businesses that rarely tell their story in a format journalists can use.",
+      "Stories regional and trade desks do run when they are packaged well:"
+    ],
+    "li_points": [
+      "Hiring: new jobs in a regional town, with numbers.",
+      "Expansion: a new site or state, with investment and capacity.",
+      "Exports: a first shipment to a new market, with volume.",
+      "Local firsts: the first in the region to offer something, with proof."
+    ],
+    "li_close": "If you run a small business, which of these happened last year?",
+    "fb": "Fun fact: small businesses employ 5.36 million Australians. If yours is one of them, your story deserves coverage too."
+  },
+  "tags": [
+    "#SmallBusinessAustralia",
+    "#FunFact"
+  ],
+  "price_status": null
+}

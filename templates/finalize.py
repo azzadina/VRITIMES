@@ -2,7 +2,8 @@
 import os, json, glob, csv, html
 from PIL import Image, ImageDraw
 
-OUT = '/home/user/vritimes/output'
+OUT = os.environ.get('VR_OUT', '/home/user/vritimes/output')
+PERIOD = os.environ.get('VR_PERIOD', '16 Nov – 11 Dec 2026')
 CCS = ['ID', 'MY', 'PH', 'SG', 'AU', 'TH', 'VN']
 NAMES = {'ID': 'Indonesia', 'MY': 'Malaysia', 'PH': 'Philippines', 'SG': 'Singapore', 'AU': 'Australia', 'TH': 'Thailand', 'VN': 'Vietnam'}
 COLS = ['date', 'day', 'local_time', 'platforms', 'pillar', 'format', 'title', 'hook', 'cta', 'post_id', 'folder', 'status']
@@ -21,11 +22,11 @@ def calendar(cc, posts):
     for p in posts:
         t = p['times']
         rows.append(dict(date=p['date'], day=p['day'], local_time=f"LinkedIn {t['linkedin']} | IG/FB {t['instagram_facebook']}",
-                         platforms='Instagram; Facebook; LinkedIn', pillar=p['pillar'], format=p['format'], title=p['title'], hook=p['hook'],
+                         platforms='Instagram; Facebook; LinkedIn' if cc in ('ID', 'MY', 'PH', 'TH') else 'Facebook; LinkedIn (no Instagram account)', pillar=p['pillar'], format=p['format'], title=p['title'], hook=p['hook'],
                          cta=p['cta'], post_id=p['post_id'], folder=p['_dir'], status=p['status']))
     with open(f'{OUT}/{cc}/00_calendar_{cc}.csv', 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.DictWriter(f, fieldnames=COLS); w.writeheader(); w.writerows(rows)
-    md = [f'# {NAMES[cc]} — content calendar (16 Nov – 11 Dec 2026)', '', '| Date | Day | Time (local) | Pillar | Format | Title | Folder |', '|---|---|---|---|---|---|---|']
+    md = [f'# {NAMES[cc]} — content calendar ({PERIOD})', '', '| Date | Day | Time (local) | Pillar | Format | Title | Folder |', '|---|---|---|---|---|---|---|']
     for r in rows:
         md.append(f"| {r['date']} | {r['day']} | {r['local_time']} | {r['pillar']} | {r['format']} | {r['title']} | `{r['folder']}` |")
     open(f'{OUT}/{cc}/00_calendar_{cc}.md', 'w').write('\n'.join(md) + '\n')

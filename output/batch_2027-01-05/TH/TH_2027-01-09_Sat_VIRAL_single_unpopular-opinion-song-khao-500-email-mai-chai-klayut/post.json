@@ -1,0 +1,83 @@
+{
+  "post_id": "th_20270109_viral",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-09",
+  "day": "Sat",
+  "slot": "W1Sat",
+  "pillar": "VIRAL",
+  "format": "single",
+  "grid_tile": "a",
+  "slug": "unpopular-opinion-song-khao-500-email-mai-chai-klayut",
+  "title": "Unpopular opinion: ส่งข่าวหว่านไป 500 อีเมลไม่ใช่กลยุทธ์",
+  "hook": "Unpopular opinion: ส่งข่าวประชาสัมพันธ์หว่านไป 500 อีเมล ไม่ใช่กลยุทธ์ 🙃",
+  "cta": "ส่งต่อให้คนที่ดูแลรายชื่อสื่อ",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "20:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270109_viral",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270109_viral",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270109_viral"
+  },
+  "sources": [
+    {
+      "name": "Cision",
+      "title": "5 PR Lessons to Shape Your Media Relations Strategy (2026 State of the Media Report, 1,800+ reporters)",
+      "year": 2026,
+      "url": "https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/",
+      "short": "Cision, State of the Media 2026"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Unpopular Opinion",
+      "pre": "ส่งข่าวหว่านไป 500 อีเมล *ไม่ใช่กลยุทธ์*",
+      "tsize": 60,
+      "big": "86%",
+      "label": "ของนักข่าวปฏิเสธ pitch ที่ *ไม่เกี่ยวข้อง*",
+      "body": "ส่งให้นักข่าว 20 คนที่ทำข่าวด้านนี้ ดีกว่า 500 คนที่ไม่ได้ทำ",
+      "sub": "ปณิธานปี 2570: ส่งน้อยลง แต่ตรงขึ้น",
+      "src": "Cision, State of the Media 2026"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Unpopular opinion: ส่งข่าวประชาสัมพันธ์หว่านไป 500 อีเมล ไม่ใช่กลยุทธ์ 🙃",
+    "lines": [
+      "86% ของนักข่าวบอกว่าจะปฏิเสธ pitch ที่ไม่เกี่ยวข้องกับผู้อ่านหรือสายข่าวของตน (Cision, State of the Media 2026)",
+      "79% มีแนวโน้มตอบกลับมากขึ้นถ้าเรื่องนั้นเกี่ยวข้องกับพวกเขา",
+      "",
+      "รายชื่อสั้นที่ตรงกลุ่ม ดีกว่ารายชื่อยาวที่ไม่ตรง",
+      "",
+      "เห็นด้วยไหม? 👇"
+    ],
+    "ig_cta": "ส่งต่อให้คนที่ดูแลรายชื่อสื่อในทีม ลิงก์อยู่ในไบโอ",
+    "li_hook": "86% ของนักข่าวบอกว่าจะปฏิเสธ pitch ที่ไม่เกี่ยวข้องกับผู้อ่านหรือสายข่าวของตน\nแล้วทำไมรายชื่อสื่อของหลายทีมยังยาวขึ้นทุกปี?",
+    "li_body": [
+      "ตัวเลขนี้มาจาก Cision State of the Media 2026 (นักข่าวกว่า 1,800 คนทั่วโลก) อีกด้านหนึ่งคือ 79% มีแนวโน้มตอบรับ pitch ที่เกี่ยวข้องกับพวกเขามากขึ้น",
+      "รายชื่อยาวดูเหมือนทำงานหนัก แต่ในทางปฏิบัติกลับทำให้นักข่าวคุ้นกับการมองข้ามชื่อคุณ นิสัยที่ดีกว่าสำหรับปี 2570:"
+    ],
+    "li_points": [
+      "เริ่มจากตัวเรื่อง แล้วหานักข่าว 20 คนที่ทำข่าวด้านนั้น",
+      "อ่านงานล่าสุดของเขาสามชิ้นก่อนเขียน pitch",
+      "บอกในประโยคแรกว่าทำไมเรื่องนี้เหมาะกับผู้อ่านของเขา",
+      "ใช้การกระจายข่าวในวงกว้างเพื่อการเข้าถึงและการบันทึก และใช้ pitch แบบเฉพาะตัวกับนักข่าวคนสำคัญ"
+    ],
+    "li_close": "ทีมของคุณอยู่ฝั่งไหน: รายชื่อยาว หรือรายชื่อสั้น?",
+    "fb": "Hot take สำหรับทีม PR และการตลาด: รายชื่อสื่อที่ยาวขึ้นไม่ได้แปลว่าดีขึ้น นักข่าว 86% ปฏิเสธ pitch ที่ไม่เกี่ยวข้อง 👇"
+  },
+  "tags": [
+    "#ชีวิตคนทำPR",
+    "#MediaRelations"
+  ],
+  "price_status": null
+}

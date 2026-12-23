@@ -1,0 +1,81 @@
+{
+  "post_id": "th_20270107_fun",
+  "country": "TH",
+  "language": "th",
+  "date": "2027-01-07",
+  "day": "Thu",
+  "slot": "W1Thu",
+  "pillar": "FUN",
+  "format": "single",
+  "grid_tile": "b",
+  "slug": "khon-thai-18-34-63-poesen-rap-khao-jak-social",
+  "title": "คนไทยอายุ 18–34 ปี 63% ใช้โซเชียลมีเดียเป็นแหล่งข่าวหลัก",
+  "hook": "คนไทยอายุ 18–34 ปี 63% ใช้โซเชียลมีเดียเป็นแหล่งข่าวหลัก 📱",
+  "cta": "แชร์ให้ทีมโซเชียลมีเดีย",
+  "times": {
+    "linkedin": "08:30 น.",
+    "instagram_facebook": "20:00 น."
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/th?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270107_fun",
+    "facebook": "https://www.vritimes.com/th?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270107_fun",
+    "linkedin": "https://www.vritimes.com/th?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_th_202701&utm_content=th_20270107_fun"
+  },
+  "sources": [
+    {
+      "name": "Reuters Institute",
+      "title": "Digital News Report 2025",
+      "year": 2025,
+      "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2025-06/Digital_News-Report_2025.pdf",
+      "short": "Reuters Institute, Digital News Report 2025"
+    }
+  ],
+  "slides": [
+    {
+      "t": "single_stat",
+      "tag": "Fun Fact",
+      "pre": "คนไทยอายุ 18–34 ปี",
+      "big": "63%",
+      "label": "ใช้ *โซเชียลมีเดีย* เป็นแหล่งข่าวหลัก",
+      "body": "ข่าวของคุณไม่ได้จบที่หน้าเว็บสื่อ แต่ถูกแชร์ต่อบนฟีด ข่าวที่สั้น ชัด และมีภาพ จึงไปได้ไกลกว่า",
+      "sub": "วันเด็ก 2570: คนรุ่นใหม่อ่านข่าวที่ไหน?",
+      "src": "Reuters Institute, Digital News Report 2025"
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "คนไทยอายุ 18–34 ปี 63% ใช้โซเชียลมีเดียเป็นแหล่งข่าวหลัก 📱",
+    "lines": [
+      "จาก Reuters Institute Digital News Report 2025:",
+      "• 63% ของคนไทยอายุ 18–34 ปี พึ่งโซเชียลมีเดียเป็นแหล่งข่าวหลัก",
+      "",
+      "วันเด็กปีนี้ (9 ม.ค. 2570) ลองถามตัวเองว่า ข่าวของแบรนด์คุณไปถึงคนรุ่นใหม่ทางไหน",
+      "",
+      "ข่าวที่ถูกลงในสื่อ แล้วถูกแชร์ต่อบนฟีด คือเส้นทางที่ไปได้ไกลที่สุด"
+    ],
+    "li_hook": "63% ของคนไทยอายุ 18–34 ปี ใช้โซเชียลมีเดียเป็นแหล่งข่าวหลัก (Reuters Institute, 2025)\nข่าวประชาสัมพันธ์ของคุณจึงต้องพร้อมถูกแชร์ ไม่ใช่แค่พร้อมถูกตีพิมพ์",
+    "li_body": [
+      "ตัวเลขจาก Digital News Report 2025 สะท้อนว่า สำหรับคนรุ่นใหม่ เส้นทางของข่าวมักไม่ได้เริ่มที่หน้าเว็บสำนักข่าว แต่เริ่มจากลิงก์ คลิป หรือภาพที่มีคนแชร์ต่อ",
+      "สิ่งที่ควรปรับในข่าวประชาสัมพันธ์ปี 2570:"
+    ],
+    "li_points": [
+      "พาดหัวที่อ่านรู้เรื่องแม้ถูกตัดเหลือบรรทัดเดียวในพรีวิวลิงก์",
+      "ภาพหลักแนวตั้งหรือสี่เหลี่ยมที่ใช้บนโซเชียลได้ทันที",
+      "ตัวเลขหนึ่งตัวที่คนอยากแชร์ พร้อมแหล่งที่มา",
+      "ลิงก์ไปยังหน้าข่าวที่เปิดได้ดีบนมือถือ"
+    ],
+    "li_close": "ทีมของคุณเตรียมข่าวให้พร้อมถูกแชร์แล้วหรือยัง?",
+    "fb": "วันเด็กปีนี้ ชวนดูตัวเลขนี้: คนไทยอายุ 18–34 ปี 63% ใช้โซเชียลมีเดียเป็นแหล่งข่าวหลัก ข่าวของแบรนด์คุณไปถึงพวกเขาทางไหน? 📱"
+  },
+  "tags": [
+    "#คนไทยกับข่าว",
+    "#FunFact"
+  ],
+  "price_status": null
+}

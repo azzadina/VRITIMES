@@ -1,0 +1,130 @@
+{
+  "post_id": "vn_20270114_edu",
+  "country": "VN",
+  "language": "vn",
+  "date": "2027-01-14",
+  "day": "Thu",
+  "slot": "W2Thu",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "kim-tu-thap-nguoc-viet-lai-sapo",
+  "title": "Viết lại sapo theo kim tự tháp ngược",
+  "hook": "Sapo thông cáo báo chí của bạn, trước và sau khi áp dụng kim tự tháp ngược. Cùng dữ kiện, khác kết quả. ✍️",
+  "cta": "Lưu lại cho bản nháp tiếp theo",
+  "times": {
+    "linkedin": "08:30 (GMT+7)",
+    "instagram_facebook": "11:30 (GMT+7)"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/vn?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270114_edu",
+    "facebook": "https://www.vritimes.com/vn?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270114_edu",
+    "linkedin": "https://www.vritimes.com/vn?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_vn_202701&utm_content=vn_20270114_edu"
+  },
+  "sources": [
+    {
+      "name": "Nielsen Norman Group",
+      "title": "Inverted Pyramid: Writing for Comprehension (Amy Schade, 11 Feb 2018)",
+      "year": 2018,
+      "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+      "short": "Nielsen Norman Group (2018)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Phòng khám viết",
+      "title": "Viết lại sapo theo *kim tự tháp ngược*",
+      "sub": "Có ví dụ trước & sau"
+    },
+    {
+      "t": "point",
+      "title": "Quan trọng nhất *lên đầu*",
+      "body": "Kim tự tháp ngược đặt các dữ kiện chính (ai, cái gì, khi nào, ở đâu, vì sao) lên đầu, chi tiết ở sau. Nielsen Norman Group nhận thấy cách viết này giúp hiểu nhanh hơn và phù hợp với người đọc lướt.",
+      "src": "Nielsen Norman Group (2018)"
+    },
+    {
+      "t": "point",
+      "title": "Trước",
+      "exlab": "trước",
+      "body": "Nghe quen không?",
+      "ex": "\"Công ty TNHH ABC, đơn vị tiên phong hàng đầu trong lĩnh vực bao bì xanh, trân trọng thông báo rằng sau nhiều tháng nghiên cứu, công ty đã chính thức đưa vào vận hành cơ sở mới…\""
+    },
+    {
+      "t": "point",
+      "title": "Sau",
+      "exlab": "sau",
+      "body": "Cùng dữ kiện, sắp xếp lại. Biên tập viên chỉ cần đọc câu đầu là có tin.",
+      "ex": "\"Một nhà sản xuất bao bì tại Bình Dương khánh thành nhà máy 30 tỷ đồng ngày 4/1, mỗi năm tái chế 3.000 tấn chai dầu ăn đã qua sử dụng thành hộp đựng thực phẩm.\""
+    },
+    {
+      "t": "list",
+      "title": "*Thứ tự* hiệu quả",
+      "items": [
+        "Sapo: 5W1H trong một đến hai câu",
+        "Con số chứng minh tầm quan trọng",
+        "Một trích dẫn có quan điểm",
+        "Bối cảnh và thông tin nền",
+        "Giới thiệu doanh nghiệp và liên hệ báo chí"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "Phép thử *cắt từ dưới lên*",
+      "body": "Xoá hai đoạn cuối. Tin còn đó không? Nếu ý chính thật sự nằm ở cuối bài, hãy đưa nó lên đầu."
+    },
+    {
+      "t": "cta",
+      "title": "Ba câu hỏi cho *mọi sapo*",
+      "items": [
+        "Người đọc dừng ở đây có biết tin chưa?",
+        "Có con số trong hai câu đầu không?",
+        "Câu mở đầu là tên công ty, hay là tin?"
+      ],
+      "sources": [
+        "Nielsen Norman Group (2018)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Sapo thông cáo báo chí của bạn, trước và sau khi áp dụng kim tự tháp ngược. Cùng dữ kiện, khác kết quả. ✍️",
+    "lines": [
+      "Kim tự tháp ngược = thông tin quan trọng nhất lên đầu, chi tiết theo sau.",
+      "Nielsen Norman Group: giúp hiểu nhanh hơn và phù hợp với người đọc lướt.",
+      "",
+      "Thứ tự:",
+      "1. Sapo (5W1H)",
+      "2. Con số chứng minh tầm quan trọng",
+      "3. Một trích dẫn có quan điểm",
+      "4. Bối cảnh",
+      "5. Giới thiệu doanh nghiệp + liên hệ",
+      "",
+      "Thử phép \"cắt từ dưới lên\" với bản nháp tiếp theo."
+    ],
+    "li_hook": "Nhiều sapo thông cáo báo chí mở đầu bằng tên công ty và kết thúc bằng tin.\nNgười đọc, và biên tập viên, đọc theo chiều ngược lại.",
+    "li_body": [
+      "Kim tự tháp ngược đặt thông tin quan trọng nhất lên đầu. Nghiên cứu của Nielsen Norman Group (Amy Schade, 2018) cho thấy cách viết này giúp hiểu tốt hơn, giảm công sức đọc và khớp với cách mọi người đọc trên màn hình.",
+      "Ba điểm chúng tôi kiểm tra ở mọi sapo:"
+    ],
+    "li_points": [
+      "Người đọc dừng sau câu đầu tiên có còn nắm được tin không?",
+      "Có con số cụ thể trong hai câu đầu không?",
+      "Câu mở đầu nói điều gì đã thay đổi, thay vì \"Công ty X trân trọng thông báo\"?",
+      "Phép thử cắt từ dưới lên: xoá hai đoạn cuối. Nếu tin biến mất, nghĩa là nó đặt sai chỗ."
+    ],
+    "li_close": "Ví dụ trước/sau nằm trong file PDF phía trên. Biên tập viên của bạn sẽ chọn bản nào?",
+    "fb": "Sửa một chút, khác biệt lớn: đưa tin lên đầu. Xem ví dụ trước & sau bên trong 👇"
+  },
+  "tags": [
+    "#thongcaobaochi",
+    "#kynangviet"
+  ],
+  "price_status": null
+}

@@ -1,0 +1,142 @@
+{
+  "post_id": "au_20270105_edu",
+  "country": "AU",
+  "language": "en",
+  "date": "2027-01-05",
+  "day": "Tue",
+  "slot": "W1Tue",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "news-values-why-editors-pick-stories",
+  "title": "Why editors pick some stories: 15 news values, tested",
+  "hook": "Why do editors pick some stories and skip yours? Researchers tested it on 711 stories. 📰",
+  "cta": "Save and check your next story against it",
+  "times": {
+    "linkedin": "08:00 AEDT",
+    "instagram_facebook": "12:00 AEDT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/au?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270105_edu",
+    "facebook": "https://www.vritimes.com/au?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270105_edu",
+    "linkedin": "https://www.vritimes.com/au?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270105_edu"
+  },
+  "sources": [
+    {
+      "name": "Harcup & O'Neill",
+      "title": "What is News? News values revisited (again), Journalism Studies (online 2016; vol. 18 no. 12, 2017)",
+      "year": 2017,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/95423/",
+      "short": "Harcup & O'Neill, Journalism Studies (2017)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Press Release 101",
+      "title": "Why Editors Pick *Some* Stories and Skip Yours",
+      "sub": "15 news values, tested"
+    },
+    {
+      "t": "point",
+      "n": "711",
+      "title": "Stories, *Read One by One*",
+      "body": "Journalism researchers Tony Harcup and Deirdre O'Neill coded 711 stories from UK national papers. Their conclusion: a story must generally satisfy **one and preferably more** of 15 news values.",
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "stat",
+      "big": "#2",
+      "label": "*surprise* came second",
+      "body": "Bad news ranked first (442 stories). Surprise was second (345). Good news, the type most company announcements are, ranked only 9th (137).",
+      "src": "Harcup & O'Neill, Journalism Studies (2017)"
+    },
+    {
+      "t": "list",
+      "title": "6 Values a Business Can *Actually Use*",
+      "items": [
+        "**Exclusivity**: data or access no one else has",
+        "**Surprise**: a contrast or something unusual",
+        "**Magnitude**: how many people it affects",
+        "**Relevance**: why this audience should care",
+        "**Audio-visuals**: a photo or chart worth running",
+        "**Follow-up**: a link to a story already in the news"
+      ]
+    },
+    {
+      "t": "compare",
+      "title": "Same News, *Different Odds*",
+      "left": {
+        "h": "One value (good news)",
+        "items": [
+          "\"Brisbane brewery releases new summer ale\""
+        ]
+      },
+      "right": {
+        "h": "Three values",
+        "items": [
+          "\"Brisbane brewery's summer ale uses rescued bread, diverting 4 tonnes from landfill\""
+        ]
+      }
+    },
+    {
+      "t": "point",
+      "title": "Good News Needs a *Second Engine*",
+      "body": "\"We launched\" is good news, and good news alone sits near the bottom of the list. Pair it with a number (magnitude), a local angle (relevance) or a finding nobody expected (surprise)."
+    },
+    {
+      "t": "cta",
+      "title": "Before You Send: Which *2 Values* Does It Hit?",
+      "items": [
+        "Circle them in your draft",
+        "If only one, add data or a local angle",
+        "Lead with the strongest one"
+      ],
+      "sources": [
+        "Harcup & O'Neill, Journalism Studies (2017)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Why do editors pick some stories and skip yours? Researchers tested it on 711 stories. 📰",
+    "lines": [
+      "Harcup & O'Neill (Journalism Studies) found stories generally need one, and preferably more, of 15 news values.",
+      "",
+      "The surprising bit: good news ranked 9th. Bad news was 1st, surprise 2nd.",
+      "",
+      "6 values businesses can use:",
+      "• Exclusivity (your own data)",
+      "• Surprise (contrast, the unusual)",
+      "• Magnitude (how many people)",
+      "• Relevance (why this audience cares)",
+      "• Audio-visuals (a photo worth running)",
+      "• Follow-up (tie to a story already in the news)"
+    ],
+    "li_hook": "Most company announcements are \"good news\". In a study of 711 news stories, good news ranked 9th of 10.\nThat explains a lot of unanswered pitches.",
+    "li_body": [
+      "Tony Harcup and Deirdre O'Neill (Journalism Studies, 2017) coded 711 stories from UK national papers. They concluded a story must generally satisfy one and preferably more of 15 news values. Coding against their earlier list, bad news came first (442 stories), surprise second (345) and good news ninth (137).",
+      "For Australian businesses that doesn't mean manufacturing drama. It means giving a good-news story a second engine:"
+    ],
+    "li_points": [
+      "Exclusivity: original data or first access for one outlet.",
+      "Surprise: a contrast or result nobody expected.",
+      "Magnitude: the number of people, shops or customers affected.",
+      "Relevance: a clear reason this audience should care.",
+      "Audio-visuals and follow-up: a photo worth running, or a link to a story already in the news."
+    ],
+    "li_close": "Take your next announcement and circle the values it hits. If it is only one, the draft isn't ready yet.",
+    "fb": "Why do editors pick some stories and skip others? Researchers tested 15 \"news values\" on 711 stories. Here's how to use them for your next announcement 👇"
+  },
+  "tags": [
+    "#NewsValues",
+    "#PRtips"
+  ],
+  "price_status": null
+}

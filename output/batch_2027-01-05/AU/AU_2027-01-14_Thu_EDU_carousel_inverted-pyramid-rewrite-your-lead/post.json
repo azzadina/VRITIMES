@@ -1,0 +1,130 @@
+{
+  "post_id": "au_20270114_edu",
+  "country": "AU",
+  "language": "en",
+  "date": "2027-01-14",
+  "day": "Thu",
+  "slot": "W2Thu",
+  "pillar": "EDU",
+  "format": "carousel",
+  "grid_tile": "c",
+  "slug": "inverted-pyramid-rewrite-your-lead",
+  "title": "Rewrite your lead with the inverted pyramid",
+  "hook": "Your press release lead, before and after the inverted pyramid. Same facts, different result. ✍️",
+  "cta": "Save it for your next draft",
+  "times": {
+    "linkedin": "08:00 AEDT",
+    "instagram_facebook": "12:00 AEDT"
+  },
+  "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+  ],
+  "status": "ready_for_review",
+  "links": {
+    "instagram": "https://www.vritimes.com/au?utm_source=instagram&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270114_edu",
+    "facebook": "https://www.vritimes.com/au?utm_source=facebook&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270114_edu",
+    "linkedin": "https://www.vritimes.com/au?utm_source=linkedin&utm_medium=organic_social&utm_campaign=sns_au_202701&utm_content=au_20270114_edu"
+  },
+  "sources": [
+    {
+      "name": "Nielsen Norman Group",
+      "title": "Inverted Pyramid: Writing for Comprehension (Amy Schade, 11 Feb 2018)",
+      "year": 2018,
+      "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+      "short": "Nielsen Norman Group (2018)"
+    }
+  ],
+  "slides": [
+    {
+      "t": "cover",
+      "tag": "Writing Clinic",
+      "title": "Rewrite Your Lead With the *Inverted Pyramid*",
+      "sub": "Before & after inside"
+    },
+    {
+      "t": "point",
+      "title": "Most Important *First*",
+      "body": "The inverted pyramid puts the key facts (who, what, when, where, why) at the top and details below. Nielsen Norman Group found it improves comprehension and suits people who skim.",
+      "src": "Nielsen Norman Group (2018)"
+    },
+    {
+      "t": "point",
+      "title": "Before",
+      "exlab": "before",
+      "body": "Sounds familiar?",
+      "ex": "\"GHI Pty Ltd, an award-winning innovator in the agtech space, is excited to share that it has reached an important milestone in its ongoing journey…\""
+    },
+    {
+      "t": "point",
+      "title": "After",
+      "exlab": "after",
+      "body": "Same facts, reordered. An editor can stop after one sentence and still have the story.",
+      "ex": "\"Grain growers in 40 Wimmera farms can now check soil moisture from their phones, after a Ballarat agtech company switched on 600 sensors on 4 January.\""
+    },
+    {
+      "t": "list",
+      "title": "The *Order* That Works",
+      "items": [
+        "Lead: 5W1H in one or two sentences",
+        "The number that proves it matters",
+        "One quote with a point of view",
+        "Background and context",
+        "Boilerplate and media contact"
+      ]
+    },
+    {
+      "t": "point",
+      "title": "The *Cut-From-the-Bottom* Test",
+      "body": "Delete your last two paragraphs. Is the news still there? If the real story was hiding at the end, move it to the top."
+    },
+    {
+      "t": "cta",
+      "title": "Three Questions for *Every Lead*",
+      "items": [
+        "Could a reader stop here and know the news?",
+        "Is there a number in the first two sentences?",
+        "Is the company name doing the work, or the news?"
+      ],
+      "sources": [
+        "Nielsen Norman Group (2018)"
+      ]
+    }
+  ],
+  "reel": null,
+  "captions_meta": {
+    "hook": "Your press release lead, before and after the inverted pyramid. Same facts, different result. ✍️",
+    "lines": [
+      "Inverted pyramid = the most important information first, details after.",
+      "Nielsen Norman Group: it improves comprehension and suits skimmers.",
+      "",
+      "The order:",
+      "1. Lead (5W1H)",
+      "2. The number that proves it matters",
+      "3. One quote with a point of view",
+      "4. Background",
+      "5. Boilerplate + contact",
+      "",
+      "Try the cut-from-the-bottom test on your next draft."
+    ],
+    "li_hook": "Most press release leads open with the company and close with the news.\nReaders, and editors, read it the other way round.",
+    "li_body": [
+      "The inverted pyramid puts the most important information first. Nielsen Norman Group's research (Amy Schade, 2018) notes it improves comprehension, lowers the effort of reading and matches how people read on screens.",
+      "Three checks we use on every lead:"
+    ],
+    "li_points": [
+      "Could a reader stop after the first sentence and still know the news?",
+      "Is there a concrete number in the first two sentences?",
+      "Does the sentence start with what changed, rather than with \"Company X is pleased to\"?",
+      "The cut-from-the-bottom test: delete the last two paragraphs. If the news disappears, it was in the wrong place."
+    ],
+    "li_close": "The before/after example is in the PDF above. Which version would your editor pick?",
+    "fb": "A small rewrite that makes a big difference: put the news first. Before & after example inside 👇"
+  },
+  "tags": [
+    "#PressRelease",
+    "#WritingTips"
+  ],
+  "price_status": null
+}
